@@ -6,27 +6,32 @@ import time
 import tkinter as tk
 from dataclasses import dataclass
 from tkinter import filedialog, messagebox, ttk
-from typing import Dict, Optional
 
 import numpy as np
 from sklearn.metrics import f1_score, precision_score, recall_score, roc_auc_score
 
-from .csv_data import DEFAULT_ANOMALY_VALUES, CsvDataset, load_csv_dataset, read_csv_header, write_prediction_csv
+from .csv_data import (
+    DEFAULT_ANOMALY_VALUES,
+    CsvDataset,
+    load_csv_dataset,
+    read_csv_header,
+    write_prediction_csv,
+)
 from .factory import build_model, model_names
-
 
 PARAMETERS = [
     ("contamination", "0.10"),
-    ("n_detectors", "64"),
+    ("n_detectors", "128"),
+    ("self_radius", ""),
     ("radius", ""),
     ("sampling_margin", "0.50"),
     ("n_grid", "8"),
     ("n_bits", "32"),
-    ("r", "4"),
-    ("n_clusters", "6"),
-    ("n_estimators", "3"),
+    ("r", ""),
+    ("n_clusters", "12"),
+    ("n_estimators", "5"),
     ("feature_subsample", "0.70"),
-    ("optimization_iter", "3"),
+    ("optimization_iter", "15"),
     ("random_state", "42"),
 ]
 
@@ -57,10 +62,10 @@ class NSAGuiApp(tk.Tk):
         self.model_name = tk.StringVar(value=model_names()[0])
         self.match_rule = tk.StringVar(value="hamming")
         self.status = tk.StringVar(value="Ready")
-        self.parameter_vars: Dict[str, tk.StringVar] = {
+        self.parameter_vars: dict[str, tk.StringVar] = {
             name: tk.StringVar(value=default) for name, default in PARAMETERS
         }
-        self._last_result: Optional[AnalysisResult] = None
+        self._last_result: AnalysisResult | None = None
         self._build_ui()
 
     def _build_ui(self) -> None:
@@ -98,9 +103,8 @@ class NSAGuiApp(tk.Tk):
         params = ttk.LabelFrame(root, text="Parameters")
         params.grid(row=2, column=0, sticky="ew", pady=(0, 8))
         for index, (name, _) in enumerate(PARAMETERS):
-            label_col = 0 if index < 6 else 2
-            entry_col = 1 if index < 6 else 3
-            row = index if index < 6 else index - 6
+            column, row = divmod(index, (len(PARAMETERS) + 1) // 2)
+            label_col, entry_col = 2 * column, 2 * column + 1
             ttk.Label(params, text=name).grid(row=row, column=label_col, sticky="w", padx=8, pady=4)
             ttk.Entry(params, textvariable=self.parameter_vars[name], width=16).grid(
                 row=row, column=entry_col, sticky="ew", padx=8, pady=4
@@ -176,15 +180,13 @@ class NSAGuiApp(tk.Tk):
     def _anomaly_values(self) -> list[str]:
         return [value.strip() for value in self.anomaly_values.get().split(",") if value.strip()]
 
-    def _model_params(self) -> Dict[str, object]:
-        params: Dict[str, object] = {"match_rule": self.match_rule.get()}
+    def _model_params(self) -> dict[str, object]:
+        params: dict[str, object] = {"match_rule": self.match_rule.get()}
         int_fields = {"n_detectors", "n_grid", "n_bits", "r", "n_clusters", "n_estimators", "optimization_iter", "random_state"}
         for name, var in self.parameter_vars.items():
             raw = var.get().strip()
             if raw == "":
-                if name == "radius":
-                    params[name] = None
-                continue
+                continue  # Blank means the detector's own default.
             params[name] = int(raw) if name in int_fields else float(raw)
         return params
 

@@ -3,12 +3,11 @@
 from __future__ import annotations
 
 import csv
+from collections.abc import Iterable, Sequence
 from dataclasses import dataclass
 from pathlib import Path
-from typing import Iterable, List, Optional, Sequence
 
 import numpy as np
-
 
 DEFAULT_ANOMALY_VALUES = ("1", "true", "yes", "anomaly", "outlier", "attack")
 
@@ -22,11 +21,11 @@ class CsvDataset:
     feature_columns: Sequence[str]
     skipped_columns: Sequence[str]
     X: np.ndarray
-    y: Optional[np.ndarray]
+    y: np.ndarray | None
     row_count: int
 
 
-def read_csv_header(path: str | Path) -> List[str]:
+def read_csv_header(path: str | Path) -> list[str]:
     """Read the header row from a CSV file."""
     with Path(path).open("r", newline="", encoding="utf-8-sig") as handle:
         reader = csv.reader(handle)
@@ -58,9 +57,9 @@ def load_csv_dataset(
     if label_column and label_column not in headers:
         raise ValueError(f"Label column not found: {label_column}")
 
-    feature_columns: List[str] = []
-    skipped_columns: List[str] = []
-    numeric_data: List[List[float]] = []
+    feature_columns: list[str] = []
+    skipped_columns: list[str] = []
+    numeric_data: list[list[float]] = []
     for column in headers:
         if column == label_column:
             continue
@@ -104,7 +103,7 @@ def write_prediction_csv(
     path: str | Path,
     scores: np.ndarray,
     predictions: np.ndarray,
-    labels: Optional[np.ndarray] = None,
+    labels: np.ndarray | None = None,
 ) -> None:
     """Write row-level NSA scores and predictions."""
     output_path = Path(path)
