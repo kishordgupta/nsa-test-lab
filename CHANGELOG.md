@@ -2,7 +2,7 @@
 
 This project follows [Semantic Versioning](https://semver.org).
 
-## 1.0.0 (unreleased)
+## 1.0.0 (2026-12-17)
 
 A rewrite of the detectors. Scores and results differ from 0.x.
 
