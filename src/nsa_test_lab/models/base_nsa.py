@@ -216,8 +216,6 @@ class BaseSphereNSA(BaseNSA):
         Number of detectors kept.
     space_ : SelfSpace
         Scaled self samples, self radius and bounds.
-    decision_scores_, threshold_, labels_
-        See :class:`~nsa_test_lab.models.base.BaseDetector`.
     """
 
     def __init__(self, contamination=0.1, n_detectors=128, self_radius=None,

@@ -30,8 +30,17 @@ class MultiShapeNSA(BaseNSA):
     stretch : float, optional (default=3.0)
         Aspect ratio of the ellipsoids, which are elongated along the nearby
         self boundary.
-    self_radius, max_candidates, sampling_margin, random_state
-        See :class:`~nsa_test_lab.models.base_nsa.BaseSphereNSA`.
+    self_radius : float or None, optional (default=None)
+        Radius around each self sample, in [0, 1]-scaled space, that
+        detectors may not enter. ``None`` estimates it from the data.
+    max_candidates : int or None, optional (default=None)
+        Budget of candidate detectors. ``None`` uses
+        ``max(500, 4 * n_detectors)``.
+    sampling_margin : float, optional (default=0.5)
+        Expansion of the scaled training bounds on each side. Points beyond
+        it are always scored as non-self.
+    random_state : int, RandomState instance or None, optional (default=None)
+        Seed for reproducible detector generation.
 
     Attributes
     ----------

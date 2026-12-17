@@ -3,7 +3,11 @@
 Negative selection algorithms (NSA) for anomaly detection in Python, with the
 same API as [PyOD](https://github.com/yzhao062/pyod).
 
+**[Documentation](https://kishordgupta.github.io/nsa-test-lab/)**
+
 [![test](https://github.com/kishordgupta/nsa-test-lab/actions/workflows/test.yml/badge.svg)](https://github.com/kishordgupta/nsa-test-lab/actions/workflows/test.yml)
+[![docs](https://github.com/kishordgupta/nsa-test-lab/actions/workflows/docs.yml/badge.svg)](https://kishordgupta.github.io/nsa-test-lab/)
+[![PyPI](https://img.shields.io/pypi/v/nsa-od)](https://pypi.org/project/nsa-od/)
 
 Negative selection copies how the immune system trains T-cells. It generates
 detectors at random, throws away those that match normal ("self") data, and
@@ -30,23 +34,26 @@ from nsa_test_lab.utils import evaluate, generate_data
 
 X_train, X_test, y_test = generate_data(random_state=42)  # X_train is normal
 
-model = VDetector(contamination=0.05, random_state=42)
+model = VDetector(random_state=42)
 model.fit(X_train)
 
+alarms = model.is_nonself(X_test)         # True where a detector matches
 scores = model.decision_function(X_test)  # higher is more abnormal
-labels = model.predict(X_test)            # 1 is an outlier
-proba = model.predict_proba(X_test)       # columns: inlier, outlier
+labels = model.predict(X_test)            # PyOD style: 1 is an outlier
 print(evaluate(y_test, scores))
 ```
 
 As in PyOD, a fitted model has `decision_scores_`, `threshold_` and `labels_`
-for the training data. There are two ways to decide:
+for the training data. There are three ways to raise an alarm:
 
-- `predict(X)` uses `threshold_`, set so that a `contamination` share of the
-  training data lies above it. On clean training data this is the false alarm
-  rate you accept, so keep it small.
-- `is_nonself(X)` is the native NSA decision: does any detector match? It
-  needs no contamination rate.
+- **A cut-off on held-out normal data** gives the false alarm rate you choose:
+  `np.quantile(model.decision_function(X_holdout), 0.99)` aims at 1%.
+- `is_nonself(X)` is the native NSA decision: does any detector match?
+- `predict(X)` uses `threshold_`, which `contamination` places on the training
+  scores. Detectors avoid the training data, so new normal data scores higher.
+  Many detectors therefore raise far more false alarms than `contamination`
+  suggests. [Scores and thresholds](https://kishordgupta.github.io/nsa-test-lab/guide/thresholds.html)
+  has measurements.
 
 Every row given to `fit` counts as normal. If your training data contains
 anomalies, remove them, or use `ORNSA`, which sets isolated rows aside.
@@ -83,14 +90,14 @@ model.partial_fit(X_confirmed, y=[1] * 5)   # start flagging this
 | First attempt, few features | `VDetector` |
 | More than about 10 features | `RChunkNSA`, `FtNSA` |
 | Training data may contain outliers | `ORNSA` |
-| Some known anomalies | `HNSAIDSA` |
+| Some known anomalies | `NSNAD`, `HNSAIDSA` |
 | Normal behaviour changes over time | `NSSAC`, `OALFBNSA` |
-| Too many false alarms | `MNSA` |
+| Too many false alarms | A held-out cut-off, a larger `self_radius`, or `MNSA(costimulation=1.0)` |
 | You must explain decisions | `FuzzyNSA` (`model.rules()`) |
 | Same result every run, no seed | `FBNSA` |
 | Binary or categorical codes | `RChunkNSA`, `BinaryNSA` |
 
-[docs/algorithms.md](https://github.com/kishordgupta/nsa-test-lab/blob/main/docs/algorithms.md) lists every detector with its
+The [algorithm table](https://kishordgupta.github.io/nsa-test-lab/algorithms.html) lists every detector with its
 mechanism and source. It also says how close each class is to its paper: many
 papers were only available to us as abstracts, and those classes are marked
 `interpretation`.

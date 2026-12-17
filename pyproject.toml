@@ -41,6 +41,15 @@ dependencies = ["numpy>=1.22", "scipy>=1.8", "scikit-learn>=1.1"]
 [project.optional-dependencies]
 test = ["pytest>=7", "pytest-cov>=4"]
 pyod = ["pyod>=2.0"]
+docs = [
+  "furo>=2025.9",
+  "matplotlib>=3.9",
+  "myst-parser>=4",
+  "pyod>=2.0",
+  "sphinx>=8.1",
+  "sphinx-copybutton>=0.5.2",
+  "sphinx-design>=0.6",
+]
 dev = ["nsa-od[test]", "build>=1.2", "ruff>=0.6", "twine>=6.1"]
 
 [project.scripts]
@@ -51,9 +60,9 @@ nsa-gui = "nsa_test_lab.gui:main"
 
 [project.urls]
 Homepage = "https://github.com/kishordgupta/nsa-test-lab"
+Documentation = "https://kishordgupta.github.io/nsa-test-lab/"
 Issues = "https://github.com/kishordgupta/nsa-test-lab/issues"
 Changelog = "https://github.com/kishordgupta/nsa-test-lab/blob/main/CHANGELOG.md"
-Algorithms = "https://github.com/kishordgupta/nsa-test-lab/blob/main/docs/algorithms.md"
 
 [tool.setuptools.dynamic]
 version = { attr = "nsa_test_lab.version.__version__" }
