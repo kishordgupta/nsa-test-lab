@@ -2,8 +2,9 @@
 
 from __future__ import annotations
 
+from collections.abc import Iterable
 from dataclasses import dataclass
-from typing import Callable, Dict, Iterable, List
+from typing import Callable
 
 import numpy as np
 from sklearn.datasets import make_blobs, make_circles, make_moons, make_s_curve
@@ -205,7 +206,7 @@ def _mixed_scale(seed: int) -> DatasetBundle:
     return _bundle("mixed_scale", "Four features with different scales and shifted multivariate anomalies.", X_in, X_out, seed)
 
 
-DATASETS: Dict[str, DatasetFactory] = {
+DATASETS: dict[str, DatasetFactory] = {
     "remote_blobs": _remote_blobs,
     "near_blobs": _near_blobs,
     "anisotropic_blobs": _anisotropic_blobs,
@@ -224,12 +225,12 @@ DATASETS: Dict[str, DatasetFactory] = {
 }
 
 
-def dataset_names() -> List[str]:
+def dataset_names() -> list[str]:
     """Return dataset names in benchmark order."""
     return list(DATASETS)
 
 
-def load_datasets(names: Iterable[str], seed: int) -> List[DatasetBundle]:
+def load_datasets(names: Iterable[str], seed: int) -> list[DatasetBundle]:
     """Build datasets by name."""
     requested = dataset_names() if "all" in names else list(names)
     unknown = sorted(set(requested) - set(DATASETS))

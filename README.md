@@ -1,113 +1,145 @@
-# NSA Test Lab
+# nsa-test-lab
 
-Standalone Negative Selection Algorithm (NSA) detectors plus a reproducible
-benchmark suite for comparing NSA variants on synthetic anomaly-detection
-datasets.
+Negative selection algorithms (NSA) for anomaly detection in Python, with the
+same API as [PyOD](https://github.com/yzhao062/pyod).
 
-The package exposes each NSA family in its own file under
-`nsa_test_lab.models`, while sharing one tested core implementation. This keeps
-the repository easy to inspect and import as a library.
+[![test](https://github.com/kishordgupta/nsa-test-lab/actions/workflows/test.yml/badge.svg)](https://github.com/kishordgupta/nsa-test-lab/actions/workflows/test.yml)
+
+Negative selection copies how the immune system trains T-cells. It generates
+detectors at random, throws away those that match normal ("self") data, and
+uses the rest to recognise anything abnormal. It trains on normal data only.
+
+- 43 detectors, from the 1994 binary algorithm to V-detector, grid, Voronoi,
+  evolutionary, online and fuzzy variants
+- One interface: `fit`, `decision_function`, `predict`, `predict_proba`
+- Needs only NumPy, SciPy and scikit-learn
 
 ## Install
 
 ```bash
-pip install -e ".[dev]"
+pip install nsa-test-lab
 ```
 
-## Library Usage
+## Use
 
 ```python
-from nsa_test_lab.models.v_detector import VDetector
+from nsa_test_lab import VDetector
+from nsa_test_lab.utils import evaluate, generate_data
 
-model = VDetector(contamination=0.1, n_detectors=64, random_state=42)
+X_train, X_test, y_test = generate_data(random_state=42)  # X_train is normal
+
+model = VDetector(contamination=0.05, random_state=42)
 model.fit(X_train)
-scores = model.decision_function(X_test)
-labels = model.predict(X_test)  # 1 = anomaly, 0 = inlier
+
+scores = model.decision_function(X_test)  # higher is more abnormal
+labels = model.predict(X_test)            # 1 is an outlier
+proba = model.predict_proba(X_test)       # columns: inlier, outlier
+print(evaluate(y_test, scores))
 ```
 
-You can also import from the top-level package:
+As in PyOD, a fitted model has `decision_scores_`, `threshold_` and `labels_`
+for the training data. There are two ways to decide:
+
+- `predict(X)` uses `threshold_`, set so that a `contamination` share of the
+  training data lies above it. On clean training data this is the false alarm
+  rate you accept, so keep it small.
+- `is_nonself(X)` is the native NSA decision: does any detector match? It
+  needs no contamination rate.
+
+Every row given to `fit` counts as normal. If your training data contains
+anomalies, remove them, or use `ORNSA`, which sets isolated rows aside.
+
+### Pick a detector by name
 
 ```python
-from nsa_test_lab import BinaryNSA, RNSA, VDetector, GridNSA, MNSA
+from nsa_test_lab import build_model, model_info, model_names
+
+print(model_names())
+print(model_info("VORNSA"))
+model = build_model("VORNSA", n_detectors=64)
 ```
 
-## NSA Variants
+### Learn from feedback
 
-The repo includes separate public files for these NSA types:
+`NSSAC`, `OALFBNSA` and `OALIDetector` can be updated without retraining:
 
-`BinaryNSA`, `RNSA`, `RRNSA`, `VDetector`, `GridNSA`, `GFRNSA`,
-`MatrixNSA`, `ANSA`, `EvoSeedRNSA`, `ORNSA`, `OptimizedNSA`, `FtNSA`,
-`IVRNSA`, `CBNSA`, `PRR2NSA`, `DENSElectionNSA`, `DENSA`, `AntigenNSA`,
-`NSADE`, `NSAPSO`, `IORNSA`, `BIORVNSA`, `HNSAIDSA`, `NSAII`, `OALFBNSA`,
-`FBNSA`, `MNSA`, `NSNAD`, `RENNSA`, `AINSA`, `ODNSA`, `CNSA`, and `VORNSA`.
-
-## Run Experiments
-
-```bash
-nsa-benchmark --detectors 32 --optimization-iter 3 --datasets all
+```python
+model = NSSAC().fit(X_train)
+model.partial_fit(X_new_normal)             # stop flagging this
+model.partial_fit(X_confirmed, y=[1] * 5)   # start flagging this
 ```
 
-From an uninstalled checkout, use:
+### Use known attacks
+
+`HNSAIDSA`, `NSAII`, `NSNAD` and the online detectors accept `fit(X, y)`, where
+1 marks a known anomaly.
+
+## Which detector?
+
+| Situation | Try |
+| --- | --- |
+| First attempt, few features | `VDetector` |
+| More than about 10 features | `RChunkNSA`, `FtNSA` |
+| Training data may contain outliers | `ORNSA` |
+| Some known anomalies | `HNSAIDSA` |
+| Normal behaviour changes over time | `NSSAC`, `OALFBNSA` |
+| Too many false alarms | `MNSA` |
+| You must explain decisions | `FuzzyNSA` (`model.rules()`) |
+| Same result every run, no seed | `FBNSA` |
+| Binary or categorical codes | `RChunkNSA`, `BinaryNSA` |
+
+[docs/algorithms.md](https://github.com/kishordgupta/nsa-test-lab/blob/main/docs/algorithms.md) lists every detector with its
+mechanism and source. It also says how close each class is to its paper: many
+papers were only available to us as abstracts, and those classes are marked
+`interpretation`.
+
+## Limits
+
+- Covering space with detectors gets exponentially harder as features are
+  added. Beyond roughly 10 features, reduce dimensions first, or compare with
+  a nearest-neighbour detector such as PyOD's `KNN`.
+- Detectors use distances on features scaled to [0, 1]. Irrelevant features
+  hurt, so drop them.
+- On real data a nearest-neighbour baseline is hard to beat. ROC AUC, mean of
+  five splits, from `examples/real_data_example.py`:
+
+  | | Breast cancer (30 features) | Wine (13) | Digits (64) |
+  | --- | ---: | ---: | ---: |
+  | 1-NN baseline | 0.955 | 0.996 | 0.996 |
+  | `RChunkNSA` | 0.964 | 0.998 | 0.985 |
+  | `FtNSA` | 0.935 | 0.952 | 0.979 |
+  | `VORNSA` | 0.942 | 0.860 | 0.976 |
+  | `VDetector` | 0.850 | 0.828 | 0.970 |
+
+- The [benchmark](https://github.com/kishordgupta/nsa-test-lab/blob/main/reports/experimental_report.md) uses small synthetic
+  datasets. It shows that the detectors work, not which is best for you.
+
+## Benchmark and GUI
 
 ```bash
-PYTHONPATH=src:. python -m experiments.run_benchmark --detectors 32 --optimization-iter 3 --datasets all
-```
-
-The command writes:
-
-* `reports/results.csv`
-* `reports/results.json`
-* `reports/experimental_report.md`
-
-The default benchmark uses 15 deterministic datasets spanning separated blobs,
-close anomalies, anisotropic clusters, moons, circles, high-dimensional sparse
-data, correlated Gaussian data, ring outliers, local-density outliers, linear
-manifold anomalies, and S-curve anomalies.
-
-## Launch GUI
-
-```bash
+nsa-benchmark --models VDetector,ORNSA --seeds 0,1,2
 nsa-gui
 ```
 
-Or run the repository launcher:
+`nsa-benchmark` writes CSV, JSON and a Markdown report to `reports/`. `nsa-gui`
+scores a CSV file and needs Tk. From a checkout you can also run
+`bin/nsa-test-lab-gui`, or double-click `NSA Test Lab.app` on macOS.
 
-```bash
-./bin/nsa-test-lab-gui
+## Upgrading from 0.x
+
+Scores differ, because 0.x scores were mostly nearest-neighbour distances. See
+the [changelog](https://github.com/kishordgupta/nsa-test-lab/blob/main/CHANGELOG.md).
+
+## Cite
+
+```bibtex
+@article{gupta2022negative,
+  title   = {Negative Selection Algorithm Research and Applications in the Last Decade: A Review},
+  author  = {Gupta, Kishor Datta and Dasgupta, Dipankar},
+  journal = {IEEE Transactions on Artificial Intelligence},
+  volume  = {3}, number = {2}, pages = {110--128}, year = {2022},
+  doi     = {10.1109/TAI.2021.3114661}
+}
 ```
 
-On macOS, double-click `NSA Test Lab.command` from Finder to open the GUI.
-You can also double-click `NSA Test Lab.app`.
-
-From an uninstalled checkout, use:
-
-```bash
-PYTHONPATH=src:. python -m nsa_test_lab.gui
-```
-
-The GUI lets users choose an NSA variant, edit detector parameters, select a
-CSV file, choose an optional label column, run scoring, and export row-level
-anomaly scores. CSV files should include a header row and numeric feature
-columns. If a label column is selected, values matching
-`1,true,yes,anomaly,outlier,attack` are treated as anomalies by default.
-
-## Test
-
-```bash
-pytest
-```
-
-##cite
-K. D. Gupta and D. Dasgupta, "Negative Selection Algorithm Research and Applications in the Last Decade: A Review," in IEEE Transactions on Artificial Intelligence, vol. 3, no. 2, pp. 110-128, April 2022, doi: 10.1109/TAI.2021.3114661.
-Abstract: The negative selection algorithm (NSA) is one of the important methods in the field of immunological computation (or artificial immune systems). Over the years, some progress was made that turns this algorithm (NSA) into an efficient approach to solve problems in different domain. This review takes into account these signs of progress during the last decade and categorizes those based on different characteristics and performances. Our study shows that NSA’s evolution can be labeled in four ways highlighting the most notable NSA variations and their limitations in different application domains. We also present alternative approaches to NSA for comparison and analysis. It is evident that NSA performs better for nonlinear representation than most of the other methods, and it can outperform neural-based models in computation time. We summarize NSA’s development and highlight challenges in NSA research in comparison with other similar models.
-keywords: {Detectors;Immune system;Artificial intelligence;Complexity theory;Anomaly detection;Hamming distance;Computational modeling;Artificial immune system (AIS);immunological computation;negative data representation;negative selection algorithm (NSA)},
-URL: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9546626&isnumber=9741091
-
-
-
-
-## Notes
-
-These implementations are engineering approximations of NSA families exposed
-through a scikit-learn-like API. They are intended for comparative experiments,
-teaching, and applied anomaly-detection prototyping.
+BSD 2-Clause License.

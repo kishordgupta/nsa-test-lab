@@ -2,7 +2,11 @@ import csv
 
 import numpy as np
 
-from nsa_test_lab.csv_data import load_csv_dataset, read_csv_header, write_prediction_csv
+from nsa_test_lab.csv_data import (
+    load_csv_dataset,
+    read_csv_header,
+    write_prediction_csv,
+)
 from nsa_test_lab.factory import build_model, model_names, parameter_names
 
 

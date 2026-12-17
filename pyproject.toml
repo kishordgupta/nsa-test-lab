@@ -1,57 +1,86 @@
 [build-system]
-requires = ["setuptools>=68", "wheel"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "nsa-test-lab"
-version = "0.2.0"
-description = "Standalone Negative Selection Algorithm detectors and benchmarks."
+dynamic = ["version"]
+description = "Negative selection algorithms for anomaly detection, with a PyOD-style API."
 readme = "README.md"
 requires-python = ">=3.9"
-license = { text = "BSD-2-Clause" }
-authors = [
-  { name = "Kishor Datta Gupta" }
-]
+license = "BSD-2-Clause"
+license-files = ["LICENSE"]
+authors = [{ name = "Kishor Datta Gupta" }]
 keywords = [
-  "anomaly-detection",
-  "artificial-immune-system",
-  "negative-selection-algorithm",
-  "nsa",
-  "benchmark"
+  "anomaly detection",
+  "artificial immune system",
+  "negative selection",
+  "novelty detection",
+  "one-class classification",
+  "outlier detection",
+  "pyod",
+  "v-detector",
 ]
 classifiers = [
-  "Development Status :: 3 - Alpha",
+  "Development Status :: 4 - Beta",
   "Intended Audience :: Developers",
   "Intended Audience :: Science/Research",
-  "License :: OSI Approved :: BSD License",
+  "Operating System :: OS Independent",
   "Programming Language :: Python :: 3",
   "Programming Language :: Python :: 3 :: Only",
-  "Topic :: Scientific/Engineering :: Artificial Intelligence"
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: 3.14",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
 ]
-dependencies = [
-  "numpy>=1.22",
-  "scikit-learn>=1.1"
-]
+dependencies = ["numpy>=1.22", "scipy>=1.8", "scikit-learn>=1.1"]
 
 [project.optional-dependencies]
-dev = [
-  "pytest>=7"
-]
+test = ["pytest>=7", "pytest-cov>=4"]
+pyod = ["pyod>=2.0"]
+dev = ["nsa-test-lab[test]", "build>=1.2", "ruff>=0.6", "twine>=6.1"]
 
 [project.scripts]
-nsa-benchmark = "experiments.run_benchmark:main"
+nsa-benchmark = "nsa_test_lab.benchmark.run:main"
+
+[project.gui-scripts]
 nsa-gui = "nsa_test_lab.gui:main"
 
 [project.urls]
 Homepage = "https://github.com/kishordgupta/nsa-test-lab"
-Repository = "https://github.com/kishordgupta/nsa-test-lab"
 Issues = "https://github.com/kishordgupta/nsa-test-lab/issues"
+Changelog = "https://github.com/kishordgupta/nsa-test-lab/blob/main/CHANGELOG.md"
+Algorithms = "https://github.com/kishordgupta/nsa-test-lab/blob/main/docs/algorithms.md"
+
+[tool.setuptools.dynamic]
+version = { attr = "nsa_test_lab.version.__version__" }
 
 [tool.setuptools.packages.find]
-where = ["src", "."]
-include = ["nsa_test_lab*", "experiments*"]
+where = ["src"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
-addopts = "-q"
-pythonpath = ["src", "."]
+pythonpath = ["src"]
+addopts = "-q --strict-markers"
+filterwarnings = ["error::RuntimeWarning:nsa_test_lab"]
+
+[tool.coverage.run]
+source = ["nsa_test_lab"]
+omit = ["*/gui.py"]
+
+[tool.ruff]
+line-length = 88
+src = ["src"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "NPY"]
+ignore = ["NPY002", "B905"]
+
+[tool.ruff.lint.per-file-ignores]
+"src/nsa_test_lab/benchmark/datasets.py" = ["E501"]
+"src/nsa_test_lab/csv_data.py" = ["E501"]
+"src/nsa_test_lab/factory.py" = ["E501"]
+"src/nsa_test_lab/gui.py" = ["E501"]
