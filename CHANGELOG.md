@@ -2,6 +2,12 @@
 
 This project follows [Semantic Versioning](https://semver.org).
 
+## 1.0.1 (2026-12-17)
+
+First version on PyPI. The package is named `nsa-od` there, so install it with
+`pip install nsa-od`. The import name is still `nsa_test_lab`. The code is the
+same as 1.0.0, which was released on GitHub only.
+
 ## 1.0.0 (2026-12-17)
 
 A rewrite of the detectors. Scores and results differ from 0.x.

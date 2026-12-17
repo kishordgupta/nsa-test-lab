@@ -1,6 +1,6 @@
 # Benchmark report
 
-nsa-test-lab 1.0.0. Regenerate with `nsa-benchmark`.
+nsa-od 1.0.1. Regenerate with `nsa-benchmark`.
 
 - Datasets: 15 synthetic, trained on normal samples only
 - Seeds: 0, 1, 2 (data and detector)

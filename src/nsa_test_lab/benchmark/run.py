@@ -132,7 +132,7 @@ def write_report(rows, path, detectors, optimization_iter):
     seeds = sorted({row["seed"] for row in rows})
     lines = [
         "# Benchmark report", "",
-        f"nsa-test-lab {__version__}. Regenerate with `nsa-benchmark`.", "",
+        f"nsa-od {__version__}. Regenerate with `nsa-benchmark`.", "",
         f"- Datasets: {len({r['dataset'] for r in rows})} synthetic, trained "
         "on normal samples only",
         f"- Seeds: {', '.join(map(str, seeds))} (data and detector)",

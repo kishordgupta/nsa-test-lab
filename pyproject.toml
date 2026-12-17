@@ -3,7 +3,7 @@ requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "nsa-test-lab"
+name = "nsa-od"
 dynamic = ["version"]
 description = "Negative selection algorithms for anomaly detection, with a PyOD-style API."
 readme = "README.md"
@@ -41,7 +41,7 @@ dependencies = ["numpy>=1.22", "scipy>=1.8", "scikit-learn>=1.1"]
 [project.optional-dependencies]
 test = ["pytest>=7", "pytest-cov>=4"]
 pyod = ["pyod>=2.0"]
-dev = ["nsa-test-lab[test]", "build>=1.2", "ruff>=0.6", "twine>=6.1"]
+dev = ["nsa-od[test]", "build>=1.2", "ruff>=0.6", "twine>=6.1"]
 
 [project.scripts]
 nsa-benchmark = "nsa_test_lab.benchmark.run:main"

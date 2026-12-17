@@ -1,4 +1,4 @@
-# nsa-test-lab
+# nsa-od
 
 Negative selection algorithms (NSA) for anomaly detection in Python, with the
 same API as [PyOD](https://github.com/yzhao062/pyod).
@@ -17,8 +17,10 @@ uses the rest to recognise anything abnormal. It trains on normal data only.
 ## Install
 
 ```bash
-pip install nsa-test-lab
+pip install nsa-od
 ```
+
+The package is called `nsa-od` on PyPI and imported as `nsa_test_lab`.
 
 ## Use
 
