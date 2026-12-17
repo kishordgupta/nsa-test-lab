@@ -1,6 +1,7 @@
 """Registry, benchmark and public interface."""
 
 import csv
+import inspect
 import re
 from pathlib import Path
 
@@ -52,6 +53,34 @@ def test_algorithm_table_is_current():
     text = (ROOT / "docs" / "algorithms.md").read_text(encoding="utf-8")
     listed = set(re.findall(r"^\| `(\w+)` \|", text, flags=re.M))
     assert listed == set(factory.MODEL_INFO)
+
+
+def test_api_pages_list_every_detector():
+    page = (ROOT / "docs" / "api" / "detectors.md").read_text(encoding="utf-8")
+    listed = re.findall(r"^   (\w+)$", page, flags=re.M)
+    assert sorted(listed) == sorted(factory.MODEL_INFO)
+
+
+@pytest.mark.parametrize("name", factory.model_names())
+def test_parameters_and_attributes_are_documented(name, data):
+    """Names must be in the docstring of the class or of one of its bases."""
+    docs = [inspect.cleandoc(base.__doc__)
+            for base in factory.MODEL_CLASSES[name].__mro__
+            if base.__module__.startswith("nsa_test_lab") and base.__doc__]
+
+    def described(section):
+        names = set()
+        for doc in docs:
+            body = re.search(rf"^{section}\n-+\n(.*?)(?=\n\n\S|\Z)", doc,
+                             flags=re.M | re.S)
+            for head in re.findall(r"^(\w[\w, ]*) :", body[1] if body else "",
+                                   flags=re.M):
+                names.update(head.split(", "))
+        return names
+
+    assert set(factory.parameter_names(name)) <= described("Parameters")
+    model = factory.build_model(name, random_state=0).fit(data[0])
+    assert not [a for a in described("Attributes") if not hasattr(model, a)]
 
 
 def test_generate_data_and_evaluate():

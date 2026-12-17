@@ -2,6 +2,20 @@
 
 This project follows [Semantic Versioning](https://semver.org).
 
+## Unreleased
+
+### Added
+
+- A documentation site with a user guide, a tutorial and an API reference:
+  <https://kishordgupta.github.io/nsa-test-lab/>.
+- `examples/false_alarm_rates.py`, which compares ways to set a threshold.
+
+### Fixed
+
+- The README said that `contamination` is the false alarm rate on clean data.
+  For many detectors `predict` flags much more. The documentation now gives
+  measured rates and recommends a cut-off on held-out data.
+
 ## 1.0.1 (2026-12-17)
 
 First version on PyPI. The package is named `nsa-od` there, so install it with
