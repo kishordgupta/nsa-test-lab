@@ -40,12 +40,14 @@ class CNSA(BaseSphereNSA):
 
     def __init__(self, contamination=0.1, n_detectors=128, n_clusters=12,
                  optimization_iter=15, n_flies=6, self_radius=None,
-                 max_candidates=None, sampling_margin=0.5, random_state=None):
+                 max_candidates=None, sampling_margin=0.5, random_state=None,
+                 calibration_folds=5):
         super().__init__(contamination=contamination, n_detectors=n_detectors,
                          self_radius=self_radius,
                          max_candidates=max_candidates,
                          sampling_margin=sampling_margin,
-                         random_state=random_state)
+                         random_state=random_state,
+                         calibration_folds=calibration_folds)
         self.n_clusters = n_clusters
         self.optimization_iter = optimization_iter
         self.n_flies = n_flies

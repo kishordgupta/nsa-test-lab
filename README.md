@@ -44,16 +44,18 @@ print(evaluate(y_test, scores))
 ```
 
 As in PyOD, a fitted model has `decision_scores_`, `threshold_` and `labels_`
-for the training data. There are three ways to raise an alarm:
+for the training data. There are two ways to raise an alarm:
 
-- **A cut-off on held-out normal data** gives the false alarm rate you choose:
-  `np.quantile(model.decision_function(X_holdout), 0.99)` aims at 1%.
+- `predict(X)` flags about a `contamination` share of new normal data, so
+  `VDetector(contamination=0.01)` aims at 1% false alarms.
 - `is_nonself(X)` is the native NSA decision: does any detector match?
-- `predict(X)` uses `threshold_`, which `contamination` places on the training
-  scores. Detectors avoid the training data, so new normal data scores higher.
-  Many detectors therefore raise far more false alarms than `contamination`
-  suggests. [Scores and thresholds](https://kishordgupta.github.io/nsa-test-lab/guide/thresholds.html)
-  has measurements.
+
+To keep that promise, `fit` scores each training row with detectors that were
+generated without it (`calibration_folds=5`). Fitting takes five to six times
+longer than in 1.0. `calibration_folds=None` gives the 1.0 behaviour, which is
+faster but raises more false alarms.
+[Scores and thresholds](https://kishordgupta.github.io/nsa-test-lab/guide/thresholds.html)
+has measurements.
 
 Every row given to `fit` counts as normal. If your training data contains
 anomalies, remove them, or use `ORNSA`, which sets isolated rows aside.
@@ -92,7 +94,7 @@ model.partial_fit(X_confirmed, y=[1] * 5)   # start flagging this
 | Training data may contain outliers | `ORNSA` |
 | Some known anomalies | `NSNAD`, `HNSAIDSA` |
 | Normal behaviour changes over time | `NSSAC`, `OALFBNSA` |
-| Too many false alarms | A held-out cut-off, a larger `self_radius`, or `MNSA(costimulation=1.0)` |
+| Too many false alarms | A smaller `contamination` with `predict`, a larger `self_radius`, or `MNSA(costimulation=1.0)` |
 | You must explain decisions | `FuzzyNSA` (`model.rules()`) |
 | Same result every run, no seed | `FBNSA` |
 | Binary or categorical codes | `RChunkNSA`, `BinaryNSA` |

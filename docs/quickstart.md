@@ -49,10 +49,11 @@ print(labels.shape, proba.shape)
 (200,) (200, 2)
 ```
 
-:::{warning}
-`predict` and `is_nonself` use different cut-offs. For many detectors `predict`
-raises far more false alarms than `contamination` suggests. Read
-[Scores and thresholds](guide/thresholds.md) before you rely on it.
+:::{note}
+`predict` and `is_nonself` use different cut-offs. `predict` flags about a
+`contamination` share of new normal data (10% by default), and `is_nonself`
+flags what a detector matches. [Scores and thresholds](guide/thresholds.md)
+explains both.
 :::
 
 ## Try another detector

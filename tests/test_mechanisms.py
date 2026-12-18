@@ -28,8 +28,7 @@ OWN_SELF_RADIUS = NOT_SELF_TOLERANT | {
 def test_no_detector_matches_self(name, moons):
     """The defining property of negative selection."""
     model = MODEL_CLASSES[name](random_state=0).fit(moons)
-    assert model.decision_scores_.max() <= 1e-9
-    assert not (model.decision_scores_ > 1e-9).any()
+    assert model.decision_function(moons).max() <= 1e-9
 
 
 @pytest.mark.parametrize("name", sorted(
@@ -165,7 +164,8 @@ def test_boundary_layer_encloses_self(size, moons):
     assert all(inner)
     # Deterministic: the seed has no influence.
     again = nsa.FBNSA(detector_size=size, random_state=9).fit(moons)
-    assert np.array_equal(model.decision_scores_, again.decision_scores_)
+    assert np.array_equal(model.decision_function(moons),
+                          again.decision_function(moons))
 
 
 def test_variable_boundary_cells_vary(moons):
@@ -339,7 +339,7 @@ def test_binary_uses_every_feature(rng):
 def test_rchunk_detects_exactly_unseen_chunks(rng):
     X = rng.randint(0, 4, size=(60, 5)).astype(float)
     model = nsa.RChunkNSA(n_grid=3, random_state=0).fit(X)
-    assert (model.decision_scores_ == 0).all()
+    assert (model.decision_function(X) == 0).all()
     new = rng.randint(0, 4, size=(300, 5)).astype(float)
     unseen = np.zeros(len(new), dtype=bool)
     for window in model.windows_:

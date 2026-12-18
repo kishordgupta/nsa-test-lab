@@ -90,9 +90,14 @@ high coverage does not guarantee detection.
 : Seed. Set it for repeatable results. To see how much luck is involved, try a
   few seeds and compare.
 
-`contamination`
-: Only moves the cut-off of `predict`. See [Scores and
-  thresholds](thresholds.md).
+`contamination` (default 0.1)
+: The share of new normal data that `predict` flags. It only moves the cut-off
+  of `predict`. See [Scores and thresholds](thresholds.md).
+
+`calibration_folds` (default 5)
+: How many times `fit` generates the detectors again to set that cut-off.
+  `None` skips this: fitting is five to six times faster, and `predict` raises
+  more false alarms.
 
 Parameters that only some detectors have are on their
 [API pages](../api/detectors.md).

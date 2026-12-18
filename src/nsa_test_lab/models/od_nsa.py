@@ -43,12 +43,14 @@ class ODNSA(BaseSphereNSA):
 
     def __init__(self, contamination=0.1, n_detectors=128,
                  optimization_iter=15, self_radius=None, max_candidates=None,
-                 sampling_margin=0.5, overlap_cost=0.2, random_state=None):
+                 sampling_margin=0.5, overlap_cost=0.2, random_state=None,
+                 calibration_folds=5):
         super().__init__(contamination=contamination, n_detectors=n_detectors,
                          self_radius=self_radius,
                          max_candidates=max_candidates,
                          sampling_margin=sampling_margin,
-                         random_state=random_state)
+                         random_state=random_state,
+                         calibration_folds=calibration_folds)
         self.optimization_iter = optimization_iter
         self.overlap_cost = overlap_cost
 

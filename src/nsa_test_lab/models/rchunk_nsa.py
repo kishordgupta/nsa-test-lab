@@ -22,7 +22,8 @@ class RChunkNSA(BaseNSA):
     Parameters
     ----------
     contamination : float in (0., 0.5], optional (default=0.1)
-        Expected proportion of outliers; places ``threshold_``.
+        Share of samples that :meth:`predict` should flag; places
+        ``threshold_``.
     chunk_size : int, optional (default=2)
         Features per chunk, capped at the number of features.
     n_grid : int, optional (default=10)
@@ -53,9 +54,10 @@ class RChunkNSA(BaseNSA):
     """
 
     def __init__(self, contamination=0.1, chunk_size=2, n_grid=10,
-                 n_permutations=8, random_state=None):
+                 n_permutations=8, random_state=None, calibration_folds=5):
         super().__init__(contamination=contamination,
-                         random_state=random_state)
+                         random_state=random_state,
+                         calibration_folds=calibration_folds)
         self.chunk_size = chunk_size
         self.n_grid = n_grid
         self.n_permutations = n_permutations

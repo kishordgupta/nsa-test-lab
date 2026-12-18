@@ -47,13 +47,14 @@ class DENSA(VDetector):
     def __init__(self, contamination=0.1, n_detectors=128, self_radius=None,
                  max_candidates=None, sampling_margin=0.5, n_components=5,
                  boundary_quantile=0.05, target_coverage=0.99,
-                 confidence=0.95, random_state=None):
+                 confidence=0.95, random_state=None, calibration_folds=5):
         super().__init__(contamination=contamination, n_detectors=n_detectors,
                          self_radius=self_radius,
                          max_candidates=max_candidates,
                          sampling_margin=sampling_margin,
                          target_coverage=target_coverage,
-                         confidence=confidence, random_state=random_state)
+                         confidence=confidence, random_state=random_state,
+                         calibration_folds=calibration_folds)
         self.n_components = n_components
         self.boundary_quantile = boundary_quantile
 

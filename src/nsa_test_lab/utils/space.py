@@ -101,6 +101,13 @@ class SelfSpace:
     def n_features(self):
         return self.samples.shape[1]
 
+    def subset(self, keep):
+        """Return a space with the samples in ``keep``, radius and box kept.
+        """
+        other = SelfSpace(self.samples[keep], self.self_radius)
+        other.low, other.high = self.low, self.high
+        return other
+
     def _auto_radius(self):
         if len(self.samples) < 2:
             return 0.05

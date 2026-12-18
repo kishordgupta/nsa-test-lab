@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+import copy
+import warnings
 from numbers import Integral, Real
 
 import numpy as np
@@ -31,8 +33,8 @@ class BaseNSA(BaseDetector):
     """Template for detectors trained on self samples in a scaled box.
 
     Subclasses implement :meth:`_fit_detectors` and :meth:`_score`. The
-    template validates input, scales features to [0, 1], scores the training
-    data with the same function used for new data, and sets the threshold.
+    template validates input, scales features to [0, 1], generates the
+    detectors, and sets the threshold.
 
     Every row passed to :meth:`fit` is treated as self (normal), unless the
     subclass sets ``_uses_labels`` and ``y`` marks the row with 1.
@@ -40,17 +42,44 @@ class BaseNSA(BaseDetector):
     Scores are signed matching margins: a positive score means the sample is
     recognised as non-self. Points outside the bounded feature box are
     non-self by definition. A score never depends on the rest of the batch.
+
+    Parameters
+    ----------
+    calibration_folds : int or None, optional (default=5)
+        Number of folds used to set ``threshold_``. Each training row is
+        scored by detectors generated without its fold, so that
+        :meth:`predict` flags about ``contamination`` of new normal samples.
+        The detectors are generated once more for every fold. ``None``
+        scores the training rows with the final detectors, as PyOD does:
+        this is faster, but those rows score lower than new data, so
+        :meth:`predict` flags more than ``contamination``.
+
+    Attributes
+    ----------
+    decision_scores_ : ndarray of shape (n_samples,)
+        Scores of the training rows. Higher is more abnormal. With
+        ``calibration_folds``, each row is scored by detectors generated
+        without it; otherwise by the final detectors.
+
+    Notes
+    -----
+    The detectors and the scores of new data do not depend on
+    ``calibration_folds``. It changes only ``decision_scores_``,
+    ``threshold_``, ``labels_`` and what is derived from them.
     """
 
     #: Whether ``fit`` treats rows with ``y == 1`` as known non-self.
     _uses_labels = False
+    #: Whether the detectors of each fold are kept, to keep learning online.
+    _keeps_folds = False
 
     def __init__(self, contamination=0.1, self_radius=None,
-                 sampling_margin=0.5, random_state=None):
+                 sampling_margin=0.5, random_state=None, calibration_folds=5):
         super().__init__(contamination=contamination)
         self.self_radius = self_radius
         self.sampling_margin = sampling_margin
         self.random_state = random_state
+        self.calibration_folds = calibration_folds
 
     # -- to implement -----------------------------------------------------
     def _fit_detectors(self, space, rng):
@@ -83,6 +112,7 @@ class BaseNSA(BaseDetector):
         self._set_n_classes(y)
         self.n_features_in_ = X.shape[1]
         rng = check_random_state(self.random_state)
+        start = rng.get_state()
 
         nonself = self._nonself_mask(X, y)
         self.scaler_ = MinMaxScaler().fit(X[~nonself])
@@ -97,7 +127,7 @@ class BaseNSA(BaseDetector):
         except Exception:
             self._reset()
             raise
-        self._calibrate(Z)
+        self._calibrate(Z, self._held_out_scores(Z, nonself, rng, start))
         return self
 
     def decision_function(self, X):
@@ -112,14 +142,62 @@ class BaseNSA(BaseDetector):
         """Return True where a detector recognises the sample as non-self.
 
         This is the native negative-selection decision (score > 0). It does
-        not use ``contamination``, unlike :meth:`predict`.
+        not use ``contamination`` or ``threshold_``, unlike :meth:`predict`.
         """
         return self.decision_function(X) > 0
 
     # -- internals --------------------------------------------------------
-    def _calibrate(self, Z):
-        self.decision_scores_ = self._full_score(Z)
+    def _calibrate(self, Z, held_out=None):
+        """Set the threshold from ``held_out`` scores, or from those of ``Z``.
+        """
+        self.decision_scores_ = (self._full_score(Z) if held_out is None
+                                 else held_out)
         self._process_decision_scores()
+
+    def _held_out_scores(self, Z, nonself, rng, start):
+        """Score each training row with detectors generated without it.
+
+        The rows are split into folds. For each fold the detectors are
+        generated again from the other rows, with the random draws, self
+        radius and box of the final fit, so that only the missing rows
+        differ. Returns ``None`` when the training scores must be used.
+        """
+        n_folds = min(self.calibration_folds or 0, int(np.sum(~nonself)))
+        if n_folds < 2:
+            return None
+        fold = np.empty(len(Z), dtype=int)
+        for rows in (np.flatnonzero(~nonself), np.flatnonzero(nonself)):
+            fold[rng.permutation(rows)] = np.arange(len(rows)) % n_folds
+        scores, twins = np.empty(len(Z)), []
+        for index in range(n_folds):
+            held = fold == index
+            twin = self._twin(self.space_.subset(~held[~nonself]),
+                              Z[nonself & ~held])
+            replay = np.random.RandomState()
+            replay.set_state(start)
+            try:
+                twin._fit_detectors(twin.space_, replay)
+            except ValueError as error:
+                warnings.warn(
+                    "threshold_ is set on the training scores, because the "
+                    f"detectors could not be generated for a fold: {error}",
+                    UserWarning, stacklevel=3)
+                return None
+            scores[held] = twin._full_score(Z[held])
+            twins.append(twin)
+        if self._keeps_folds:
+            self._fold_, self._twins_ = fold[~nonself], twins
+        return scores
+
+    def _twin(self, space, nonself_samples):
+        """Return an unfitted copy that shares this detector's scaling."""
+        twin = copy.copy(self)
+        twin._reset()
+        twin.n_features_in_ = self.n_features_in_
+        twin.scaler_ = self.scaler_
+        twin.feature_indices_ = self.feature_indices_
+        twin.space_, twin.nonself_samples_ = space, nonself_samples
+        return twin
 
     def _full_score(self, Z):
         outside = self.space_.outside(Z)
@@ -160,6 +238,12 @@ class BaseNSA(BaseDetector):
 
     def _check_params(self):
         self._check_contamination()
+        folds = self.calibration_folds
+        if folds is not None and (
+                isinstance(folds, bool) or not isinstance(folds, Integral)
+                or folds < 2):
+            raise ValueError("calibration_folds must be None or an integer "
+                             f"of at least 2, got: {folds!r}")
         for name, value in self.get_params(deep=False).items():
             if value is None:
                 continue
@@ -191,7 +275,8 @@ class BaseSphereNSA(BaseNSA):
     Parameters
     ----------
     contamination : float in (0., 0.5], optional (default=0.1)
-        Expected proportion of outliers; places ``threshold_``.
+        Share of samples that :meth:`predict` should flag; places
+        ``threshold_``.
     n_detectors : int, optional (default=128)
         Maximum number of detectors to keep.
     self_radius : float or None, optional (default=None)
@@ -219,11 +304,13 @@ class BaseSphereNSA(BaseNSA):
     """
 
     def __init__(self, contamination=0.1, n_detectors=128, self_radius=None,
-                 max_candidates=None, sampling_margin=0.5, random_state=None):
+                 max_candidates=None, sampling_margin=0.5, random_state=None,
+                 calibration_folds=5):
         super().__init__(contamination=contamination,
                          self_radius=self_radius,
                          sampling_margin=sampling_margin,
-                         random_state=random_state)
+                         random_state=random_state,
+                         calibration_folds=calibration_folds)
         self.n_detectors = n_detectors
         self.max_candidates = max_candidates
 

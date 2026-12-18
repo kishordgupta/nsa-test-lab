@@ -166,9 +166,10 @@ def write_report(rows, path, detectors, optimization_iter):
               "The datasets are small, synthetic and mostly two-dimensional, "
               "so many models score close to 1.0 and small differences in "
               "rank mean little. Use your own data to choose a model.", "",
-              "F1 uses `predict`, whose threshold flags a `contamination` "
-              "share of the clean training data. That causes false alarms "
-              "here, so F1 is low even where the ranking is perfect.", ""]
+              "F1 uses `predict`. Its threshold is set so that about a "
+              "`contamination` share of new normal data is flagged, and "
+              "`contamination` is the share of anomalies in each test set. "
+              "Fit time includes the folds that set this threshold.", ""]
     path.write_text("\n".join(lines), encoding="utf-8")
 
 

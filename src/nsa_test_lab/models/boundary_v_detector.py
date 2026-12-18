@@ -38,13 +38,14 @@ class BoundaryVDetector(VDetector):
     def __init__(self, contamination=0.1, n_detectors=128, self_radius=None,
                  max_candidates=None, sampling_margin=0.5,
                  target_coverage=0.99, confidence=0.95, edge_threshold=0.5,
-                 random_state=None):
+                 random_state=None, calibration_folds=5):
         super().__init__(contamination=contamination, n_detectors=n_detectors,
                          self_radius=self_radius,
                          max_candidates=max_candidates,
                          sampling_margin=sampling_margin,
                          target_coverage=target_coverage,
-                         confidence=confidence, random_state=random_state)
+                         confidence=confidence, random_state=random_state,
+                         calibration_folds=calibration_folds)
         self.edge_threshold = edge_threshold
 
     def _generate(self, space, rng):
