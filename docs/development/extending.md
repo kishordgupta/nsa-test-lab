@@ -37,6 +37,10 @@ print(f"{evaluate(y_test, model.decision_function(X_test))['roc_auc']:.2f}")
 : A NumPy `RandomState`. Use no other source of randomness, so that
   `random_state` makes results repeatable.
 
+`fit` calls `_generate` once for all rows and once more for each of the
+`calibration_folds`, with some rows left out and `rng` rewound to the same
+state. Do not keep state between calls.
+
 Return centers and radii. `self._mature` drops candidates without a positive
 radius and those already covered, and stops at `n_detectors`.
 
@@ -54,7 +58,8 @@ Subclass `BaseNSA` and implement two methods:
 ## Rules
 
 - `__init__` only stores its arguments, under the same names. scikit-learn
-  relies on this.
+  relies on this. Pass the arguments of the base class on to it, including
+  `calibration_folds`.
 - No detector may match a self sample. Raise a `ValueError` if none can be built.
 
 To add your detector to the package, follow

@@ -134,7 +134,7 @@ score(x) = max over detectors j of (radius_j - distance(x, center_j))
 
 A positive score means a detector recognises `x` as non-self. A point outside the box is always non-self. Other shapes use the matching signed margin.
 
-- `predict` compares the score with `threshold_`, which `contamination` places on the training scores, as in PyOD.
+- `predict` compares the score with `threshold_`. `contamination` places it on scores that the training rows get from detectors generated without them (`calibration_folds`), so about that share of new normal data is flagged.
 - `is_nonself` compares it with 0, the native negative selection decision. It ignores `contamination`.
 
 Detectors tolerate every self sample, so training scores are at most 0. The exceptions are `ORNSA`, which may flag training outliers, and `MNSA`, whose populations each see part of the data.

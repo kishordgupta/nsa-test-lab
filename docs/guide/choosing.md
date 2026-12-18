@@ -13,8 +13,8 @@ Start with `VDetector`. Switch when one of these fits better:
 | Same result without a seed | `FBNSA` | Deterministic |
 | Binary or categorical codes | `RChunkNSA`, `BinaryNSA` | Match symbols, not distances |
 
-Before you switch because of false alarms, set a
-[threshold on held-out data](thresholds.md). It is simpler and works with every
+Before you switch because of false alarms, lower
+[`contamination`](thresholds.md). It is simpler and works with every
 detector.
 
 ## Compare on your own data

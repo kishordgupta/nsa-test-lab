@@ -21,7 +21,8 @@ class FuzzyNSA(BaseNSA):
     Parameters
     ----------
     contamination : float in (0., 0.5], optional (default=0.1)
-        Expected proportion of outliers; places ``threshold_``.
+        Share of samples that :meth:`predict` should flag; places
+        ``threshold_``.
     n_detectors : int, optional (default=128)
         Maximum number of rules to keep.
     n_grid : int, optional (default=8)
@@ -52,10 +53,11 @@ class FuzzyNSA(BaseNSA):
 
     def __init__(self, contamination=0.1, n_detectors=128, n_grid=8,
                  rule_size=2, tolerance=0.2, max_candidates=None,
-                 sampling_margin=0.5, random_state=None):
+                 sampling_margin=0.5, random_state=None, calibration_folds=5):
         super().__init__(contamination=contamination,
                          sampling_margin=sampling_margin,
-                         random_state=random_state)
+                         random_state=random_state,
+                         calibration_folds=calibration_folds)
         self.n_detectors = n_detectors
         self.n_grid = n_grid
         self.rule_size = rule_size

@@ -31,7 +31,7 @@ True
 - Load with the same versions of nsa-od and scikit-learn that saved the file.
 - The file contains the scaled training data. Protect it as you would protect
   the data itself.
-- Save your [held-out cut-off](thresholds.md) next to the model.
+- If you set your own [cut-off](thresholds.md), save it next to the model.
 
 ## Reproducible results
 

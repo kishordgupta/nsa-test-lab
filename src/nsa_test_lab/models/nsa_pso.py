@@ -37,13 +37,14 @@ class NSAPSO(PopulationNSA):
     def __init__(self, contamination=0.1, n_detectors=128,
                  optimization_iter=15, self_radius=None, max_candidates=None,
                  sampling_margin=0.5, inertia=0.7, cognitive=1.4, social=1.4,
-                 random_state=None):
+                 random_state=None, calibration_folds=5):
         super().__init__(contamination=contamination, n_detectors=n_detectors,
                          optimization_iter=optimization_iter,
                          self_radius=self_radius,
                          max_candidates=max_candidates,
                          sampling_margin=sampling_margin,
-                         random_state=random_state)
+                         random_state=random_state,
+                         calibration_folds=calibration_folds)
         self.inertia = inertia
         self.cognitive = cognitive
         self.social = social

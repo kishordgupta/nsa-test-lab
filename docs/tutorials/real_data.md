@@ -103,6 +103,7 @@ if you can.
 
 - Compare with a simple baseline before you commit to a detector.
 - With many features, reduce them or use `RChunkNSA`.
-- Set the cut-off on held-out normal data, not on the training data.
+- Set the cut-off on normal data that the detector has not seen. `predict`
+  does this inside `fit`. Here the cases kept back do it.
 
 This is a demonstration of the method, not a diagnostic tool.

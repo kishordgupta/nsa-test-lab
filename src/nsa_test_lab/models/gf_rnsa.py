@@ -37,12 +37,13 @@ class GFRNSA(BaseSphereNSA):
 
     def __init__(self, contamination=0.1, n_detectors=128, leaf_size=8,
                  self_radius=None, max_candidates=None, sampling_margin=0.5,
-                 random_state=None):
+                 random_state=None, calibration_folds=5):
         super().__init__(contamination=contamination, n_detectors=n_detectors,
                          self_radius=self_radius,
                          max_candidates=max_candidates,
                          sampling_margin=sampling_margin,
-                         random_state=random_state)
+                         random_state=random_state,
+                         calibration_folds=calibration_folds)
         self.leaf_size = leaf_size
 
     def _split(self, space):

@@ -37,10 +37,11 @@ belong to another detector are ignored without an error.
 
 ### Too many false alarms
 
-If you use `predict`, switch to a [cut-off on held-out
-data](guide/thresholds.md) or to `is_nonself`. If the rate is still too high,
-raise [`self_radius`](guide/tuning.md), and check that the training data covers
-all normal behaviour.
+If you use `predict`, lower `contamination`: it is the share of new normal data
+that `predict` flags. If you use `is_nonself`, raise
+[`self_radius`](guide/tuning.md). Check that the training data covers all
+normal behaviour, and that `calibration_folds` is not `None`.
+[Scores and thresholds](guide/thresholds.md) has the details.
 
 ### Anomalies are missed
 
@@ -50,9 +51,17 @@ them or try `RChunkNSA`.
 
 ### Changing `contamination` has no effect
 
-Many training rows share the highest score, so small values all give the same
-threshold. [Scores and thresholds](guide/thresholds.md) explains why and what to
-do.
+`contamination` moves only the cut-off of `predict`. It does not change
+`is_nonself`, the scores or the detectors.
+
+With `calibration_folds=None`, many training rows share the highest score, so
+small values all give the same threshold. Keep the default of 5.
+
+### `fit` is slower than in 1.0
+
+`fit` now generates the detectors once more for each of 5 folds, to set the
+threshold of `predict`. If you only use `decision_function` or `is_nonself`,
+pass `calibration_folds=None` to skip this.
 
 ### Results change between runs
 

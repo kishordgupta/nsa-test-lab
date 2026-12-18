@@ -36,13 +36,14 @@ class GANSA(PopulationNSA):
     def __init__(self, contamination=0.1, n_detectors=128,
                  optimization_iter=15, self_radius=None, max_candidates=None,
                  sampling_margin=0.5, crossover_rate=0.8, mutation_scale=0.1,
-                 random_state=None):
+                 random_state=None, calibration_folds=5):
         super().__init__(contamination=contamination, n_detectors=n_detectors,
                          optimization_iter=optimization_iter,
                          self_radius=self_radius,
                          max_candidates=max_candidates,
                          sampling_margin=sampling_margin,
-                         random_state=random_state)
+                         random_state=random_state,
+                         calibration_folds=calibration_folds)
         self.crossover_rate = crossover_rate
         self.mutation_scale = mutation_scale
 

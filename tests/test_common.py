@@ -52,8 +52,9 @@ def test_detects_outliers(name, data):
 
 
 def test_training_scores_match_decision_function(name, data):
+    """Without calibration folds, as in PyOD."""
     X_train, _, _ = data
-    model = make(name).fit(X_train)
+    model = make(name, calibration_folds=None).fit(X_train)
     assert np.allclose(model.decision_scores_,
                        model.decision_function(X_train))
 

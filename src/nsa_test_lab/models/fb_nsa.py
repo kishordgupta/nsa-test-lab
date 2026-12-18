@@ -23,7 +23,8 @@ class FBNSA(BaseNSA):
     Parameters
     ----------
     contamination : float in (0., 0.5], optional (default=0.1)
-        Expected proportion of outliers; places ``threshold_``.
+        Share of samples that :meth:`predict` should flag; places
+        ``threshold_``.
     self_radius : float or None, optional (default=None)
         Radius around each self sample in scaled space; ``None`` estimates
         it from the data.
@@ -55,11 +56,12 @@ class FBNSA(BaseNSA):
 
     def __init__(self, contamination=0.1, detector_size="constant",
                  cell_size=None, self_radius=None, sampling_margin=0.5,
-                 random_state=None):
+                 random_state=None, calibration_folds=5):
         super().__init__(contamination=contamination,
                          self_radius=self_radius,
                          sampling_margin=sampling_margin,
-                         random_state=random_state)
+                         random_state=random_state,
+                         calibration_folds=calibration_folds)
         self.detector_size = detector_size
         self.cell_size = cell_size
 

@@ -110,7 +110,7 @@ def test_confirmed_nonself_is_learned(name, data):
     point = missed[:1]
     model.partial_fit(point, [1])
     assert model.is_nonself(point)[0]
-    assert model.decision_scores_.max() <= 1e-9
+    assert model.decision_function(X_train).max() <= 1e-9
 
 
 def test_partial_fit_label_validation(data):

@@ -41,12 +41,14 @@ class ORNSA(BaseSphereNSA):
 
     def __init__(self, contamination=0.1, n_detectors=128, self_radius=None,
                  max_candidates=None, sampling_margin=0.5,
-                 outlier_fraction=0.05, random_state=None):
+                 outlier_fraction=0.05, random_state=None,
+                 calibration_folds=5):
         super().__init__(contamination=contamination, n_detectors=n_detectors,
                          self_radius=self_radius,
                          max_candidates=max_candidates,
                          sampling_margin=sampling_margin,
-                         random_state=random_state)
+                         random_state=random_state,
+                         calibration_folds=calibration_folds)
         self.outlier_fraction = outlier_fraction
 
     def _generate(self, space, rng):

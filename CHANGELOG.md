@@ -2,19 +2,42 @@
 
 This project follows [Semantic Versioning](https://semver.org).
 
-## Unreleased
+## 1.1.0 (unreleased)
+
+### Changed
+
+- `predict` now flags about a `contamination` share of new normal data. In 1.0
+  the threshold was placed on the scores of the training rows, which the
+  detectors are built to avoid, so new normal data was flagged far more often.
+  Averaged over all 43 detectors on fresh normal data, `predict` with
+  `contamination=0.01` flagged 18.0% in 1.0 and flags 1.2% now. With
+  `contamination=0.1` it flagged 22.3% and flags 8.0% now.
+- To set the threshold, `fit` scores each training row with detectors that
+  were generated without it. Fitting takes five to six times longer.
+- With fewer false alarms, `predict` also flags fewer anomalies at the same
+  `contamination`: 80.9% instead of 88.7% in the same measurement at 0.01.
+  Raise `contamination` to trade one for the other.
+- **Results that depend on the threshold differ from 1.0:** `threshold_`,
+  `labels_`, `decision_scores_`, `predict`, `fit_predict`, `predict_proba` and
+  `predict_confidence`. The detectors, `decision_function` and `is_nonself` are
+  the same as in 1.0 for the same `random_state`.
+- `partial_fit` keeps the threshold valid while the detector learns. Online
+  detectors store the detectors of every fold for this, so fitted `NSSAC`,
+  `OALFBNSA` and `OALIDetector` objects are larger.
 
 ### Added
 
+- `calibration_folds` on every detector (default 5). `None` places the
+  threshold on the training scores, as 1.0 and PyOD do.
 - A documentation site with a user guide, a tutorial and an API reference:
   <https://kishordgupta.github.io/nsa-test-lab/>.
-- `examples/false_alarm_rates.py`, which compares ways to set a threshold.
+- `examples/false_alarm_rates.py`, which measures false alarms for each way to
+  raise an alarm.
 
 ### Fixed
 
 - The README said that `contamination` is the false alarm rate on clean data.
-  For many detectors `predict` flags much more. The documentation now gives
-  measured rates and recommends a cut-off on held-out data.
+  That was not true in 1.0. It is now what `predict` aims at.
 
 ## 1.0.1 (2026-12-17)
 
