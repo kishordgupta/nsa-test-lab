@@ -3,7 +3,8 @@
 Negative selection algorithms (NSA) for anomaly detection in Python, with the
 same API as [PyOD](https://github.com/yzhao062/pyod).
 
-**[Documentation](https://kishordgupta.github.io/nsa-test-lab/)**
+**[Documentation](https://kishordgupta.github.io/nsa-test-lab/)** ·
+**[Live demo](https://kishordgupta.github.io/nsa-od-js/demo/)**
 
 [![test](https://github.com/kishordgupta/nsa-test-lab/actions/workflows/test.yml/badge.svg)](https://github.com/kishordgupta/nsa-test-lab/actions/workflows/test.yml)
 [![docs](https://github.com/kishordgupta/nsa-test-lab/actions/workflows/docs.yml/badge.svg)](https://kishordgupta.github.io/nsa-test-lab/)
@@ -25,6 +26,15 @@ pip install nsa-od
 ```
 
 The package is called `nsa-od` on PyPI and imported as `nsa_test_lab`.
+
+## Try it in the browser
+
+The [live demo](https://kishordgupta.github.io/nsa-od-js/demo/) fits any of the
+43 detectors on two-dimensional data and draws the region it flags. You can
+load your own CSV file. It runs on
+[nsa-od for JavaScript](https://github.com/kishordgupta/nsa-od-js), a port of
+this library with the same detectors and the same API; nothing is installed
+and no data leaves the page.
 
 ## Use
 

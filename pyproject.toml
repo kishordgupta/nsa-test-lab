@@ -61,6 +61,7 @@ nsa-gui = "nsa_test_lab.gui:main"
 [project.urls]
 Homepage = "https://github.com/kishordgupta/nsa-test-lab"
 Documentation = "https://kishordgupta.github.io/nsa-test-lab/"
+Demo = "https://kishordgupta.github.io/nsa-od-js/demo/"
 Issues = "https://github.com/kishordgupta/nsa-test-lab/issues"
 Changelog = "https://github.com/kishordgupta/nsa-test-lab/blob/main/CHANGELOG.md"
 

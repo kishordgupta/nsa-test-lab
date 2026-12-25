@@ -2,7 +2,7 @@
 
 This project follows [Semantic Versioning](https://semver.org).
 
-## 1.1.0 (unreleased)
+## 1.1.0 (2026-12-25)
 
 ### Changed
 
@@ -31,6 +31,8 @@ This project follows [Semantic Versioning](https://semver.org).
   threshold on the training scores, as 1.0 and PyOD do.
 - A documentation site with a user guide, a tutorial and an API reference:
   <https://kishordgupta.github.io/nsa-test-lab/>.
+- A link to the [live demo](https://kishordgupta.github.io/nsa-od-js/demo/),
+  which runs the JavaScript port of this library in the browser.
 - `examples/false_alarm_rates.py`, which measures false alarms for each way to
   raise an alarm.
 
