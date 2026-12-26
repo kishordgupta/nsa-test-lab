@@ -1,0 +1,8 @@
+{
+  "name": "nsa-od-paper-experiments",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "nsa-od": "0.1.1"
+  }
+}

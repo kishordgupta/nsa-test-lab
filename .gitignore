@@ -13,3 +13,9 @@ venv/
 reports/*.tmp
 docs/_build/
 docs/api/generated/
+paper/experiments/node_modules/
+paper/experiments/data/
+paper/experiments/results/cross_language.json
+paper/experiments/results/chaotic_recorded.json
+paper/figures/*.pdf
+paper/figures/*.png

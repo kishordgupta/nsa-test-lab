@@ -1,0 +1,927 @@
+dataset,seed,model,config,status,roc_auc,roc_auc_half1,roc_auc_half2,seconds
+ionosphere,0,1-NN,0,ok,0.974427,0.970370,0.979541,0.02
+ionosphere,0,1-NN,1,ok,0.974427,0.970370,0.979541,0.00
+ionosphere,0,1-NN,2,ok,0.977249,0.972487,0.983069,0.00
+ionosphere,0,1-NN,3,ok,0.977337,0.972840,0.983069,0.00
+ionosphere,0,1-NN,4,ok,0.980423,0.978131,0.983774,0.00
+ionosphere,0,1-NN,5,ok,0.960053,0.961905,0.956614,0.00
+ionosphere,0,1-NN,6,ok,0.932099,0.938272,0.927690,0.00
+ionosphere,0,1-NN,7,ok,0.964903,0.964727,0.963668,0.00
+ionosphere,0,1-NN,8,ok,0.978307,0.973545,0.984832,0.00
+ionosphere,0,1-NN,9,ok,0.983774,0.977778,0.987654,0.00
+ionosphere,0,1-NN,10,ok,0.985714,0.978483,0.989771,0.00
+ionosphere,0,1-NN,11,ok,0.926543,0.930864,0.919577,0.00
+ionosphere,0,1-NN,12,ok,0.884568,0.902998,0.857143,0.00
+ionosphere,0,1-NN,13,ok,0.982275,0.976014,0.984832,0.00
+ionosphere,0,LOF,0,ok,0.967372,0.955203,0.977072,0.00
+ionosphere,0,LOF,1,ok,0.972663,0.966138,0.981305,0.00
+ionosphere,0,LOF,2,ok,0.947795,0.954497,0.938977,0.01
+ionosphere,0,LOF,3,ok,0.952469,0.935450,0.976367,0.00
+ionosphere,0,LOF,4,ok,0.933510,0.933686,0.934744,0.01
+ionosphere,0,LOF,5,ok,0.926014,0.895591,0.959788,0.00
+ionosphere,0,LOF,6,ok,0.903351,0.895591,0.926279,0.00
+ionosphere,0,LOF,7,ok,0.953439,0.935802,0.980247,0.00
+ionosphere,0,LOF,8,ok,0.971693,0.963668,0.978131,0.00
+ionosphere,0,LOF,9,ok,0.823942,0.850617,0.792416,0.00
+ionosphere,0,LOF,10,ok,0.967813,0.965432,0.972487,0.00
+ionosphere,0,LOF,11,ok,0.749295,0.802116,0.691358,0.00
+ionosphere,0,IsolationForest,0,ok,0.923545,0.934039,0.913580,0.05
+ionosphere,0,IsolationForest,1,ok,0.891446,0.910758,0.863139,0.10
+ionosphere,0,IsolationForest,2,ok,0.921869,0.930864,0.913228,0.11
+ionosphere,0,IsolationForest,3,ok,0.912698,0.922751,0.897707,0.11
+ionosphere,0,IsolationForest,4,ok,0.916314,0.928395,0.902293,0.11
+ionosphere,0,IsolationForest,5,ok,0.878571,0.899471,0.852910,0.21
+ionosphere,0,IsolationForest,6,ok,0.937390,0.942504,0.930864,0.03
+ionosphere,0,IsolationForest,7,ok,0.912522,0.925573,0.894885,0.21
+ionosphere,0,IsolationForest,8,ok,0.896561,0.913933,0.876543,0.03
+ionosphere,0,IsolationForest,9,ok,0.905379,0.919929,0.885714,0.05
+ionosphere,0,IsolationForest,10,ok,0.915344,0.927690,0.899824,0.20
+ionosphere,0,IsolationForest,11,ok,0.906702,0.916049,0.893827,0.10
+ionosphere,0,IsolationForest,12,ok,0.921869,0.930864,0.913228,0.12
+ionosphere,0,IsolationForest,13,ok,0.901940,0.914991,0.882540,0.07
+ionosphere,0,IsolationForest,14,ok,0.912081,0.925573,0.896296,0.23
+ionosphere,0,IsolationForest,15,ok,0.919136,0.924515,0.911817,0.03
+ionosphere,0,IsolationForest,16,ok,0.934303,0.939683,0.928042,0.03
+ionosphere,0,IsolationForest,17,ok,0.916314,0.928395,0.902293,0.11
+ionosphere,0,IsolationForest,18,ok,0.937390,0.942504,0.930864,0.03
+ionosphere,0,IsolationForest,19,ok,0.917284,0.927337,0.904762,0.22
+ionosphere,0,OneClassSVM,0,ok,0.961728,0.947443,0.973898,0.00
+ionosphere,0,OneClassSVM,1,ok,0.918783,0.914638,0.919224,0.00
+ionosphere,0,OneClassSVM,2,ok,0.970635,0.962434,0.980247,0.00
+ionosphere,0,OneClassSVM,3,ok,0.931570,0.925220,0.936861,0.00
+ionosphere,0,OneClassSVM,4,ok,0.944885,0.935450,0.954145,0.00
+ionosphere,0,OneClassSVM,5,ok,0.973104,0.956261,0.989418,0.00
+ionosphere,0,OneClassSVM,6,ok,0.924515,0.920635,0.926984,0.00
+ionosphere,0,OneClassSVM,7,ok,0.970635,0.962434,0.980247,0.00
+ionosphere,0,OneClassSVM,8,ok,0.976543,0.962963,0.990123,0.00
+ionosphere,0,OneClassSVM,9,ok,0.970635,0.962434,0.980247,0.00
+ionosphere,0,OneClassSVM,10,ok,0.970679,0.962610,0.980247,0.00
+ionosphere,0,OneClassSVM,11,ok,0.977072,0.963316,0.990829,0.00
+ionosphere,0,OneClassSVM,12,ok,0.976543,0.971076,0.984127,0.00
+ionosphere,0,OneClassSVM,13,ok,0.931658,0.925573,0.935802,0.00
+ionosphere,0,OneClassSVM,14,ok,0.976631,0.962963,0.990123,0.00
+ionosphere,0,OneClassSVM,15,ok,0.980511,0.966490,0.992240,0.00
+ionosphere,0,OneClassSVM,16,ok,0.924691,0.919224,0.927337,0.00
+ionosphere,0,OneClassSVM,17,ok,0.952646,0.939330,0.963668,0.00
+ionosphere,0,OneClassSVM,18,ok,0.970635,0.962434,0.980247,0.00
+ionosphere,0,OneClassSVM,19,ok,0.976543,0.971076,0.984127,0.00
+ionosphere,0,BinaryNSA,0,ok,0.712037,0.699295,0.723457,0.02
+ionosphere,0,BinaryNSA,1,ok,0.934303,0.908466,0.960317,0.02
+ionosphere,0,BinaryNSA,2,ok,0.883554,0.869136,0.898236,0.06
+ionosphere,0,BinaryNSA,3,ok,0.946958,0.906526,0.991534,0.10
+ionosphere,0,BinaryNSA,4,ok,0.948545,0.939859,0.956966,0.50
+ionosphere,0,BinaryNSA,5,ok,0.908730,0.904762,0.912698,0.01
+ionosphere,0,BinaryNSA,6,ok,0.911332,0.916755,0.905467,0.07
+ionosphere,0,BinaryNSA,7,ok,0.930600,0.927160,0.935097,0.01
+ionosphere,0,BinaryNSA,8,ok,0.861023,0.850441,0.870723,0.02
+ionosphere,0,BinaryNSA,9,ok,0.951058,0.950265,0.951675,0.03
+ionosphere,0,BinaryNSA,10,ok,0.919004,0.925573,0.913933,0.01
+ionosphere,0,BinaryNSA,11,ok,0.945591,0.940035,0.951323,0.02
+ionosphere,0,BinaryNSA,12,ok,0.904762,0.879365,0.926279,0.26
+ionosphere,0,BinaryNSA,13,ok,0.861023,0.850441,0.870723,0.02
+ionosphere,0,BinaryNSA,14,ok,0.922751,0.911993,0.933333,0.54
+ionosphere,0,BinaryNSA,15,ok,0.904762,0.879365,0.926279,0.26
+ionosphere,0,BinaryNSA,16,ok,0.870855,0.889594,0.853263,0.02
+ionosphere,0,BinaryNSA,17,ok,0.945150,0.926631,0.966314,0.06
+ionosphere,0,BinaryNSA,18,ok,0.949074,0.946561,0.951675,0.02
+ionosphere,0,BinaryNSA,19,ok,0.934215,0.916578,0.952381,0.01
+ionosphere,0,RChunkNSA,0,ok,0.977028,0.968254,0.985538,0.06
+ionosphere,0,RChunkNSA,1,ok,0.971252,0.962434,0.979894,0.08
+ionosphere,0,RChunkNSA,2,ok,0.974250,0.959612,0.988007,0.08
+ionosphere,0,RChunkNSA,3,ok,0.979056,0.963492,0.992769,0.12
+ionosphere,0,RChunkNSA,4,ok,0.978968,0.968607,0.989594,0.10
+ionosphere,0,RChunkNSA,5,ok,0.976235,0.970547,0.982011,0.15
+ionosphere,0,RChunkNSA,6,ok,0.980026,0.968783,0.990476,0.29
+ionosphere,0,RChunkNSA,7,ok,0.958025,0.950088,0.965961,0.01
+ionosphere,0,RChunkNSA,8,ok,0.972002,0.963668,0.981481,0.16
+ionosphere,0,RChunkNSA,9,ok,0.977381,0.973369,0.982363,0.25
+ionosphere,0,RChunkNSA,10,ok,0.972399,0.964374,0.980600,0.13
+ionosphere,0,RChunkNSA,11,ok,0.958201,0.950265,0.966138,0.01
+ionosphere,0,RChunkNSA,12,ok,0.955247,0.952028,0.958730,0.01
+ionosphere,0,RChunkNSA,13,ok,0.979145,0.966667,0.991182,0.05
+ionosphere,0,RChunkNSA,14,ok,0.958995,0.955556,0.962434,0.01
+ionosphere,0,RChunkNSA,15,ok,0.979365,0.973016,0.986420,0.12
+ionosphere,0,RChunkNSA,16,ok,0.977425,0.972487,0.983422,0.46
+ionosphere,0,RChunkNSA,17,ok,0.955247,0.952028,0.958730,0.01
+ionosphere,0,RChunkNSA,18,ok,0.958995,0.955556,0.962434,0.01
+ionosphere,0,RChunkNSA,19,ok,0.980159,0.965785,0.992945,0.22
+ionosphere,0,RNSA,0,ok,0.816314,0.851146,0.785185,0.04
+ionosphere,0,RNSA,1,ok,0.910582,0.902646,0.917108,0.02
+ionosphere,0,RNSA,2,ok,0.921781,0.904762,0.941093,0.17
+ionosphere,0,RNSA,3,ok,0.744004,0.762257,0.723810,0.23
+ionosphere,0,RNSA,4,ok,0.796649,0.808818,0.782363,0.17
+ionosphere,0,RNSA,5,ok,0.956349,0.944621,0.967549,0.15
+ionosphere,0,RNSA,6,ok,0.913139,0.920988,0.906173,0.01
+ionosphere,0,RNSA,7,ok,0.859083,0.859612,0.857848,0.02
+ionosphere,0,RNSA,8,ok,0.917372,0.912875,0.921693,0.41
+ionosphere,0,RNSA,9,ok,0.972487,0.971429,0.976720,0.41
+ionosphere,0,RNSA,10,ok,0.831041,0.815520,0.850794,0.02
+ionosphere,0,RNSA,11,ok,0.977778,0.974603,0.981658,0.01
+ionosphere,0,RNSA,12,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.08
+ionosphere,0,RNSA,13,ok,0.885979,0.889594,0.882187,0.01
+ionosphere,0,RNSA,14,ok,0.794268,0.795062,0.791534,0.02
+ionosphere,0,RNSA,15,ok,0.837831,0.853616,0.824339,0.14
+ionosphere,0,RNSA,16,ok,0.965961,0.954850,0.975309,0.45
+ionosphere,0,RNSA,17,ok,0.836861,0.851146,0.821164,0.02
+ionosphere,0,RNSA,18,ok,0.899471,0.897002,0.900882,0.01
+ionosphere,0,RNSA,19,ok,0.908730,0.905467,0.909347,0.01
+ionosphere,0,RRNSA,0,ok,0.733774,0.814462,0.649030,0.06
+ionosphere,0,RRNSA,1,ok,0.911464,0.901587,0.920635,0.01
+ionosphere,0,RRNSA,2,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.00
+ionosphere,0,RRNSA,3,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.00
+ionosphere,0,RRNSA,4,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.00
+ionosphere,0,RRNSA,5,ok,0.970282,0.959083,0.980952,0.01
+ionosphere,0,RRNSA,6,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.01
+ionosphere,0,RRNSA,7,ok,0.802910,0.827866,0.771781,0.01
+ionosphere,0,RRNSA,8,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.00
+ionosphere,0,RRNSA,9,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.01
+ionosphere,0,RRNSA,10,ok,0.787831,0.814815,0.754850,0.02
+ionosphere,0,RRNSA,11,ok,0.909524,0.910758,0.906173,0.01
+ionosphere,0,RRNSA,12,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.01
+ionosphere,0,RRNSA,13,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.01
+ionosphere,0,RRNSA,14,ok,0.967725,0.961552,0.974250,0.01
+ionosphere,0,RRNSA,15,ok,0.775661,0.817284,0.728042,0.01
+ionosphere,0,RRNSA,16,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.01
+ionosphere,0,RRNSA,17,ok,0.907848,0.902998,0.909347,0.29
+ionosphere,0,RRNSA,18,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.01
+ionosphere,0,RRNSA,19,ok,0.749206,0.758730,0.745679,0.01
+ionosphere,0,VDetector,0,ok,0.888360,0.880423,0.905115,0.01
+ionosphere,0,VDetector,1,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.01
+ionosphere,0,VDetector,2,ok,0.971605,0.966490,0.976720,0.02
+ionosphere,0,VDetector,3,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.01
+ionosphere,0,VDetector,4,ok,0.929718,0.931217,0.927337,0.01
+ionosphere,0,VDetector,5,ok,0.888360,0.880423,0.905115,0.01
+ionosphere,0,VDetector,6,ok,0.935802,0.931570,0.938977,0.02
+ionosphere,0,VDetector,7,ok,0.929718,0.931217,0.927337,0.01
+ionosphere,0,VDetector,8,ok,0.927866,0.918166,0.936155,0.01
+ionosphere,0,VDetector,9,ok,0.816314,0.839859,0.797884,0.01
+ionosphere,0,VDetector,10,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.00
+ionosphere,0,VDetector,11,ok,0.816314,0.839859,0.797884,0.01
+ionosphere,0,VDetector,12,ok,0.864727,0.869841,0.865961,0.01
+ionosphere,0,VDetector,13,ok,0.932011,0.931570,0.928395,0.01
+ionosphere,0,VDetector,14,ok,0.972222,0.967196,0.976367,0.01
+ionosphere,0,VDetector,15,ok,0.935802,0.931570,0.938977,0.01
+ionosphere,0,VDetector,16,ok,0.816314,0.839859,0.797884,0.01
+ionosphere,0,VDetector,17,ok,0.973986,0.970018,0.977425,0.01
+ionosphere,0,VDetector,18,ok,0.819929,0.837037,0.802822,0.01
+ionosphere,0,VDetector,19,ok,0.846825,0.843739,0.853263,0.01
+ionosphere,0,BoundaryVDetector,0,ok,0.902910,0.889947,0.914638,0.01
+ionosphere,0,BoundaryVDetector,1,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.01
+ionosphere,0,BoundaryVDetector,2,ok,0.838889,0.841975,0.838801,0.01
+ionosphere,0,BoundaryVDetector,3,ok,0.974250,0.971429,0.977778,0.02
+ionosphere,0,BoundaryVDetector,4,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.01
+ionosphere,0,BoundaryVDetector,5,ok,0.866402,0.878307,0.862081,0.01
+ionosphere,0,BoundaryVDetector,6,ok,0.918430,0.915344,0.918871,0.01
+ionosphere,0,BoundaryVDetector,7,ok,0.917813,0.920635,0.913933,0.01
+ionosphere,0,BoundaryVDetector,8,ok,0.866755,0.869841,0.861728,0.01
+ionosphere,0,BoundaryVDetector,9,ok,0.884832,0.883951,0.885362,0.01
+ionosphere,0,BoundaryVDetector,10,ok,0.903351,0.900529,0.905820,0.01
+ionosphere,0,BoundaryVDetector,11,ok,0.923457,0.918871,0.926279,0.01
+ionosphere,0,BoundaryVDetector,12,ok,0.941270,0.928395,0.951323,0.02
+ionosphere,0,BoundaryVDetector,13,ok,0.820811,0.839506,0.803175,0.01
+ionosphere,0,BoundaryVDetector,14,ok,0.924780,0.921340,0.928042,0.01
+ionosphere,0,BoundaryVDetector,15,ok,0.925750,0.918519,0.933686,0.01
+ionosphere,0,BoundaryVDetector,16,ok,0.935273,0.923810,0.946384,0.02
+ionosphere,0,BoundaryVDetector,17,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.01
+ionosphere,0,BoundaryVDetector,18,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.01
+ionosphere,0,BoundaryVDetector,19,ok,0.842681,0.851499,0.836684,0.01
+ionosphere,0,IVRNSA,0,ok,0.888360,0.880423,0.905115,0.01
+ionosphere,0,IVRNSA,1,ok,0.816314,0.839859,0.797884,0.00
+ionosphere,0,IVRNSA,2,ok,0.867549,0.874074,0.868078,0.01
+ionosphere,0,IVRNSA,3,ok,0.929718,0.931217,0.927337,0.01
+ionosphere,0,IVRNSA,4,ok,0.974515,0.970723,0.977425,0.01
+ionosphere,0,IVRNSA,5,ok,0.935450,0.929453,0.937213,0.01
+ionosphere,0,IVRNSA,6,ok,0.893474,0.891005,0.898413,0.01
+ionosphere,0,IVRNSA,7,ok,0.941182,0.929806,0.948854,0.02
+ionosphere,0,IVRNSA,8,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.04
+ionosphere,0,IVRNSA,9,ok,0.929718,0.931217,0.927337,0.01
+ionosphere,0,IVRNSA,10,ok,0.918871,0.919224,0.919224,0.00
+ionosphere,0,IVRNSA,11,ok,0.846825,0.843739,0.853263,0.01
+ionosphere,0,IVRNSA,12,ok,0.911111,0.906526,0.922399,0.03
+ionosphere,0,IVRNSA,13,ok,0.973986,0.970018,0.977425,0.01
+ionosphere,0,IVRNSA,14,ok,0.929718,0.931217,0.927337,0.01
+ionosphere,0,IVRNSA,15,ok,0.937037,0.928395,0.949912,0.03
+ionosphere,0,IVRNSA,16,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.02
+ionosphere,0,IVRNSA,17,ok,0.935802,0.931570,0.938977,0.03
+ionosphere,0,IVRNSA,18,ok,0.841358,0.842681,0.845855,0.01
+ionosphere,0,IVRNSA,19,ok,0.846825,0.843739,0.853263,0.01
+ionosphere,0,BIORVNSA,0,ok,0.900882,0.885009,0.917460,0.02
+ionosphere,0,BIORVNSA,1,ok,0.941270,0.936861,0.943915,0.26
+ionosphere,0,BIORVNSA,2,ok,0.878219,0.879365,0.884303,0.03
+ionosphere,0,BIORVNSA,3,ok,0.837743,0.835979,0.837390,0.01
+ionosphere,0,BIORVNSA,4,ok,0.927425,0.917460,0.936155,0.01
+ionosphere,0,BIORVNSA,5,ok,0.893915,0.893827,0.898060,0.07
+ionosphere,0,BIORVNSA,6,ok,0.975220,0.971781,0.978483,0.01
+ionosphere,0,BIORVNSA,7,ok,0.902028,0.901235,0.903704,0.07
+ionosphere,0,BIORVNSA,8,ok,0.922310,0.926984,0.916755,0.01
+ionosphere,0,BIORVNSA,9,ok,0.919753,0.918519,0.920282,0.01
+ionosphere,0,BIORVNSA,10,ok,0.925661,0.923457,0.928748,0.01
+ionosphere,0,BIORVNSA,11,ok,0.928660,0.931570,0.924162,0.02
+ionosphere,0,BIORVNSA,12,ok,0.915697,0.911817,0.921693,0.27
+ionosphere,0,BIORVNSA,13,ok,0.974427,0.971429,0.978131,0.01
+ionosphere,0,BIORVNSA,14,ok,0.920370,0.925573,0.913933,0.01
+ionosphere,0,BIORVNSA,15,ok,0.941093,0.931217,0.948854,0.25
+ionosphere,0,BIORVNSA,16,ok,0.972310,0.968254,0.976720,0.08
+ionosphere,0,BIORVNSA,17,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.01
+ionosphere,0,BIORVNSA,18,ok,0.973810,0.970018,0.977778,0.01
+ionosphere,0,BIORVNSA,19,ok,0.941093,0.931217,0.949206,0.23
+ionosphere,0,RENNSA,0,ok,0.886508,0.866667,0.907584,0.02
+ionosphere,0,RENNSA,1,ok,0.885979,0.877249,0.900529,0.01
+ionosphere,0,RENNSA,2,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.01
+ionosphere,0,RENNSA,3,ok,0.935450,0.914638,0.954850,0.02
+ionosphere,0,RENNSA,4,ok,0.971693,0.966490,0.977425,0.22
+ionosphere,0,RENNSA,5,ok,0.971517,0.966138,0.977778,0.21
+ionosphere,0,RENNSA,6,ok,0.975220,0.970018,0.982011,0.01
+ionosphere,0,RENNSA,7,ok,0.974339,0.968959,0.980247,0.02
+ionosphere,0,RENNSA,8,ok,0.846737,0.848325,0.845855,0.01
+ionosphere,0,RENNSA,9,ok,0.939859,0.929806,0.950617,0.23
+ionosphere,0,RENNSA,10,ok,0.876014,0.877954,0.878660,0.01
+ionosphere,0,RENNSA,11,ok,0.891623,0.879012,0.912169,0.01
+ionosphere,0,RENNSA,12,ok,0.939153,0.920635,0.956261,0.06
+ionosphere,0,RENNSA,13,ok,0.910317,0.901235,0.923810,0.06
+ionosphere,0,RENNSA,14,ok,0.931658,0.921340,0.941093,0.01
+ionosphere,0,RENNSA,15,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.00
+ionosphere,0,RENNSA,16,ok,0.965432,0.958730,0.971781,0.01
+ionosphere,0,RENNSA,17,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.01
+ionosphere,0,RENNSA,18,ok,0.971076,0.962963,0.979541,0.27
+ionosphere,0,RENNSA,19,ok,0.933333,0.923810,0.943210,0.19
+ionosphere,0,GridNSA,0,ok,0.743651,0.756261,0.732628,0.01
+ionosphere,0,GridNSA,1,ok,0.926102,0.910935,0.941446,0.01
+ionosphere,0,GridNSA,2,ok,0.967284,0.963316,0.971781,0.01
+ionosphere,0,GridNSA,3,ok,0.910891,0.912875,0.908995,0.01
+ionosphere,0,GridNSA,4,ok,0.910317,0.904056,0.916578,0.01
+ionosphere,0,GridNSA,5,ok,0.828042,0.820106,0.839859,0.01
+ionosphere,0,GridNSA,6,ok,0.962346,0.959788,0.966138,0.01
+ionosphere,0,GridNSA,7,ok,0.830511,0.819048,0.841270,0.01
+ionosphere,0,GridNSA,8,ok,0.796693,0.814109,0.782540,0.01
+ionosphere,0,GridNSA,9,ok,0.767504,0.772310,0.758377,0.01
+ionosphere,0,GridNSA,10,ok,0.917901,0.899118,0.936508,0.01
+ionosphere,0,GridNSA,11,ok,0.973810,0.966138,0.980247,0.01
+ionosphere,0,GridNSA,12,ok,0.899691,0.888536,0.911464,0.01
+ionosphere,0,GridNSA,13,ok,0.755379,0.775485,0.733686,0.01
+ionosphere,0,GridNSA,14,ok,0.971914,0.965079,0.977954,0.02
+ionosphere,0,GridNSA,15,ok,0.872134,0.868959,0.874956,0.01
+ionosphere,0,GridNSA,16,ok,0.904012,0.908818,0.897531,0.02
+ionosphere,0,GridNSA,17,ok,0.675882,0.673721,0.678660,0.01
+ionosphere,0,GridNSA,18,ok,0.868959,0.867196,0.870723,0.01
+ionosphere,0,GridNSA,19,ok,0.972443,0.973721,0.971076,0.01
+ionosphere,0,GFRNSA,0,ok,0.795150,0.777778,0.819400,0.02
+ionosphere,0,GFRNSA,1,ok,0.853704,0.835273,0.875838,0.06
+ionosphere,0,GFRNSA,2,ok,0.976014,0.972487,0.979189,0.22
+ionosphere,0,GFRNSA,3,ok,0.855820,0.866667,0.846914,0.01
+ionosphere,0,GFRNSA,4,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.01
+ionosphere,0,GFRNSA,5,ok,0.820459,0.846561,0.795062,0.02
+ionosphere,0,GFRNSA,6,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.01
+ionosphere,0,GFRNSA,7,ok,0.969312,0.963668,0.976367,0.01
+ionosphere,0,GFRNSA,8,ok,0.968254,0.966843,0.969665,0.02
+ionosphere,0,GFRNSA,9,ok,0.902557,0.891358,0.912522,0.20
+ionosphere,0,GFRNSA,10,ok,0.979453,0.982716,0.975661,0.02
+ionosphere,0,GFRNSA,11,ok,0.906173,0.903704,0.905115,0.20
+ionosphere,0,GFRNSA,12,ok,0.874603,0.886420,0.861728,0.02
+ionosphere,0,GFRNSA,13,ok,0.825573,0.832451,0.817989,0.02
+ionosphere,0,GFRNSA,14,ok,0.973898,0.969312,0.979541,0.02
+ionosphere,0,GFRNSA,15,ok,0.807496,0.783422,0.841975,0.02
+ionosphere,0,GFRNSA,16,ok,0.934039,0.931570,0.933333,0.05
+ionosphere,0,GFRNSA,17,ok,0.904762,0.898765,0.908995,0.05
+ionosphere,0,GFRNSA,18,ok,0.976102,0.974603,0.977425,0.06
+ionosphere,0,GFRNSA,19,ok,0.927866,0.918166,0.936155,0.01
+ionosphere,0,GBRNSA,0,ok,0.888360,0.880423,0.905115,0.01
+ionosphere,0,GBRNSA,1,ok,0.892504,0.891005,0.896649,0.01
+ionosphere,0,GBRNSA,2,ok,0.941182,0.929806,0.948854,0.02
+ionosphere,0,GBRNSA,3,ok,0.972310,0.964374,0.979189,0.01
+ionosphere,0,GBRNSA,4,ok,0.932716,0.909700,0.958730,0.01
+ionosphere,0,GBRNSA,5,ok,0.937037,0.928395,0.949912,0.02
+ionosphere,0,GBRNSA,6,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.01
+ionosphere,0,GBRNSA,7,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.02
+ionosphere,0,GBRNSA,8,ok,0.972310,0.967901,0.976014,0.01
+ionosphere,0,GBRNSA,9,ok,0.871517,0.868430,0.876190,0.01
+ionosphere,0,GBRNSA,10,ok,0.846825,0.843739,0.853263,0.01
+ionosphere,0,GBRNSA,11,ok,0.935273,0.930159,0.938977,0.03
+ionosphere,0,GBRNSA,12,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.02
+ionosphere,0,GBRNSA,13,ok,0.897972,0.888183,0.911464,0.01
+ionosphere,0,GBRNSA,14,ok,0.934303,0.932275,0.933333,0.01
+ionosphere,0,GBRNSA,15,ok,0.846825,0.843739,0.853263,0.01
+ionosphere,0,GBRNSA,16,ok,0.827249,0.841270,0.812346,0.01
+ionosphere,0,GBRNSA,17,ok,0.819929,0.837037,0.802822,0.01
+ionosphere,0,GBRNSA,18,ok,0.929718,0.931217,0.927337,0.01
+ionosphere,0,GBRNSA,19,ok,0.974162,0.970370,0.977778,0.01
+ionosphere,0,MatrixNSA,0,ok,0.944665,0.940917,0.949735,0.01
+ionosphere,0,MatrixNSA,1,ok,0.880247,0.872840,0.888007,0.01
+ionosphere,0,MatrixNSA,2,ok,0.950176,0.935802,0.962081,0.02
+ionosphere,0,MatrixNSA,3,ok,0.928086,0.932981,0.925750,0.01
+ionosphere,0,MatrixNSA,4,ok,0.954409,0.943034,0.967372,0.04
+ionosphere,0,MatrixNSA,5,ok,0.939374,0.936861,0.942152,0.01
+ionosphere,0,MatrixNSA,6,ok,0.747531,0.753616,0.743210,0.01
+ionosphere,0,MatrixNSA,7,ok,0.951808,0.944092,0.959788,0.02
+ionosphere,0,MatrixNSA,8,ok,0.953175,0.945326,0.964550,0.01
+ionosphere,0,MatrixNSA,9,ok,0.910229,0.922751,0.895591,0.01
+ionosphere,0,MatrixNSA,10,ok,0.933730,0.922222,0.945679,0.02
+ionosphere,0,MatrixNSA,11,ok,0.979409,0.973369,0.987831,0.01
+ionosphere,0,MatrixNSA,12,ok,0.953968,0.952205,0.956261,0.05
+ionosphere,0,MatrixNSA,13,ok,0.935097,0.941623,0.928571,0.01
+ionosphere,0,MatrixNSA,14,ok,0.924427,0.918166,0.929277,0.01
+ionosphere,0,MatrixNSA,15,ok,0.915212,0.917813,0.917108,0.03
+ionosphere,0,MatrixNSA,16,ok,0.887434,0.882011,0.895238,0.03
+ionosphere,0,MatrixNSA,17,ok,0.938404,0.934215,0.943386,0.01
+ionosphere,0,MatrixNSA,18,ok,0.979586,0.983069,0.977425,0.01
+ionosphere,0,MatrixNSA,19,ok,0.960979,0.950265,0.972840,0.03
+ionosphere,0,FBNSA,0,ok,0.947222,0.927337,0.967196,0.03
+ionosphere,0,FBNSA,1,ok,0.974515,0.958377,0.989065,0.03
+ionosphere,0,FBNSA,2,ok,0.967989,0.965785,0.972487,0.07
+ionosphere,0,FBNSA,3,ok,0.957848,0.951323,0.964727,0.01
+ionosphere,0,FBNSA,4,ok,0.915432,0.917460,0.909347,0.04
+ionosphere,0,FBNSA,5,ok,0.957848,0.951323,0.964727,0.01
+ionosphere,0,FBNSA,6,ok,0.976367,0.972134,0.983069,0.06
+ionosphere,0,FBNSA,7,ok,0.957848,0.951323,0.964727,0.01
+ionosphere,0,FBNSA,8,ok,0.957848,0.951323,0.964727,0.00
+ionosphere,0,FBNSA,9,ok,0.947222,0.927337,0.967196,0.03
+ionosphere,0,FBNSA,10,ok,0.957848,0.951323,0.964727,0.01
+ionosphere,0,FBNSA,11,ok,0.971781,0.967901,0.976367,0.05
+ionosphere,0,FBNSA,12,ok,0.957848,0.951323,0.964727,0.01
+ionosphere,0,FBNSA,13,ok,0.957848,0.951323,0.964727,0.01
+ionosphere,0,FBNSA,14,ok,0.957848,0.951323,0.964727,0.01
+ionosphere,0,FBNSA,15,ok,0.957848,0.951323,0.964727,0.01
+ionosphere,0,FBNSA,16,ok,0.957848,0.951323,0.964727,0.01
+ionosphere,0,FBNSA,17,ok,0.974515,0.958377,0.989065,0.04
+ionosphere,0,FBNSA,18,ok,0.957848,0.951323,0.964727,0.01
+ionosphere,0,FBNSA,19,ok,0.964021,0.966843,0.963316,0.06
+ionosphere,0,VORNSA,0,ok,0.954850,0.925220,0.987302,0.76
+ionosphere,0,VORNSA,1,ok,0.928131,0.923810,0.934039,0.37
+ionosphere,0,VORNSA,2,ok,0.965608,0.950617,0.983422,3.07
+ionosphere,0,VORNSA,3,ok,0.972310,0.959083,0.986596,3.05
+ionosphere,0,VORNSA,4,ok,0.940476,0.935450,0.947090,0.74
+ionosphere,0,VORNSA,5,ok,0.947443,0.933686,0.961905,0.36
+ionosphere,0,VORNSA,6,ok,0.956966,0.938272,0.975661,0.74
+ionosphere,0,VORNSA,7,ok,0.958730,0.942504,0.976014,1.49
+ionosphere,0,VORNSA,8,ok,0.960141,0.952381,0.969312,3.19
+ionosphere,0,VORNSA,9,ok,0.976543,0.971429,0.981305,0.77
+ionosphere,0,VORNSA,10,ok,0.967108,0.951675,0.985185,1.46
+ionosphere,0,VORNSA,11,ok,0.954850,0.926984,0.984832,0.76
+ionosphere,0,VORNSA,12,ok,0.945326,0.937213,0.954145,0.19
+ionosphere,0,VORNSA,13,ok,0.943210,0.931922,0.956614,1.53
+ionosphere,0,VORNSA,14,ok,0.976631,0.971429,0.982011,0.73
+ionosphere,0,VORNSA,15,ok,0.966138,0.950617,0.983069,3.01
+ionosphere,0,VORNSA,16,ok,0.959171,0.951323,0.967196,3.13
+ionosphere,0,VORNSA,17,ok,0.967637,0.956261,0.979541,3.05
+ionosphere,0,VORNSA,18,ok,0.958730,0.941799,0.976014,1.51
+ionosphere,0,VORNSA,19,ok,0.967725,0.956966,0.978836,3.04
+ionosphere,0,ANSA,0,ok,0.888183,0.854674,0.926984,0.03
+ionosphere,0,ANSA,1,ok,0.930952,0.912169,0.948148,0.01
+ionosphere,0,ANSA,2,ok,0.954409,0.937919,0.969665,0.16
+ionosphere,0,ANSA,3,ok,0.932628,0.930864,0.932628,0.04
+ionosphere,0,ANSA,4,ok,0.951058,0.954145,0.948148,0.12
+ionosphere,0,ANSA,5,ok,0.885626,0.870194,0.899471,0.29
+ionosphere,0,ANSA,6,ok,0.969753,0.962257,0.976720,0.01
+ionosphere,0,ANSA,7,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.00
+ionosphere,0,ANSA,8,ok,0.879453,0.874074,0.876190,0.02
+ionosphere,0,ANSA,9,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.00
+ionosphere,0,ANSA,10,ok,0.968783,0.964021,0.974603,0.01
+ionosphere,0,ANSA,11,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.00
+ionosphere,0,ANSA,12,ok,0.925838,0.925573,0.924515,0.03
+ionosphere,0,ANSA,13,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.00
+ionosphere,0,ANSA,14,ok,0.918695,0.897002,0.939330,0.01
+ionosphere,0,ANSA,15,ok,0.941534,0.931217,0.951323,0.07
+ionosphere,0,ANSA,16,ok,0.950088,0.952381,0.948501,0.37
+ionosphere,0,ANSA,17,ok,0.864550,0.870194,0.860670,0.03
+ionosphere,0,ANSA,18,ok,0.928219,0.912169,0.942504,0.01
+ionosphere,0,ANSA,19,ok,0.911905,0.909700,0.912169,0.09
+ionosphere,0,AINSA,0,ok,0.952734,0.940741,0.968959,0.10
+ionosphere,0,AINSA,1,ok,0.900176,0.899118,0.901587,0.17
+ionosphere,0,AINSA,2,ok,0.982099,0.970018,0.995414,0.29
+ionosphere,0,AINSA,3,ok,0.973457,0.967901,0.981658,0.53
+ionosphere,0,AINSA,4,ok,0.961376,0.955908,0.966490,0.52
+ionosphere,0,AINSA,5,ok,0.877337,0.891005,0.867019,0.13
+ionosphere,0,AINSA,6,ok,0.950529,0.941446,0.958025,0.09
+ionosphere,0,AINSA,7,ok,0.939153,0.931922,0.945679,0.03
+ionosphere,0,AINSA,8,ok,0.890741,0.899824,0.880776,0.02
+ionosphere,0,AINSA,9,ok,0.872928,0.882187,0.862434,0.03
+ionosphere,0,AINSA,10,ok,0.973369,0.969665,0.978131,0.02
+ionosphere,0,AINSA,11,ok,0.928395,0.922751,0.930511,1.04
+ionosphere,0,AINSA,12,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.05
+ionosphere,0,AINSA,13,ok,0.931746,0.932981,0.928042,0.05
+ionosphere,0,AINSA,14,ok,0.914727,0.911111,0.917460,0.51
+ionosphere,0,AINSA,15,ok,0.788889,0.812698,0.767549,0.01
+ionosphere,0,AINSA,16,ok,0.975661,0.966843,0.986949,0.47
+ionosphere,0,AINSA,17,ok,0.960229,0.951675,0.970018,1.05
+ionosphere,0,AINSA,18,ok,0.972487,0.958377,0.988360,1.06
+ionosphere,0,AINSA,19,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.30
+ionosphere,0,ORNSA,0,ok,0.886243,0.888536,0.889594,0.03
+ionosphere,0,ORNSA,1,ok,0.970106,0.965432,0.976014,0.24
+ionosphere,0,ORNSA,2,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.01
+ionosphere,0,ORNSA,3,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.01
+ionosphere,0,ORNSA,4,ok,0.841270,0.844444,0.843386,0.01
+ionosphere,0,ORNSA,5,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.00
+ionosphere,0,ORNSA,6,ok,0.939771,0.929453,0.947090,0.25
+ionosphere,0,ORNSA,7,ok,0.941182,0.929806,0.948854,0.25
+ionosphere,0,ORNSA,8,ok,0.927690,0.920635,0.932981,0.02
+ionosphere,0,ORNSA,9,ok,0.798589,0.808466,0.791182,0.02
+ionosphere,0,ORNSA,10,ok,0.867549,0.874074,0.868078,0.02
+ionosphere,0,ORNSA,11,ok,0.906085,0.904409,0.911464,0.24
+ionosphere,0,ORNSA,12,ok,0.973545,0.970018,0.976720,0.03
+ionosphere,0,ORNSA,13,ok,0.903086,0.896649,0.910053,0.07
+ionosphere,0,ORNSA,14,ok,0.803175,0.813757,0.793298,0.01
+ionosphere,0,ORNSA,15,ok,0.974339,0.970723,0.977072,0.01
+ionosphere,0,ORNSA,16,ok,0.842240,0.844092,0.843034,0.01
+ionosphere,0,ORNSA,17,ok,0.927690,0.920635,0.932981,0.02
+ionosphere,0,ORNSA,18,ok,0.936949,0.928395,0.949912,0.21
+ionosphere,0,ORNSA,19,ok,0.972134,0.967901,0.976014,0.06
+ionosphere,0,FtNSA,0,ok,0.975485,0.976367,0.975309,0.02
+ionosphere,0,FtNSA,1,ok,0.978571,0.977778,0.978131,0.07
+ionosphere,0,FtNSA,2,ok,0.987654,0.979541,0.995414,0.25
+ionosphere,0,FtNSA,3,ok,0.976279,0.977072,0.976720,0.03
+ionosphere,0,FtNSA,4,ok,0.967460,0.950970,0.985185,0.03
+ionosphere,0,FtNSA,5,ok,0.977601,0.974250,0.982716,0.02
+ionosphere,0,FtNSA,6,ok,0.985185,0.981658,0.987302,0.01
+ionosphere,0,FtNSA,7,ok,0.988536,0.983422,0.992240,0.01
+ionosphere,0,FtNSA,8,ok,0.903527,0.915697,0.894885,0.24
+ionosphere,0,FtNSA,9,ok,0.927160,0.917813,0.933686,0.02
+ionosphere,0,FtNSA,10,ok,0.958907,0.934039,0.983774,0.02
+ionosphere,0,FtNSA,11,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.00
+ionosphere,0,FtNSA,12,ok,0.978924,0.977778,0.978483,0.06
+ionosphere,0,FtNSA,13,ok,0.979365,0.971076,0.987302,0.01
+ionosphere,0,FtNSA,14,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.00
+ionosphere,0,FtNSA,15,ok,0.972487,0.969312,0.979189,0.02
+ionosphere,0,FtNSA,16,ok,0.971517,0.969312,0.976367,0.23
+ionosphere,0,FtNSA,17,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.01
+ionosphere,0,FtNSA,18,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.01
+ionosphere,0,FtNSA,19,ok,0.990476,0.984480,0.995767,0.02
+ionosphere,0,CBNSA,0,ok,0.879012,0.881481,0.875838,0.07
+ionosphere,0,CBNSA,1,ok,0.885009,0.888536,0.880776,0.01
+ionosphere,0,CBNSA,2,ok,0.935097,0.929806,0.938624,0.21
+ionosphere,0,CBNSA,3,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.00
+ionosphere,0,CBNSA,4,ok,0.935450,0.929806,0.938624,0.01
+ionosphere,0,CBNSA,5,ok,0.829982,0.825750,0.830335,0.01
+ionosphere,0,CBNSA,6,ok,0.894885,0.904056,0.887125,0.06
+ionosphere,0,CBNSA,7,ok,0.926455,0.919577,0.932981,0.01
+ionosphere,0,CBNSA,8,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.00
+ionosphere,0,CBNSA,9,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.01
+ionosphere,0,CBNSA,10,ok,0.934215,0.935802,0.931217,0.01
+ionosphere,0,CBNSA,11,ok,0.928571,0.925573,0.929806,0.02
+ionosphere,0,CBNSA,12,ok,0.825309,0.841975,0.809171,0.01
+ionosphere,0,CBNSA,13,ok,0.844974,0.847266,0.843739,0.01
+ionosphere,0,CBNSA,14,ok,0.856349,0.849383,0.862434,0.01
+ionosphere,0,CBNSA,15,ok,0.935009,0.923457,0.946032,0.22
+ionosphere,0,CBNSA,16,ok,0.779365,0.796825,0.755908,0.01
+ionosphere,0,CBNSA,17,ok,0.844974,0.847266,0.843739,0.01
+ionosphere,0,CBNSA,18,ok,0.891182,0.891711,0.890653,0.06
+ionosphere,0,CBNSA,19,ok,0.894885,0.893827,0.895591,0.02
+ionosphere,0,HCRNSA,0,ok,0.870018,0.885009,0.857848,0.01
+ionosphere,0,HCRNSA,1,ok,0.911817,0.910758,0.905467,0.01
+ionosphere,0,HCRNSA,2,ok,0.601764,0.621164,0.579894,0.01
+ionosphere,0,HCRNSA,3,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.01
+ionosphere,0,HCRNSA,4,ok,0.713757,0.765432,0.659259,0.01
+ionosphere,0,HCRNSA,5,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.00
+ionosphere,0,HCRNSA,6,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.00
+ionosphere,0,HCRNSA,7,ok,0.926190,0.928042,0.923104,0.01
+ionosphere,0,HCRNSA,8,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.00
+ionosphere,0,HCRNSA,9,ok,0.932628,0.924515,0.939683,0.01
+ionosphere,0,HCRNSA,10,ok,0.980335,0.975309,0.986596,0.01
+ionosphere,0,HCRNSA,11,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.00
+ionosphere,0,HCRNSA,12,ok,0.885097,0.865256,0.907231,0.03
+ionosphere,0,HCRNSA,13,ok,0.972222,0.967549,0.975661,0.01
+ionosphere,0,HCRNSA,14,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.01
+ionosphere,0,HCRNSA,15,ok,0.870018,0.885009,0.857848,0.01
+ionosphere,0,HCRNSA,16,ok,0.958730,0.935097,0.980600,0.03
+ionosphere,0,HCRNSA,17,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.00
+ionosphere,0,HCRNSA,18,ok,0.947002,0.927337,0.963668,0.03
+ionosphere,0,HCRNSA,19,ok,0.950265,0.943915,0.958025,0.01
+ionosphere,0,PRR2NSA,0,ok,0.914550,0.952381,0.873721,0.02
+ionosphere,0,PRR2NSA,1,ok,0.980952,0.972134,0.989418,0.07
+ionosphere,0,PRR2NSA,2,ok,0.972046,0.965432,0.974956,0.22
+ionosphere,0,PRR2NSA,3,ok,0.928219,0.941799,0.917108,0.01
+ionosphere,0,PRR2NSA,4,ok,0.965785,0.952381,0.977072,0.01
+ionosphere,0,PRR2NSA,5,ok,0.916138,0.923457,0.907937,0.06
+ionosphere,0,PRR2NSA,6,ok,0.965432,0.960141,0.968607,0.20
+ionosphere,0,PRR2NSA,7,ok,0.982363,0.971429,0.992593,0.03
+ionosphere,0,PRR2NSA,8,ok,0.981570,0.971429,0.989418,0.03
+ionosphere,0,PRR2NSA,9,ok,0.966049,0.968607,0.966843,0.25
+ionosphere,0,PRR2NSA,10,ok,0.973898,0.969665,0.978483,0.06
+ionosphere,0,PRR2NSA,11,ok,0.927866,0.962963,0.893122,0.01
+ionosphere,0,PRR2NSA,12,ok,0.979630,0.968959,0.989418,0.19
+ionosphere,0,PRR2NSA,13,ok,0.984039,0.974603,0.991534,0.05
+ionosphere,0,PRR2NSA,14,ok,0.971164,0.960847,0.983069,0.02
+ionosphere,0,PRR2NSA,15,ok,0.920459,0.956966,0.884303,0.03
+ionosphere,0,PRR2NSA,16,ok,0.885891,0.901235,0.871252,0.02
+ionosphere,0,PRR2NSA,17,ok,0.986861,0.976720,0.994356,0.23
+ionosphere,0,PRR2NSA,18,ok,0.976631,0.965432,0.987302,0.01
+ionosphere,0,PRR2NSA,19,ok,0.981305,0.971076,0.989418,0.19
+ionosphere,0,CNSA,0,ok,0.803263,0.811993,0.791887,0.30
+ionosphere,0,CNSA,1,ok,0.969841,0.964021,0.979541,4.29
+ionosphere,0,CNSA,2,ok,0.909788,0.904056,0.913933,0.04
+ionosphere,0,CNSA,3,ok,0.985273,0.979894,0.989065,4.27
+ionosphere,0,CNSA,4,ok,0.936243,0.906173,0.961552,0.75
+ionosphere,0,CNSA,5,ok,0.854409,0.876190,0.832804,0.26
+ionosphere,0,CNSA,6,ok,0.913845,0.895591,0.933333,0.10
+ionosphere,0,CNSA,7,ok,0.722487,0.745326,0.698765,0.10
+ionosphere,0,CNSA,8,ok,0.937478,0.930159,0.944621,0.96
+ionosphere,0,CNSA,9,ok,0.779453,0.809171,0.757672,0.62
+ionosphere,0,CNSA,10,ok,0.870723,0.869489,0.871958,0.06
+ionosphere,0,CNSA,11,ok,0.902734,0.889947,0.917108,0.11
+ionosphere,0,CNSA,12,ok,0.809524,0.826808,0.791887,0.25
+ionosphere,0,CNSA,13,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.03
+ionosphere,0,CNSA,14,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.06
+ionosphere,0,CNSA,15,ok,0.979982,0.972840,0.986596,2.06
+ionosphere,0,CNSA,16,ok,0.981393,0.974603,0.988713,2.25
+ionosphere,0,CNSA,17,ok,0.861552,0.851146,0.879718,0.11
+ionosphere,0,CNSA,18,ok,0.906261,0.902293,0.908289,0.28
+ionosphere,0,CNSA,19,ok,0.911817,0.881481,0.941446,0.04
+ionosphere,0,DENSA,0,ok,0.853086,0.855026,0.851852,0.02
+ionosphere,0,DENSA,1,ok,0.908201,0.900529,0.913933,0.02
+ionosphere,0,DENSA,2,ok,0.919489,0.904762,0.934744,0.02
+ionosphere,0,DENSA,3,ok,0.966314,0.961552,0.971429,0.02
+ionosphere,0,DENSA,4,ok,0.908201,0.900529,0.913933,0.02
+ionosphere,0,DENSA,5,ok,0.971252,0.970018,0.974603,0.03
+ionosphere,0,DENSA,6,ok,0.890035,0.875132,0.906173,0.02
+ionosphere,0,DENSA,7,ok,0.922663,0.914991,0.930864,0.02
+ionosphere,0,DENSA,8,ok,0.918871,0.904409,0.934039,0.02
+ionosphere,0,DENSA,9,ok,0.919048,0.904762,0.934392,0.01
+ionosphere,0,DENSA,10,ok,0.928395,0.910406,0.944974,0.02
+ionosphere,0,DENSA,11,ok,0.913404,0.912169,0.912875,0.01
+ionosphere,0,DENSA,12,ok,0.969929,0.963668,0.976720,0.02
+ionosphere,0,DENSA,13,ok,0.867637,0.873016,0.865608,0.02
+ionosphere,0,DENSA,14,ok,0.884127,0.866314,0.905115,0.02
+ionosphere,0,DENSA,15,ok,0.929718,0.923104,0.935450,0.03
+ionosphere,0,DENSA,16,ok,0.859171,0.859259,0.859965,0.01
+ionosphere,0,DENSA,17,ok,0.922840,0.914991,0.931570,0.03
+ionosphere,0,DENSA,18,ok,0.927337,0.922751,0.930511,0.02
+ionosphere,0,DENSA,19,ok,0.921869,0.913933,0.930511,0.03
+ionosphere,0,AntigenNSA,0,ok,0.876190,0.867372,0.887125,0.03
+ionosphere,0,AntigenNSA,1,ok,0.966490,0.960494,0.972840,0.02
+ionosphere,0,AntigenNSA,2,ok,0.869753,0.868783,0.873016,0.03
+ionosphere,0,AntigenNSA,3,ok,0.973898,0.969312,0.978131,0.04
+ionosphere,0,AntigenNSA,4,ok,0.915432,0.933333,0.901235,0.27
+ionosphere,0,AntigenNSA,5,ok,0.835538,0.821164,0.853616,0.02
+ionosphere,0,AntigenNSA,6,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.01
+ionosphere,0,AntigenNSA,7,ok,0.903968,0.887478,0.922399,0.03
+ionosphere,0,AntigenNSA,8,ok,0.972046,0.962257,0.981658,0.23
+ionosphere,0,AntigenNSA,9,ok,0.870106,0.868783,0.874074,0.04
+ionosphere,0,AntigenNSA,10,ok,0.927690,0.905115,0.949559,0.07
+ionosphere,0,AntigenNSA,11,ok,0.852910,0.857848,0.847972,0.01
+ionosphere,0,AntigenNSA,12,ok,0.870106,0.868783,0.874074,0.02
+ionosphere,0,AntigenNSA,13,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.00
+ionosphere,0,AntigenNSA,14,ok,0.876190,0.867372,0.887125,0.02
+ionosphere,0,AntigenNSA,15,ok,0.924339,0.920635,0.927337,0.21
+ionosphere,0,AntigenNSA,16,ok,0.933069,0.926984,0.940741,0.29
+ionosphere,0,AntigenNSA,17,ok,0.934039,0.917813,0.951323,0.22
+ionosphere,0,AntigenNSA,18,ok,0.885185,0.895238,0.875485,0.07
+ionosphere,0,AntigenNSA,19,ok,0.936332,0.924162,0.949559,0.31
+ionosphere,0,OptimizedNSA,0,ok,0.929365,0.920635,0.937566,0.19
+ionosphere,0,OptimizedNSA,1,ok,0.927778,0.911111,0.945679,0.22
+ionosphere,0,OptimizedNSA,2,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.01
+ionosphere,0,OptimizedNSA,3,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.01
+ionosphere,0,OptimizedNSA,4,ok,0.974691,0.968607,0.982011,0.32
+ionosphere,0,OptimizedNSA,5,ok,0.842328,0.847266,0.836332,0.05
+ionosphere,0,OptimizedNSA,6,ok,0.970194,0.951675,0.990829,0.44
+ionosphere,0,OptimizedNSA,7,ok,0.825926,0.842681,0.809171,0.02
+ionosphere,0,OptimizedNSA,8,ok,0.854409,0.853968,0.855026,0.05
+ionosphere,0,OptimizedNSA,9,ok,0.971958,0.966843,0.978131,2.77
+ionosphere,0,OptimizedNSA,10,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.01
+ionosphere,0,OptimizedNSA,11,ok,0.974515,0.966843,0.983422,0.55
+ionosphere,0,OptimizedNSA,12,ok,0.924074,0.916049,0.933686,0.51
+ionosphere,0,OptimizedNSA,13,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.00
+ionosphere,0,OptimizedNSA,14,ok,0.976014,0.968607,0.984127,0.20
+ionosphere,0,OptimizedNSA,15,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.01
+ionosphere,0,OptimizedNSA,16,ok,0.938448,0.940388,0.937566,0.02
+ionosphere,0,OptimizedNSA,17,ok,0.922751,0.925220,0.918519,0.24
+ionosphere,0,OptimizedNSA,18,ok,0.973280,0.965079,0.982363,0.02
+ionosphere,0,OptimizedNSA,19,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.00
+ionosphere,0,EvoSeedRNSA,0,ok,0.848236,0.829982,0.868430,0.53
+ionosphere,0,EvoSeedRNSA,1,ok,0.804586,0.831746,0.773192,1.74
+ionosphere,0,EvoSeedRNSA,2,ok,0.862787,0.859259,0.865961,1.05
+ionosphere,0,EvoSeedRNSA,3,ok,0.872575,0.874074,0.871605,1.55
+ionosphere,0,EvoSeedRNSA,4,ok,0.853527,0.849030,0.861376,1.44
+ionosphere,0,EvoSeedRNSA,5,ok,0.696649,0.701587,0.688536,1.00
+ionosphere,0,EvoSeedRNSA,6,ok,0.921076,0.901235,0.941093,0.22
+ionosphere,0,EvoSeedRNSA,7,ok,0.907496,0.911817,0.902646,0.41
+ionosphere,0,EvoSeedRNSA,8,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.14
+ionosphere,0,EvoSeedRNSA,9,ok,0.798236,0.813051,0.781305,1.96
+ionosphere,0,EvoSeedRNSA,10,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.09
+ionosphere,0,EvoSeedRNSA,11,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,1.27
+ionosphere,0,EvoSeedRNSA,12,ok,0.963404,0.961905,0.966490,0.22
+ionosphere,0,EvoSeedRNSA,13,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.13
+ionosphere,0,EvoSeedRNSA,14,ok,0.938007,0.929453,0.944974,0.84
+ionosphere,0,EvoSeedRNSA,15,ok,0.821340,0.823986,0.816578,1.00
+ionosphere,0,EvoSeedRNSA,16,ok,0.843827,0.844092,0.846561,0.26
+ionosphere,0,EvoSeedRNSA,17,ok,0.925044,0.906173,0.944974,1.58
+ionosphere,0,EvoSeedRNSA,18,ok,0.919224,0.927690,0.906526,0.11
+ionosphere,0,EvoSeedRNSA,19,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.14
+ionosphere,0,NSADE,0,ok,0.937654,0.916049,0.960141,0.08
+ionosphere,0,NSADE,1,ok,0.940388,0.919929,0.962963,0.12
+ionosphere,0,NSADE,2,ok,0.978924,0.979189,0.977425,0.05
+ionosphere,0,NSADE,3,ok,0.933862,0.928042,0.939683,0.02
+ionosphere,0,NSADE,4,ok,0.945767,0.933333,0.962963,0.27
+ionosphere,0,NSADE,5,ok,0.907584,0.908995,0.908289,0.03
+ionosphere,0,NSADE,6,ok,0.925309,0.916755,0.934039,0.25
+ionosphere,0,NSADE,7,ok,0.975132,0.968959,0.981305,0.31
+ionosphere,0,NSADE,8,ok,0.943739,0.927690,0.960141,0.12
+ionosphere,0,NSADE,9,ok,0.948148,0.927690,0.967196,0.12
+ionosphere,0,NSADE,10,ok,0.891711,0.891358,0.890300,0.05
+ionosphere,0,NSADE,11,ok,0.970811,0.968254,0.974250,0.15
+ionosphere,0,NSADE,12,ok,0.955026,0.936508,0.971429,0.26
+ionosphere,0,NSADE,13,ok,0.942857,0.930159,0.954145,0.15
+ionosphere,0,NSADE,14,ok,0.933422,0.916049,0.952734,0.15
+ionosphere,0,NSADE,15,ok,0.854586,0.856437,0.851146,0.02
+ionosphere,0,NSADE,16,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.03
+ionosphere,0,NSADE,17,ok,0.954145,0.942504,0.966138,0.24
+ionosphere,0,NSADE,18,ok,0.905644,0.884303,0.929101,0.16
+ionosphere,0,NSADE,19,ok,0.926014,0.926631,0.930159,0.07
+ionosphere,0,NSAPSO,0,ok,0.919136,0.904056,0.935450,0.07
+ionosphere,0,NSAPSO,1,ok,0.936243,0.935450,0.935802,0.08
+ionosphere,0,NSAPSO,2,ok,0.949030,0.935097,0.959083,0.28
+ionosphere,0,NSAPSO,3,ok,0.940300,0.935097,0.942152,0.12
+ionosphere,0,NSAPSO,4,ok,0.891975,0.888183,0.895591,0.11
+ionosphere,0,NSAPSO,5,ok,0.943298,0.934039,0.949912,0.23
+ionosphere,0,NSAPSO,6,ok,0.909965,0.907584,0.914991,0.08
+ionosphere,0,NSAPSO,7,ok,0.973633,0.971429,0.976014,0.11
+ionosphere,0,NSAPSO,8,ok,0.945238,0.926984,0.960141,0.23
+ionosphere,0,NSAPSO,9,ok,0.955467,0.942152,0.970018,0.37
+ionosphere,0,NSAPSO,10,ok,0.913845,0.917108,0.911817,0.12
+ionosphere,0,NSAPSO,11,ok,0.933333,0.922399,0.944621,0.05
+ionosphere,0,NSAPSO,12,ok,0.939947,0.932275,0.942857,0.23
+ionosphere,0,NSAPSO,13,ok,0.974250,0.970018,0.979189,0.25
+ionosphere,0,NSAPSO,14,ok,0.944092,0.924162,0.963668,0.25
+ionosphere,0,NSAPSO,15,ok,0.936155,0.930864,0.942152,0.14
+ionosphere,0,NSAPSO,16,ok,0.934480,0.937919,0.929806,0.03
+ionosphere,0,NSAPSO,17,ok,0.969048,0.961552,0.978131,0.02
+ionosphere,0,NSAPSO,18,ok,0.856349,0.860317,0.849383,0.04
+ionosphere,0,NSAPSO,19,ok,0.940917,0.929453,0.950617,0.11
+ionosphere,0,GANSA,0,ok,0.933598,0.928042,0.940741,0.08
+ionosphere,0,GANSA,1,ok,0.935891,0.918871,0.955908,0.69
+ionosphere,0,GANSA,2,ok,0.908025,0.903351,0.912875,0.10
+ionosphere,0,GANSA,3,ok,0.942152,0.938977,0.945326,0.09
+ionosphere,0,GANSA,4,ok,0.875044,0.855026,0.893474,0.08
+ionosphere,0,GANSA,5,ok,0.930159,0.922399,0.934392,0.03
+ionosphere,0,GANSA,6,ok,0.937478,0.924515,0.950970,0.04
+ionosphere,0,GANSA,7,ok,0.942328,0.917813,0.967549,0.31
+ionosphere,0,GANSA,8,ok,0.872840,0.875485,0.871605,0.05
+ionosphere,0,GANSA,9,ok,0.924339,0.899471,0.949559,0.02
+ionosphere,0,GANSA,10,ok,0.970018,0.965432,0.974250,0.08
+ionosphere,0,GANSA,11,ok,0.950882,0.935097,0.969312,0.39
+ionosphere,0,GANSA,12,ok,0.861111,0.866314,0.857848,0.07
+ionosphere,0,GANSA,13,ok,0.942681,0.922046,0.964374,0.16
+ionosphere,0,GANSA,14,ok,0.973016,0.972134,0.973545,0.04
+ionosphere,0,GANSA,15,ok,0.935802,0.937566,0.932981,0.03
+ionosphere,0,GANSA,16,ok,0.931041,0.906878,0.955556,0.29
+ionosphere,0,GANSA,17,ok,0.935450,0.939683,0.932275,0.08
+ionosphere,0,GANSA,18,ok,0.887654,0.910053,0.862787,0.11
+ionosphere,0,GANSA,19,ok,0.891270,0.868430,0.919929,0.04
+ionosphere,0,ClonalNSA,0,ok,0.918959,0.898765,0.936861,0.34
+ionosphere,0,ClonalNSA,1,ok,0.933951,0.921340,0.948501,2.48
+ionosphere,0,ClonalNSA,2,ok,0.907672,0.907231,0.905115,0.23
+ionosphere,0,ClonalNSA,3,ok,0.950088,0.935802,0.966138,0.16
+ionosphere,0,ClonalNSA,4,ok,0.946032,0.936508,0.955556,0.12
+ionosphere,0,ClonalNSA,5,ok,0.913757,0.889947,0.943563,0.11
+ionosphere,0,ClonalNSA,6,ok,0.929630,0.924162,0.935097,0.03
+ionosphere,0,ClonalNSA,7,ok,0.901058,0.894533,0.911464,0.14
+ionosphere,0,ClonalNSA,8,ok,0.941887,0.940741,0.944621,0.75
+ionosphere,0,ClonalNSA,9,ok,0.942681,0.923104,0.961199,0.67
+ionosphere,0,ClonalNSA,10,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.04
+ionosphere,0,ClonalNSA,11,ok,0.940476,0.923104,0.957319,0.21
+ionosphere,0,ClonalNSA,12,ok,0.978131,0.972840,0.982716,0.11
+ionosphere,0,ClonalNSA,13,ok,0.951499,0.935097,0.969665,1.28
+ionosphere,0,ClonalNSA,14,ok,0.951323,0.939683,0.962963,1.22
+ionosphere,0,ClonalNSA,15,ok,0.938183,0.925220,0.950617,2.53
+ionosphere,0,ClonalNSA,16,ok,0.961993,0.949912,0.973545,1.00
+ionosphere,0,ClonalNSA,17,ok,0.973280,0.964021,0.982363,0.07
+ionosphere,0,ClonalNSA,18,ok,0.982892,0.980247,0.986243,0.17
+ionosphere,0,ClonalNSA,19,ok,0.975661,0.966490,0.985185,1.03
+ionosphere,0,IORNSA,0,ok,0.878571,0.891358,0.871605,0.01
+ionosphere,0,IORNSA,1,ok,0.892416,0.888889,0.894533,0.01
+ionosphere,0,IORNSA,2,ok,0.947972,0.940388,0.955908,0.01
+ionosphere,0,IORNSA,3,ok,0.910053,0.926279,0.894533,0.01
+ionosphere,0,IORNSA,4,ok,0.980688,0.974956,0.985891,0.01
+ionosphere,0,IORNSA,5,ok,0.899206,0.879365,0.919224,0.10
+ionosphere,0,IORNSA,6,ok,0.964374,0.946384,0.980952,0.02
+ionosphere,0,IORNSA,7,ok,0.975044,0.977072,0.972840,0.02
+ionosphere,0,IORNSA,8,ok,0.881041,0.844092,0.916049,0.01
+ionosphere,0,IORNSA,9,ok,0.835273,0.809171,0.867019,0.01
+ionosphere,0,IORNSA,10,ok,0.927425,0.922751,0.932628,0.03
+ionosphere,0,IORNSA,11,ok,0.913228,0.902293,0.931217,0.01
+ionosphere,0,IORNSA,12,ok,0.801235,0.784480,0.819400,0.01
+ionosphere,0,IORNSA,13,ok,0.967637,0.971076,0.963668,0.01
+ionosphere,0,IORNSA,14,ok,0.868166,0.871605,0.864550,0.01
+ionosphere,0,IORNSA,15,ok,0.920635,0.908995,0.932628,0.02
+ionosphere,0,IORNSA,16,ok,0.948060,0.937213,0.961905,0.01
+ionosphere,0,IORNSA,17,ok,0.957055,0.941799,0.974250,0.09
+ionosphere,0,IORNSA,18,ok,0.901411,0.900882,0.915697,0.08
+ionosphere,0,IORNSA,19,ok,0.968607,0.967901,0.970370,0.01
+ionosphere,0,ODNSA,0,ok,0.888360,0.880423,0.905115,0.03
+ionosphere,0,ODNSA,1,ok,0.888360,0.880423,0.905115,0.03
+ionosphere,0,ODNSA,2,ok,0.970106,0.963668,0.978131,0.43
+ionosphere,0,ODNSA,3,ok,0.816314,0.839859,0.797884,0.01
+ionosphere,0,ODNSA,4,ok,0.918871,0.919224,0.919224,0.01
+ionosphere,0,ODNSA,5,ok,0.934039,0.931570,0.933333,0.08
+ionosphere,0,ODNSA,6,ok,0.895767,0.893122,0.895944,0.03
+ionosphere,0,ODNSA,7,ok,0.971605,0.966490,0.976720,0.24
+ionosphere,0,ODNSA,8,ok,0.929541,0.922751,0.934392,0.03
+ionosphere,0,ODNSA,9,ok,0.898148,0.889242,0.912875,0.12
+ionosphere,0,ODNSA,10,ok,0.920899,0.926984,0.914991,0.01
+ionosphere,0,ODNSA,11,ok,0.973986,0.970018,0.977425,0.05
+ionosphere,0,ODNSA,12,ok,0.888360,0.880423,0.905115,0.04
+ionosphere,0,ODNSA,13,ok,0.927866,0.926631,0.926984,0.02
+ionosphere,0,ODNSA,14,ok,0.925220,0.900529,0.953439,0.05
+ionosphere,0,ODNSA,15,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.03
+ionosphere,0,ODNSA,16,ok,0.969841,0.963316,0.977072,0.03
+ionosphere,0,ODNSA,17,ok,0.972310,0.967901,0.976014,0.11
+ionosphere,0,ODNSA,18,ok,0.974956,0.971076,0.980600,0.02
+ionosphere,0,ODNSA,19,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.04
+ionosphere,0,ChaoticNSA,0,ok,0.847795,0.880423,0.814462,0.04
+ionosphere,0,ChaoticNSA,1,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.01
+ionosphere,0,ChaoticNSA,2,ok,0.795944,0.790476,0.802116,0.01
+ionosphere,0,ChaoticNSA,3,ok,0.840300,0.868430,0.809877,0.02
+ionosphere,0,ChaoticNSA,4,ok,0.973721,0.964374,0.981658,0.07
+ionosphere,0,ChaoticNSA,5,ok,0.830071,0.829982,0.831393,0.02
+ionosphere,0,ChaoticNSA,6,ok,0.803351,0.817989,0.789065,0.04
+ionosphere,0,ChaoticNSA,7,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.05
+ionosphere,0,ChaoticNSA,8,ok,0.853616,0.880423,0.828219,0.03
+ionosphere,0,ChaoticNSA,9,ok,0.887125,0.889594,0.884656,0.08
+ionosphere,0,ChaoticNSA,10,ok,0.831922,0.823986,0.841270,0.02
+ionosphere,0,ChaoticNSA,11,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.01
+ionosphere,0,ChaoticNSA,12,ok,0.775573,0.761905,0.787654,0.02
+ionosphere,0,ChaoticNSA,13,ok,0.887654,0.885714,0.900176,0.03
+ionosphere,0,ChaoticNSA,14,ok,0.847707,0.849735,0.849383,0.01
+ionosphere,0,ChaoticNSA,15,ok,0.915785,0.914991,0.914286,0.02
+ionosphere,0,ChaoticNSA,16,ok,0.931041,0.922399,0.941446,0.03
+ionosphere,0,ChaoticNSA,17,ok,0.832275,0.818342,0.846208,0.02
+ionosphere,0,ChaoticNSA,18,ok,0.914550,0.877954,0.953086,0.24
+ionosphere,0,ChaoticNSA,19,ok,0.942857,0.910758,0.972840,0.21
+ionosphere,0,HNSAIDSA,0,ok,0.975485,0.976367,0.975309,0.02
+ionosphere,0,HNSAIDSA,1,ok,0.991093,0.984127,0.997178,0.05
+ionosphere,0,HNSAIDSA,2,ok,0.987654,0.984127,0.990476,0.18
+ionosphere,0,HNSAIDSA,3,ok,0.978748,0.978131,0.981305,0.18
+ionosphere,0,HNSAIDSA,4,ok,0.991975,0.985538,0.997178,0.02
+ionosphere,0,HNSAIDSA,5,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.00
+ionosphere,0,HNSAIDSA,6,ok,0.987743,0.983069,0.991182,0.01
+ionosphere,0,HNSAIDSA,7,ok,0.956966,0.930159,0.982363,0.05
+ionosphere,0,HNSAIDSA,8,ok,0.979101,0.973192,0.986243,0.05
+ionosphere,0,HNSAIDSA,9,ok,0.990917,0.984127,0.997178,0.20
+ionosphere,0,HNSAIDSA,10,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.00
+ionosphere,0,HNSAIDSA,11,ok,0.971958,0.962963,0.981658,0.02
+ionosphere,0,HNSAIDSA,12,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.00
+ionosphere,0,HNSAIDSA,13,ok,0.982628,0.974250,0.989771,0.01
+ionosphere,0,HNSAIDSA,14,ok,0.976367,0.975661,0.977425,0.05
+ionosphere,0,HNSAIDSA,15,ok,0.981658,0.975661,0.988713,0.05
+ionosphere,0,HNSAIDSA,16,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.00
+ionosphere,0,HNSAIDSA,17,ok,0.989506,0.983069,0.996473,0.20
+ionosphere,0,HNSAIDSA,18,ok,0.977337,0.973192,0.984127,0.02
+ionosphere,0,HNSAIDSA,19,ok,0.966578,0.955556,0.979189,0.02
+ionosphere,0,NSAII,0,ok,0.980511,0.975661,0.983774,0.01
+ionosphere,0,NSAII,1,ok,0.991182,0.986243,0.994356,0.01
+ionosphere,0,NSAII,2,ok,0.991887,0.986949,0.995062,0.01
+ionosphere,0,NSAII,3,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.00
+ionosphere,0,NSAII,4,ok,0.990476,0.984127,0.995767,0.01
+ionosphere,0,NSAII,5,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.00
+ionosphere,0,NSAII,6,ok,0.987654,0.986949,0.988007,0.01
+ionosphere,0,NSAII,7,ok,0.979894,0.971429,0.986949,0.01
+ionosphere,0,NSAII,8,ok,0.985626,0.980952,0.990829,0.01
+ionosphere,0,NSAII,9,ok,0.983422,0.979894,0.986596,0.01
+ionosphere,0,NSAII,10,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.01
+ionosphere,0,NSAII,11,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.01
+ionosphere,0,NSAII,12,ok,0.976279,0.953439,0.996473,0.01
+ionosphere,0,NSAII,13,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.00
+ionosphere,0,NSAII,14,ok,0.977866,0.972487,0.983422,0.01
+ionosphere,0,NSAII,15,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.00
+ionosphere,0,NSAII,16,ok,0.974074,0.958377,0.988007,0.01
+ionosphere,0,NSAII,17,ok,0.884392,0.912169,0.855732,0.01
+ionosphere,0,NSAII,18,ok,0.983422,0.977778,0.987654,0.01
+ionosphere,0,NSAII,19,ok,0.982804,0.973192,0.989418,0.01
+ionosphere,0,NSNAD,0,ok,0.866138,0.853968,0.881834,0.01
+ionosphere,0,NSNAD,1,ok,0.951852,0.932275,0.970723,0.01
+ionosphere,0,NSNAD,2,ok,0.927866,0.918166,0.936155,0.01
+ionosphere,0,NSNAD,3,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.01
+ionosphere,0,NSNAD,4,ok,0.916226,0.891711,0.941799,0.01
+ionosphere,0,NSNAD,5,ok,0.827249,0.841270,0.812346,0.01
+ionosphere,0,NSNAD,6,ok,0.923810,0.886420,0.957672,0.01
+ionosphere,0,NSNAD,7,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.00
+ionosphere,0,NSNAD,8,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.01
+ionosphere,0,NSNAD,9,ok,0.970282,0.955203,0.985538,0.01
+ionosphere,0,NSNAD,10,ok,0.941005,0.927690,0.955556,0.01
+ionosphere,0,NSNAD,11,ok,0.846825,0.843739,0.853263,0.01
+ionosphere,0,NSNAD,12,ok,0.804409,0.788360,0.821517,0.01
+ionosphere,0,NSNAD,13,ok,0.816314,0.839859,0.797884,0.00
+ionosphere,0,NSNAD,14,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.00
+ionosphere,0,NSNAD,15,ok,0.922222,0.893827,0.951675,0.02
+ionosphere,0,NSNAD,16,ok,0.975661,0.972487,0.978836,0.01
+ionosphere,0,NSNAD,17,ok,0.955644,0.949559,0.962257,0.01
+ionosphere,0,NSNAD,18,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.00
+ionosphere,0,NSNAD,19,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.00
+ionosphere,0,OALFBNSA,0,ok,0.941667,0.912875,0.968607,0.54
+ionosphere,0,OALFBNSA,1,ok,0.957848,0.951323,0.964727,0.03
+ionosphere,0,OALFBNSA,2,ok,0.957319,0.961199,0.959083,1.36
+ionosphere,0,OALFBNSA,3,ok,0.962522,0.962963,0.963316,1.54
+ionosphere,0,OALFBNSA,4,ok,0.957848,0.951323,0.964727,0.03
+ionosphere,0,OALFBNSA,5,ok,0.957848,0.951323,0.964727,0.03
+ionosphere,0,OALFBNSA,6,ok,0.972663,0.967901,0.978836,0.71
+ionosphere,0,OALFBNSA,7,ok,0.968827,0.942857,0.992945,0.49
+ionosphere,0,OALFBNSA,8,ok,0.957848,0.951323,0.964727,0.03
+ionosphere,0,OALFBNSA,9,ok,0.964065,0.937213,0.986243,0.50
+ionosphere,0,OALFBNSA,10,ok,0.945414,0.959259,0.930864,1.58
+ionosphere,0,OALFBNSA,11,ok,0.964065,0.937213,0.986243,0.43
+ionosphere,0,OALFBNSA,12,ok,0.962346,0.959788,0.967549,1.65
+ionosphere,0,OALFBNSA,13,ok,0.957848,0.951323,0.964727,0.03
+ionosphere,0,OALFBNSA,14,ok,0.957848,0.951323,0.964727,0.03
+ionosphere,0,OALFBNSA,15,ok,0.957848,0.951323,0.964727,0.03
+ionosphere,0,OALFBNSA,16,ok,0.943915,0.957672,0.929453,1.42
+ionosphere,0,OALFBNSA,17,ok,0.957848,0.951323,0.964727,0.03
+ionosphere,0,OALFBNSA,18,ok,0.957848,0.951323,0.964727,0.03
+ionosphere,0,OALFBNSA,19,ok,0.941667,0.912875,0.968607,0.52
+ionosphere,0,OALIDetector,0,ok,0.972751,0.968607,0.977778,0.01
+ionosphere,0,OALIDetector,1,ok,0.974427,0.970370,0.979541,0.01
+ionosphere,0,OALIDetector,2,ok,0.984303,0.977778,0.987654,0.00
+ionosphere,0,OALIDetector,3,ok,0.974427,0.970370,0.979541,0.01
+ionosphere,0,OALIDetector,4,ok,0.987566,0.973545,0.996120,0.00
+ionosphere,0,OALIDetector,5,ok,0.980071,0.976014,0.982363,0.00
+ionosphere,0,OALIDetector,6,ok,0.987125,0.973545,0.995767,0.01
+ionosphere,0,OALIDetector,7,ok,0.987213,0.976720,0.994004,0.01
+ionosphere,0,OALIDetector,8,ok,0.974427,0.970370,0.979541,0.01
+ionosphere,0,OALIDetector,9,ok,0.974427,0.970370,0.979541,0.01
+ionosphere,0,OALIDetector,10,ok,0.987125,0.977425,0.993298,0.01
+ionosphere,0,OALIDetector,11,ok,0.983598,0.978836,0.985538,0.00
+ionosphere,0,OALIDetector,12,ok,0.960670,0.960141,0.965432,0.00
+ionosphere,0,OALIDetector,13,ok,0.961640,0.962257,0.965785,0.00
+ionosphere,0,OALIDetector,14,ok,0.980071,0.976014,0.982363,0.00
+ionosphere,0,OALIDetector,15,ok,0.846208,0.869841,0.827513,0.00
+ionosphere,0,OALIDetector,16,ok,0.987037,0.975309,0.994709,0.01
+ionosphere,0,OALIDetector,17,ok,0.974868,0.970370,0.980600,0.01
+ionosphere,0,OALIDetector,18,ok,0.973810,0.969665,0.979189,0.01
+ionosphere,0,OALIDetector,19,ok,0.859347,0.886772,0.837390,0.00
+ionosphere,0,NSSAC,0,ok,0.888360,0.880423,0.905115,0.01
+ionosphere,0,NSSAC,1,ok,0.911111,0.906526,0.922399,0.01
+ionosphere,0,NSSAC,2,ok,0.975661,0.972487,0.978836,0.01
+ionosphere,0,NSSAC,3,ok,0.972310,0.967901,0.976014,0.01
+ionosphere,0,NSSAC,4,ok,0.931393,0.916402,0.949912,0.02
+ionosphere,0,NSSAC,5,ok,0.935802,0.931570,0.938977,0.01
+ionosphere,0,NSSAC,6,ok,0.937037,0.928395,0.949912,0.01
+ionosphere,0,NSSAC,7,ok,0.929541,0.922751,0.934392,0.01
+ionosphere,0,NSSAC,8,ok,0.937037,0.928395,0.949912,0.01
+ionosphere,0,NSSAC,9,ok,0.972134,0.967901,0.976014,0.01
+ionosphere,0,NSSAC,10,ok,0.927866,0.918166,0.936155,0.01
+ionosphere,0,NSSAC,11,ok,0.816314,0.839859,0.797884,0.01
+ionosphere,0,NSSAC,12,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.00
+ionosphere,0,NSSAC,13,ok,0.918871,0.919224,0.919224,0.00
+ionosphere,0,NSSAC,14,ok,0.911111,0.906526,0.922399,0.02
+ionosphere,0,NSSAC,15,ok,0.846825,0.843739,0.853263,0.01
+ionosphere,0,NSSAC,16,ok,0.798589,0.808466,0.791182,0.00
+ionosphere,0,NSSAC,17,ok,0.816314,0.839859,0.797884,0.00
+ionosphere,0,NSSAC,18,ok,0.927954,0.926631,0.927337,0.01
+ionosphere,0,NSSAC,19,ok,0.816314,0.839859,0.797884,0.00
+ionosphere,0,MNSA,0,ok,0.888448,0.879365,0.900529,0.07
+ionosphere,0,MNSA,1,ok,0.917549,0.912522,0.921340,0.07
+ionosphere,0,MNSA,2,ok,0.915697,0.913228,0.916402,0.03
+ionosphere,0,MNSA,3,ok,0.901235,0.888536,0.914638,0.44
+ionosphere,0,MNSA,4,ok,0.920370,0.911817,0.928042,0.01
+ionosphere,0,MNSA,5,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.00
+ionosphere,0,MNSA,6,ok,0.924956,0.914286,0.934039,0.13
+ionosphere,0,MNSA,7,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.00
+ionosphere,0,MNSA,8,ok,0.941182,0.931570,0.949559,0.45
+ionosphere,0,MNSA,9,ok,0.921076,0.919224,0.923810,0.13
+ionosphere,0,MNSA,10,ok,0.870988,0.876190,0.869841,0.02
+ionosphere,0,MNSA,11,ok,0.875838,0.866314,0.887831,0.03
+ionosphere,0,MNSA,12,ok,0.923633,0.906526,0.940741,0.14
+ionosphere,0,MNSA,13,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.01
+ionosphere,0,MNSA,14,ok,0.912963,0.912169,0.910758,0.02
+ionosphere,0,MNSA,15,ok,0.863139,0.855379,0.876190,0.07
+ionosphere,0,MNSA,16,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.01
+ionosphere,0,MNSA,17,ok,0.904409,0.909347,0.899118,0.01
+ionosphere,0,MNSA,18,ok,0.933598,0.911111,0.956966,0.57
+ionosphere,0,MNSA,19,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.03
+ionosphere,0,MultiShapeNSA,0,ok,0.773810,0.785714,0.761905,0.52
+ionosphere,0,MultiShapeNSA,1,ok,0.957848,0.951323,0.964727,0.49
+ionosphere,0,MultiShapeNSA,2,error: ValueError: No detector survived negative selection. Reduce self_radius or increase max_cand,,,,0.00
+ionosphere,0,MultiShapeNSA,3,ok,0.746032,0.761905,0.730159,0.44
+ionosphere,0,MultiShapeNSA,4,ok,0.893122,0.870194,0.920635,0.85
+ionosphere,0,MultiShapeNSA,5,ok,0.957848,0.951323,0.964727,0.42
+ionosphere,0,MultiShapeNSA,6,error: ValueError: No detector survived negative selection. Reduce self_radius or increase max_cand,,,,0.00
+ionosphere,0,MultiShapeNSA,7,error: ValueError: No detector survived negative selection. Reduce self_radius or increase max_cand,,,,0.00
+ionosphere,0,MultiShapeNSA,8,ok,0.926720,0.909700,0.946032,0.06
+ionosphere,0,MultiShapeNSA,9,ok,0.852734,0.849030,0.854674,0.05
+ionosphere,0,MultiShapeNSA,10,ok,0.923413,0.928571,0.918519,1.06
+ionosphere,0,MultiShapeNSA,11,ok,0.944885,0.930511,0.959788,0.10
+ionosphere,0,MultiShapeNSA,12,ok,0.937213,0.927690,0.949912,0.89
+ionosphere,0,MultiShapeNSA,13,ok,0.743474,0.774780,0.716226,0.48
+ionosphere,0,MultiShapeNSA,14,ok,0.761905,0.777778,0.746032,0.42
+ionosphere,0,MultiShapeNSA,15,ok,0.929277,0.914286,0.943915,0.10
+ionosphere,0,MultiShapeNSA,16,ok,0.984744,0.974956,0.994356,0.21
+ionosphere,0,MultiShapeNSA,17,ok,0.946384,0.927690,0.962963,1.15
+ionosphere,0,MultiShapeNSA,18,ok,0.927337,0.925573,0.928395,0.06
+ionosphere,0,MultiShapeNSA,19,ok,0.929277,0.914286,0.943915,0.10
+ionosphere,0,FuzzyNSA,0,ok,0.893915,0.893651,0.892593,0.01
+ionosphere,0,FuzzyNSA,1,ok,0.954321,0.943034,0.968430,0.01
+ionosphere,0,FuzzyNSA,2,ok,0.933774,0.922751,0.942857,0.01
+ionosphere,0,FuzzyNSA,3,ok,0.857143,0.873016,0.841270,0.01
+ionosphere,0,FuzzyNSA,4,ok,0.912478,0.930511,0.894533,0.03
+ionosphere,0,FuzzyNSA,5,ok,0.930115,0.903351,0.958377,0.01
+ionosphere,0,FuzzyNSA,6,ok,0.813492,0.833333,0.793651,0.01
+ionosphere,0,FuzzyNSA,7,ok,0.960626,0.950441,0.968959,0.01
+ionosphere,0,FuzzyNSA,8,ok,0.904101,0.913580,0.893122,0.01
+ionosphere,0,FuzzyNSA,9,ok,0.954718,0.945679,0.964727,0.01
+ionosphere,0,FuzzyNSA,10,ok,0.925044,0.913580,0.937213,0.02
+ionosphere,0,FuzzyNSA,11,ok,0.811111,0.803880,0.815873,0.04
+ionosphere,0,FuzzyNSA,12,ok,0.930600,0.914991,0.945855,0.01
+ionosphere,0,FuzzyNSA,13,ok,0.947002,0.944444,0.947443,0.01
+ionosphere,0,FuzzyNSA,14,ok,0.793430,0.835979,0.751323,0.02
+ionosphere,0,FuzzyNSA,15,ok,0.887610,0.861376,0.916049,0.01
+ionosphere,0,FuzzyNSA,16,ok,0.904233,0.898942,0.913933,0.01
+ionosphere,0,FuzzyNSA,17,ok,0.942196,0.924868,0.956614,0.02
+ionosphere,0,FuzzyNSA,18,ok,0.940300,0.952205,0.927866,0.01
+ionosphere,0,FuzzyNSA,19,ok,0.896825,0.888889,0.904762,0.01

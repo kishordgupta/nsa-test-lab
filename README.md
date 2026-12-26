@@ -146,6 +146,11 @@ nsa-gui
 scores a CSV file and needs Tk. From a checkout you can also run
 `bin/nsa-test-lab-gui`, or double-click `NSA Test Lab.app` on macOS.
 
+The folder [`paper/`](paper/) holds larger experiments and their results:
+all detectors on 49 public data sets of the PyOD and ADBench collections
+with default parameters, after a random search over the parameters, and
+with as few as 10 training rows.
+
 ## Upgrading from 0.x
 
 Scores differ, because 0.x scores were mostly nearest-neighbour distances. See

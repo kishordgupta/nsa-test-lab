@@ -1,0 +1,27 @@
+\begin{table}[t]
+\caption{Mean AUC on the 49 data sets of PyOD and ADBench, by number of features (5 splits each). Wins: data sets with a higher AUC than 1-NN. Four baselines, the best detectors, the V-detector, the best population-based variant, and the median of all 43 detectors. Tuned: all data sets, with the configuration selected by the random search. $\ast$: mean over the data sets on which the detector finished. Table~\ref{tab:catalogue} gives the mean of every detector.}
+\label{tab:real}
+\footnotesize\setlength{\tabcolsep}{3.4pt}
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+Features & 2--10 & 11--50 & 51+ & All & Wins & Tuned \\
+Data sets & 19 & 20 & 10 & 49 & & 49 \\
+\midrule
+1-NN & 0.866 & 0.869 & 0.855 & 0.865 & -- & 0.870 \\
+Local outlier factor & 0.822 & 0.849 & 0.795 & 0.827 & 11 & 0.859 \\
+Isolation forest & 0.827 & 0.813 & 0.723 & 0.800 & 13 & 0.827 \\
+One-class SVM & 0.796 & 0.805 & 0.746 & 0.789 & 10 & 0.869 \\
+\midrule
+\code{OALIDetector} & 0.865 & 0.867 & 0.856 & 0.864 & 13 & 0.870 \\
+\code{FtNSA} & 0.834 & 0.834 & 0.796 & 0.826 & 7 & 0.868 \\
+\code{NSAII} & 0.796 & 0.840 & 0.799 & 0.815 & 6 & 0.864 \\
+\code{RChunkNSA} & 0.770 & 0.815 & 0.731 & 0.780 & 14 & 0.831 \\
+\code{FBNSA} & 0.807 & 0.784 & 0.690 & 0.774 & 3 & 0.861 \\
+\code{OALFBNSA} & 0.800 & 0.775 & 0.690 & 0.767 & 2 & 0.856 \\
+\code{ClonalNSA} & 0.782 & 0.746 & 0.769 & 0.764 & 4 & 0.838 \\
+\code{VDetector} & 0.761 & 0.705 & 0.753 & 0.736 & 1 & 0.813 \\
+\midrule
+Median detector & 0.761 & 0.712 & 0.750 & 0.736 &  & 0.826 \\
+\bottomrule
+\end{tabular}
+\end{table}
