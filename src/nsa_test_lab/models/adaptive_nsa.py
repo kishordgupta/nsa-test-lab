@@ -52,6 +52,10 @@ class ANSA(OnlineMixin, BaseSphereNSA):
 
     Notes
     -----
+    The method adapts over time. After :meth:`fit` alone, without confirmed
+    non-self samples, its detectors are those of a variable-radius NSA
+    without a coverage test.
+
     The paper divides a self radius once for each confirmed non-self sample.
     Here the division is repeated until the sample is outside the ball, so
     that it can be recognised afterwards.
