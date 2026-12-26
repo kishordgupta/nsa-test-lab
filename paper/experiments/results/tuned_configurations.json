@@ -819,6 +819,108 @@
    "self_radius": 0.25
   }
  ],
+ "MatrixNSA": [
+  {
+   "n_detectors": 128,
+   "self_radius": 1.0,
+   "sampling_margin": 0.5
+  },
+  {
+   "n_detectors": 64,
+   "sampling_margin": 0.25,
+   "self_radius": 4.0
+  },
+  {
+   "n_detectors": 256,
+   "sampling_margin": 0.0,
+   "self_radius": 0.5
+  },
+  {
+   "n_detectors": 32,
+   "sampling_margin": 0.0,
+   "self_radius": 1.0
+  },
+  {
+   "n_detectors": 512,
+   "sampling_margin": 0.1,
+   "self_radius": 1.0
+  },
+  {
+   "n_detectors": 64,
+   "sampling_margin": 0.25,
+   "self_radius": 1.0
+  },
+  {
+   "n_detectors": 32,
+   "sampling_margin": 0.25,
+   "self_radius": 2.0
+  },
+  {
+   "n_detectors": 128,
+   "sampling_margin": 0.1,
+   "self_radius": 1.0
+  },
+  {
+   "n_detectors": 32,
+   "sampling_margin": 0.0,
+   "self_radius": 4.0
+  },
+  {
+   "n_detectors": 32,
+   "sampling_margin": 0.5,
+   "self_radius": 4.0
+  },
+  {
+   "n_detectors": 512,
+   "sampling_margin": 0.05,
+   "self_radius": 4.0
+  },
+  {
+   "n_detectors": 64,
+   "sampling_margin": 0.1,
+   "self_radius": 0.25
+  },
+  {
+   "n_detectors": 256,
+   "sampling_margin": 0.5,
+   "self_radius": 2.0
+  },
+  {
+   "n_detectors": 512,
+   "sampling_margin": 0.5,
+   "self_radius": 2.0
+  },
+  {
+   "n_detectors": 64,
+   "sampling_margin": 0.5,
+   "self_radius": 1.0
+  },
+  {
+   "n_detectors": 64,
+   "sampling_margin": 0.05,
+   "self_radius": 0.25
+  },
+  {
+   "n_detectors": 512,
+   "sampling_margin": 0.0,
+   "self_radius": 1.0
+  },
+  {
+   "n_detectors": 32,
+   "sampling_margin": 0.05,
+   "self_radius": 2.0
+  },
+  {
+   "n_detectors": 64,
+   "sampling_margin": 0.1,
+   "self_radius": 1.0
+  },
+  {
+   "n_detectors": 128,
+   "sampling_margin": 0.05,
+   "self_radius": 1.0
+  }
+ ],
  "VDetector": [
   {
    "n_detectors": 128,
@@ -1795,106 +1897,106 @@
    "self_radius": 0.25
   }
  ],
- "MatrixNSA": [
+ "NSSAC": [
   {
-   "n_detectors": 128,
-   "n_grid": 8,
-   "sampling_margin": 0.5
+   "self_radius": 1.0,
+   "sampling_margin": 0.5,
+   "max_depth": null
   },
   {
-   "n_detectors": 64,
-   "n_grid": 10,
-   "sampling_margin": 0.5
+   "max_depth": 6,
+   "sampling_margin": 0.25,
+   "self_radius": 1.0
   },
   {
-   "n_detectors": 256,
-   "n_grid": 4,
-   "sampling_margin": 0.05
+   "max_depth": null,
+   "sampling_margin": 0.0,
+   "self_radius": 0.5
   },
   {
-   "n_detectors": 32,
-   "n_grid": 4,
-   "sampling_margin": 0.1
+   "max_depth": null,
+   "sampling_margin": 0.25,
+   "self_radius": 0.25
   },
   {
-   "n_detectors": 512,
-   "n_grid": 8,
-   "sampling_margin": 0.1
+   "max_depth": 2,
+   "sampling_margin": 0.25,
+   "self_radius": 4.0
   },
   {
-   "n_detectors": 64,
-   "n_grid": 10,
-   "sampling_margin": 0.1
+   "max_depth": 6,
+   "sampling_margin": 0.5,
+   "self_radius": 0.25
   },
   {
-   "n_detectors": 32,
-   "n_grid": 16,
-   "sampling_margin": 0.25
+   "max_depth": 3,
+   "sampling_margin": 0.5,
+   "self_radius": 0.5
   },
   {
-   "n_detectors": 256,
-   "n_grid": 8,
-   "sampling_margin": 0.1
+   "max_depth": 3,
+   "sampling_margin": 0.0,
+   "self_radius": 4.0
   },
   {
-   "n_detectors": 128,
-   "n_grid": 16,
-   "sampling_margin": 0.0
+   "max_depth": 6,
+   "sampling_margin": 0.25,
+   "self_radius": 0.5
   },
   {
-   "n_detectors": 32,
-   "n_grid": 12,
-   "sampling_margin": 0.05
+   "max_depth": 3,
+   "sampling_margin": 0.1,
+   "self_radius": 2.0
   },
   {
-   "n_detectors": 256,
-   "n_grid": 12,
-   "sampling_margin": 0.25
+   "max_depth": 4,
+   "sampling_margin": 0.05,
+   "self_radius": 4.0
   },
   {
-   "n_detectors": 32,
-   "n_grid": 6,
-   "sampling_margin": 0.0
+   "max_depth": 8,
+   "sampling_margin": 0.5,
+   "self_radius": 2.0
   },
   {
-   "n_detectors": 512,
-   "n_grid": 12,
-   "sampling_margin": 0.5
+   "max_depth": 4,
+   "sampling_margin": 0.0,
+   "self_radius": 0.25
   },
   {
-   "n_detectors": 64,
-   "n_grid": 12,
-   "sampling_margin": 0.05
+   "max_depth": 6,
+   "sampling_margin": 0.05,
+   "self_radius": 1.0
   },
   {
-   "n_detectors": 128,
-   "n_grid": 4,
-   "sampling_margin": 0.25
+   "max_depth": 3,
+   "sampling_margin": 0.5,
+   "self_radius": 0.25
   },
   {
-   "n_detectors": 512,
-   "n_grid": 10,
-   "sampling_margin": 0.5
+   "max_depth": 4,
+   "sampling_margin": 0.1,
+   "self_radius": 0.5
   },
   {
-   "n_detectors": 512,
-   "n_grid": 16,
-   "sampling_margin": 0.25
+   "max_depth": 3,
+   "sampling_margin": 0.1,
+   "self_radius": 4.0
   },
   {
-   "n_detectors": 64,
-   "n_grid": 12,
-   "sampling_margin": 0.1
+   "max_depth": 8,
+   "sampling_margin": 0.0,
+   "self_radius": 1.0
   },
   {
-   "n_detectors": 64,
-   "n_grid": 6,
-   "sampling_margin": 0.0
+   "max_depth": 4,
+   "sampling_margin": 0.05,
+   "self_radius": 0.25
   },
   {
-   "n_detectors": 512,
-   "n_grid": 4,
-   "sampling_margin": 0.1
+   "max_depth": 2,
+   "sampling_margin": 0.5,
+   "self_radius": 0.25
   }
  ],
  "FBNSA": [
@@ -2105,120 +2207,100 @@
   {
    "n_detectors": 128,
    "self_radius": 1.0,
-   "sampling_margin": 0.5,
-   "growth_steps": 10
+   "sampling_margin": 0.5
   },
   {
-   "growth_steps": 20,
    "n_detectors": 128,
-   "sampling_margin": 0.05,
-   "self_radius": 2.0
-  },
-  {
-   "growth_steps": 10,
-   "n_detectors": 256,
    "sampling_margin": 0.1,
-   "self_radius": 0.25
+   "self_radius": 0.5
   },
   {
-   "growth_steps": 10,
-   "n_detectors": 32,
-   "sampling_margin": 0.05,
-   "self_radius": 0.25
-  },
-  {
-   "growth_steps": 5,
    "n_detectors": 256,
-   "sampling_margin": 0.5,
-   "self_radius": 0.25
-  },
-  {
-   "growth_steps": 20,
-   "n_detectors": 512,
-   "sampling_margin": 0.5,
+   "sampling_margin": 0.05,
    "self_radius": 2.0
   },
   {
-   "growth_steps": 10,
-   "n_detectors": 512,
+   "n_detectors": 128,
    "sampling_margin": 0.0,
    "self_radius": 2.0
   },
   {
-   "growth_steps": 10,
+   "n_detectors": 64,
+   "sampling_margin": 0.0,
+   "self_radius": 0.5
+  },
+  {
    "n_detectors": 32,
+   "sampling_margin": 0.5,
+   "self_radius": 2.0
+  },
+  {
+   "n_detectors": 512,
+   "sampling_margin": 0.0,
+   "self_radius": 1.0
+  },
+  {
+   "n_detectors": 512,
+   "sampling_margin": 0.5,
+   "self_radius": 2.0
+  },
+  {
+   "n_detectors": 64,
+   "sampling_margin": 0.5,
+   "self_radius": 0.25
+  },
+  {
+   "n_detectors": 256,
+   "sampling_margin": 0.05,
+   "self_radius": 0.25
+  },
+  {
+   "n_detectors": 512,
    "sampling_margin": 0.5,
    "self_radius": 4.0
   },
   {
-   "growth_steps": 5,
    "n_detectors": 128,
    "sampling_margin": 0.5,
    "self_radius": 2.0
   },
   {
-   "growth_steps": 5,
-   "n_detectors": 256,
-   "sampling_margin": 0.5,
+   "n_detectors": 32,
+   "sampling_margin": 0.25,
    "self_radius": 4.0
   },
   {
-   "growth_steps": 5,
-   "n_detectors": 64,
+   "n_detectors": 512,
    "sampling_margin": 0.0,
-   "self_radius": 2.0
+   "self_radius": 0.5
   },
   {
-   "growth_steps": 10,
+   "n_detectors": 32,
+   "sampling_margin": 0.25,
+   "self_radius": 0.5
+  },
+  {
    "n_detectors": 256,
    "sampling_margin": 0.05,
    "self_radius": 4.0
   },
   {
-   "growth_steps": 5,
-   "n_detectors": 64,
+   "n_detectors": 32,
    "sampling_margin": 0.05,
    "self_radius": 0.5
   },
   {
-   "growth_steps": 5,
    "n_detectors": 64,
-   "sampling_margin": 0.05,
-   "self_radius": 4.0
-  },
-  {
-   "growth_steps": 10,
-   "n_detectors": 32,
-   "sampling_margin": 0.1,
-   "self_radius": 2.0
-  },
-  {
-   "growth_steps": 20,
-   "n_detectors": 64,
-   "sampling_margin": 0.1,
-   "self_radius": 0.25
-  },
-  {
-   "growth_steps": 10,
-   "n_detectors": 512,
    "sampling_margin": 0.5,
-   "self_radius": 0.25
+   "self_radius": 0.5
   },
   {
-   "growth_steps": 5,
    "n_detectors": 32,
-   "sampling_margin": 0.25,
-   "self_radius": 0.25
-  },
-  {
-   "growth_steps": 20,
-   "n_detectors": 64,
-   "sampling_margin": 0.05,
+   "sampling_margin": 0.1,
    "self_radius": 2.0
   },
   {
-   "growth_steps": 20,
-   "n_detectors": 256,
+   "n_detectors": 128,
    "sampling_margin": 0.05,
    "self_radius": 1.0
   }
@@ -2228,121 +2310,181 @@
    "n_detectors": 128,
    "self_radius": 1.0,
    "sampling_margin": 0.5,
-   "optimization_iter": 15
+   "population_size": 16,
+   "n_clones": 5,
+   "optimization_iter": 100,
+   "target_coverage": 0.99
   },
   {
-   "n_detectors": 256,
-   "optimization_iter": 5,
-   "sampling_margin": 0.5,
-   "self_radius": 2.0
-  },
-  {
-   "n_detectors": 256,
-   "optimization_iter": 15,
-   "sampling_margin": 0.1,
-   "self_radius": 0.25
-  },
-  {
+   "n_clones": 5,
    "n_detectors": 256,
    "optimization_iter": 30,
-   "sampling_margin": 0.5,
-   "self_radius": 0.5
-  },
-  {
-   "n_detectors": 256,
-   "optimization_iter": 30,
-   "sampling_margin": 0.05,
-   "self_radius": 0.5
-  },
-  {
-   "n_detectors": 256,
-   "optimization_iter": 5,
+   "population_size": 8,
    "sampling_margin": 0.25,
-   "self_radius": 1.0
+   "self_radius": 2.0,
+   "target_coverage": 1.0
   },
   {
-   "n_detectors": 128,
-   "optimization_iter": 15,
+   "n_clones": 5,
+   "n_detectors": 32,
+   "optimization_iter": 30,
+   "population_size": 16,
+   "sampling_margin": 0.05,
+   "self_radius": 2.0,
+   "target_coverage": 0.99
+  },
+  {
+   "n_clones": 4,
+   "n_detectors": 256,
+   "optimization_iter": 30,
+   "population_size": 16,
    "sampling_margin": 0.1,
-   "self_radius": 0.5
+   "self_radius": 1.0,
+   "target_coverage": 1.0
   },
   {
+   "n_clones": 5,
    "n_detectors": 64,
-   "optimization_iter": 10,
+   "optimization_iter": 100,
+   "population_size": 16,
    "sampling_margin": 0.1,
-   "self_radius": 0.5
+   "self_radius": 0.5,
+   "target_coverage": 1.0
   },
   {
-   "n_detectors": 32,
-   "optimization_iter": 15,
-   "sampling_margin": 0.25,
-   "self_radius": 0.25
-  },
-  {
-   "n_detectors": 32,
+   "n_clones": 2,
+   "n_detectors": 128,
    "optimization_iter": 30,
-   "sampling_margin": 0.25,
-   "self_radius": 0.5
+   "population_size": 32,
+   "sampling_margin": 0.0,
+   "self_radius": 2.0,
+   "target_coverage": 1.0
   },
   {
+   "n_clones": 4,
    "n_detectors": 32,
-   "optimization_iter": 10,
-   "sampling_margin": 0.0,
-   "self_radius": 1.0
+   "optimization_iter": 100,
+   "population_size": 8,
+   "sampling_margin": 0.1,
+   "self_radius": 4.0,
+   "target_coverage": 0.99
   },
   {
+   "n_clones": 2,
+   "n_detectors": 256,
+   "optimization_iter": 300,
+   "population_size": 16,
+   "sampling_margin": 0.0,
+   "self_radius": 4.0,
+   "target_coverage": 0.99
+  },
+  {
+   "n_clones": 5,
    "n_detectors": 512,
-   "optimization_iter": 10,
-   "sampling_margin": 0.5,
-   "self_radius": 2.0
-  },
-  {
-   "n_detectors": 128,
-   "optimization_iter": 10,
-   "sampling_margin": 0.0,
-   "self_radius": 4.0
-  },
-  {
-   "n_detectors": 128,
-   "optimization_iter": 5,
+   "optimization_iter": 100,
+   "population_size": 16,
    "sampling_margin": 0.05,
-   "self_radius": 0.5
+   "self_radius": 2.0,
+   "target_coverage": 0.9
   },
   {
+   "n_clones": 4,
    "n_detectors": 256,
    "optimization_iter": 30,
-   "sampling_margin": 0.5,
-   "self_radius": 2.0
-  },
-  {
-   "n_detectors": 32,
-   "optimization_iter": 5,
+   "population_size": 8,
    "sampling_margin": 0.25,
-   "self_radius": 1.0
+   "self_radius": 1.0,
+   "target_coverage": 0.99
   },
   {
+   "n_clones": 2,
+   "n_detectors": 32,
+   "optimization_iter": 30,
+   "population_size": 32,
+   "sampling_margin": 0.05,
+   "self_radius": 2.0,
+   "target_coverage": 0.99
+  },
+  {
+   "n_clones": 4,
    "n_detectors": 256,
    "optimization_iter": 30,
+   "population_size": 32,
+   "sampling_margin": 0.05,
+   "self_radius": 4.0,
+   "target_coverage": 1.0
+  },
+  {
+   "n_clones": 4,
+   "n_detectors": 64,
+   "optimization_iter": 30,
+   "population_size": 8,
+   "sampling_margin": 0.05,
+   "self_radius": 4.0,
+   "target_coverage": 0.99
+  },
+  {
+   "n_clones": 5,
+   "n_detectors": 64,
+   "optimization_iter": 300,
+   "population_size": 32,
+   "sampling_margin": 0.0,
+   "self_radius": 4.0,
+   "target_coverage": 0.99
+  },
+  {
+   "n_clones": 4,
+   "n_detectors": 256,
+   "optimization_iter": 30,
+   "population_size": 32,
    "sampling_margin": 0.5,
-   "self_radius": 0.25
+   "self_radius": 0.25,
+   "target_coverage": 0.9
   },
   {
-   "n_detectors": 512,
-   "optimization_iter": 15,
-   "sampling_margin": 0.05,
-   "self_radius": 2.0
+   "n_clones": 2,
+   "n_detectors": 32,
+   "optimization_iter": 100,
+   "population_size": 16,
+   "sampling_margin": 0.25,
+   "self_radius": 0.25,
+   "target_coverage": 1.0
   },
   {
+   "n_clones": 10,
    "n_detectors": 512,
-   "optimization_iter": 15,
-   "sampling_margin": 0.05,
-   "self_radius": 0.5
+   "optimization_iter": 30,
+   "population_size": 32,
+   "sampling_margin": 0.25,
+   "self_radius": 0.5,
+   "target_coverage": 0.99
   },
   {
+   "n_clones": 2,
    "n_detectors": 512,
-   "optimization_iter": 5,
+   "optimization_iter": 300,
+   "population_size": 8,
+   "sampling_margin": 0.25,
+   "self_radius": 0.25,
+   "target_coverage": 0.9
+  },
+  {
+   "n_clones": 4,
+   "n_detectors": 256,
+   "optimization_iter": 100,
+   "population_size": 8,
    "sampling_margin": 0.05,
-   "self_radius": 4.0
+   "self_radius": 0.25,
+   "target_coverage": 1.0
+  },
+  {
+   "n_clones": 4,
+   "n_detectors": 512,
+   "optimization_iter": 300,
+   "population_size": 16,
+   "sampling_margin": 0.25,
+   "self_radius": 2.0,
+   "target_coverage": 0.99
   }
  ],
  "ORNSA": [
@@ -3284,121 +3426,141 @@
    "n_detectors": 128,
    "self_radius": 1.0,
    "sampling_margin": 0.5,
-   "density_weight": 0.7
+   "suppression_angle": 90.0,
+   "suppression_rate": 1.0
   },
   {
-   "density_weight": 0.5,
    "n_detectors": 64,
-   "sampling_margin": 0.0,
-   "self_radius": 0.25
-  },
-  {
-   "density_weight": 0.3,
-   "n_detectors": 128,
-   "sampling_margin": 0.25,
-   "self_radius": 0.25
-  },
-  {
-   "density_weight": 0.7,
-   "n_detectors": 128,
-   "sampling_margin": 0.0,
-   "self_radius": 2.0
-  },
-  {
-   "density_weight": 0.7,
-   "n_detectors": 512,
-   "sampling_margin": 0.25,
-   "self_radius": 2.0
-  },
-  {
-   "density_weight": 0.9,
-   "n_detectors": 64,
-   "sampling_margin": 0.25,
-   "self_radius": 2.0
-  },
-  {
-   "density_weight": 0.5,
-   "n_detectors": 64,
-   "sampling_margin": 0.1,
-   "self_radius": 4.0
-  },
-  {
-   "density_weight": 0.3,
-   "n_detectors": 64,
-   "sampling_margin": 0.1,
-   "self_radius": 1.0
-  },
-  {
-   "density_weight": 0.5,
-   "n_detectors": 512,
-   "sampling_margin": 0.0,
-   "self_radius": 2.0
-  },
-  {
-   "density_weight": 0.7,
-   "n_detectors": 128,
-   "sampling_margin": 0.25,
-   "self_radius": 1.0
-  },
-  {
-   "density_weight": 0.7,
-   "n_detectors": 256,
-   "sampling_margin": 0.1,
-   "self_radius": 0.25
-  },
-  {
-   "density_weight": 0.7,
-   "n_detectors": 32,
-   "sampling_margin": 0.25,
-   "self_radius": 0.25
-  },
-  {
-   "density_weight": 0.7,
-   "n_detectors": 128,
-   "sampling_margin": 0.25,
-   "self_radius": 0.5
-  },
-  {
-   "density_weight": 0.3,
-   "n_detectors": 32,
    "sampling_margin": 0.05,
-   "self_radius": 4.0
+   "self_radius": 0.25,
+   "suppression_angle": 90.0,
+   "suppression_rate": 1.0
   },
   {
-   "density_weight": 0.7,
    "n_detectors": 128,
-   "sampling_margin": 0.5,
-   "self_radius": 0.5
+   "sampling_margin": 0.25,
+   "self_radius": 0.25,
+   "suppression_angle": 135.0,
+   "suppression_rate": 5.0
   },
   {
-   "density_weight": 0.5,
+   "n_detectors": 128,
+   "sampling_margin": 0.0,
+   "self_radius": 2.0,
+   "suppression_angle": 135.0,
+   "suppression_rate": 2.0
+  },
+  {
    "n_detectors": 512,
-   "sampling_margin": 0.5,
-   "self_radius": 0.25
+   "sampling_margin": 0.25,
+   "self_radius": 2.0,
+   "suppression_angle": 180.0,
+   "suppression_rate": 0.5
   },
   {
-   "density_weight": 0.9,
-   "n_detectors": 512,
-   "sampling_margin": 0.05,
-   "self_radius": 1.0
-  },
-  {
-   "density_weight": 0.5,
-   "n_detectors": 512,
-   "sampling_margin": 0.1,
-   "self_radius": 2.0
-  },
-  {
-   "density_weight": 0.3,
    "n_detectors": 256,
    "sampling_margin": 0.25,
-   "self_radius": 0.25
+   "self_radius": 0.5,
+   "suppression_angle": 135.0,
+   "suppression_rate": 1.0
   },
   {
-   "density_weight": 0.9,
+   "n_detectors": 32,
+   "sampling_margin": 0.05,
+   "self_radius": 1.0,
+   "suppression_angle": 135.0,
+   "suppression_rate": 0.5
+  },
+  {
+   "n_detectors": 512,
+   "sampling_margin": 0.0,
+   "self_radius": 2.0,
+   "suppression_angle": 135.0,
+   "suppression_rate": 5.0
+  },
+  {
+   "n_detectors": 128,
+   "sampling_margin": 0.25,
+   "self_radius": 1.0,
+   "suppression_angle": 135.0,
+   "suppression_rate": 5.0
+  },
+  {
+   "n_detectors": 128,
+   "sampling_margin": 0.0,
+   "self_radius": 1.0,
+   "suppression_angle": 90.0,
+   "suppression_rate": 5.0
+  },
+  {
+   "n_detectors": 256,
+   "sampling_margin": 0.0,
+   "self_radius": 1.0,
+   "suppression_angle": 135.0,
+   "suppression_rate": 2.0
+  },
+  {
+   "n_detectors": 256,
+   "sampling_margin": 0.05,
+   "self_radius": 0.25,
+   "suppression_angle": 90.0,
+   "suppression_rate": 5.0
+  },
+  {
+   "n_detectors": 64,
+   "sampling_margin": 0.5,
+   "self_radius": 1.0,
+   "suppression_angle": 90.0,
+   "suppression_rate": 0.5
+  },
+  {
+   "n_detectors": 512,
+   "sampling_margin": 0.5,
+   "self_radius": 0.25,
+   "suppression_angle": 180.0,
+   "suppression_rate": 2.0
+  },
+  {
+   "n_detectors": 512,
+   "sampling_margin": 0.05,
+   "self_radius": 1.0,
+   "suppression_angle": 45.0,
+   "suppression_rate": 1.0
+  },
+  {
+   "n_detectors": 128,
+   "sampling_margin": 0.25,
+   "self_radius": 4.0,
+   "suppression_angle": 135.0,
+   "suppression_rate": 0.5
+  },
+  {
+   "n_detectors": 256,
+   "sampling_margin": 0.25,
+   "self_radius": 0.25,
+   "suppression_angle": 180.0,
+   "suppression_rate": 5.0
+  },
+  {
    "n_detectors": 512,
    "sampling_margin": 0.1,
-   "self_radius": 1.0
+   "self_radius": 1.0,
+   "suppression_angle": 45.0,
+   "suppression_rate": 1.0
+  },
+  {
+   "n_detectors": 64,
+   "sampling_margin": 0.25,
+   "self_radius": 0.25,
+   "suppression_angle": 45.0,
+   "suppression_rate": 0.5
+  },
+  {
+   "n_detectors": 512,
+   "sampling_margin": 0.1,
+   "self_radius": 2.0,
+   "suppression_angle": 45.0,
+   "suppression_rate": 0.5
   }
  ],
  "OptimizedNSA": [
@@ -4558,143 +4720,123 @@
  "ODNSA": [
   {
    "n_detectors": 128,
-   "optimization_iter": 15,
    "self_radius": 1.0,
    "sampling_margin": 0.5,
-   "overlap_cost": 0.2
+   "target_coverage": 0.99
   },
   {
    "n_detectors": 128,
-   "optimization_iter": 15,
-   "overlap_cost": 0.5,
-   "sampling_margin": 0.5,
-   "self_radius": 2.0
+   "sampling_margin": 0.1,
+   "self_radius": 4.0,
+   "target_coverage": 0.9
   },
   {
    "n_detectors": 512,
-   "optimization_iter": 30,
-   "overlap_cost": 0.0,
    "sampling_margin": 0.0,
-   "self_radius": 0.25
+   "self_radius": 0.25,
+   "target_coverage": 0.99
   },
   {
    "n_detectors": 32,
-   "optimization_iter": 30,
-   "overlap_cost": 0.5,
+   "sampling_margin": 0.1,
+   "self_radius": 2.0,
+   "target_coverage": 1.0
+  },
+  {
+   "n_detectors": 32,
+   "sampling_margin": 0.1,
+   "self_radius": 1.0,
+   "target_coverage": 1.0
+  },
+  {
+   "n_detectors": 64,
+   "sampling_margin": 0.05,
+   "self_radius": 2.0,
+   "target_coverage": 1.0
+  },
+  {
+   "n_detectors": 64,
    "sampling_margin": 0.25,
-   "self_radius": 1.0
-  },
-  {
-   "n_detectors": 32,
-   "optimization_iter": 15,
-   "overlap_cost": 0.5,
-   "sampling_margin": 0.1,
-   "self_radius": 2.0
-  },
-  {
-   "n_detectors": 256,
-   "optimization_iter": 15,
-   "overlap_cost": 0.2,
-   "sampling_margin": 0.05,
-   "self_radius": 2.0
-  },
-  {
-   "n_detectors": 128,
-   "optimization_iter": 10,
-   "overlap_cost": 0.2,
-   "sampling_margin": 0.5,
-   "self_radius": 4.0
+   "self_radius": 0.5,
+   "target_coverage": 1.0
   },
   {
    "n_detectors": 512,
-   "optimization_iter": 30,
-   "overlap_cost": 0.0,
-   "sampling_margin": 0.0,
-   "self_radius": 2.0
-  },
-  {
-   "n_detectors": 128,
-   "optimization_iter": 10,
-   "overlap_cost": 0.2,
-   "sampling_margin": 0.1,
-   "self_radius": 1.0
-  },
-  {
-   "n_detectors": 256,
-   "optimization_iter": 5,
-   "overlap_cost": 0.2,
    "sampling_margin": 0.5,
-   "self_radius": 0.5
+   "self_radius": 4.0,
+   "target_coverage": 0.9
   },
   {
    "n_detectors": 32,
-   "optimization_iter": 10,
-   "overlap_cost": 0.2,
+   "sampling_margin": 0.25,
+   "self_radius": 1.0,
+   "target_coverage": 0.99
+  },
+  {
+   "n_detectors": 128,
+   "sampling_margin": 0.1,
+   "self_radius": 2.0,
+   "target_coverage": 0.9
+  },
+  {
+   "n_detectors": 512,
    "sampling_margin": 0.05,
-   "self_radius": 2.0
+   "self_radius": 0.25,
+   "target_coverage": 0.99
   },
   {
-   "n_detectors": 128,
-   "optimization_iter": 5,
-   "overlap_cost": 0.0,
+   "n_detectors": 32,
    "sampling_margin": 0.0,
-   "self_radius": 1.0
+   "self_radius": 0.25,
+   "target_coverage": 1.0
   },
   {
    "n_detectors": 128,
-   "optimization_iter": 5,
-   "overlap_cost": 0.0,
-   "sampling_margin": 0.5,
-   "self_radius": 1.0
+   "sampling_margin": 0.0,
+   "self_radius": 4.0,
+   "target_coverage": 0.9
+  },
+  {
+   "n_detectors": 128,
+   "sampling_margin": 0.05,
+   "self_radius": 2.0,
+   "target_coverage": 0.9
   },
   {
    "n_detectors": 64,
-   "optimization_iter": 30,
-   "overlap_cost": 0.0,
-   "sampling_margin": 0.05,
-   "self_radius": 1.0
-  },
-  {
-   "n_detectors": 128,
-   "optimization_iter": 15,
-   "overlap_cost": 0.5,
-   "sampling_margin": 0.5,
-   "self_radius": 0.5
-  },
-  {
-   "n_detectors": 32,
-   "optimization_iter": 30,
-   "overlap_cost": 0.0,
    "sampling_margin": 0.1,
-   "self_radius": 4.0
-  },
-  {
-   "n_detectors": 64,
-   "optimization_iter": 5,
-   "overlap_cost": 0.2,
-   "sampling_margin": 0.0,
-   "self_radius": 0.5
+   "self_radius": 1.0,
+   "target_coverage": 1.0
   },
   {
    "n_detectors": 256,
-   "optimization_iter": 10,
-   "overlap_cost": 0.5,
-   "sampling_margin": 0.0,
-   "self_radius": 1.0
+   "sampling_margin": 0.5,
+   "self_radius": 0.5,
+   "target_coverage": 0.99
   },
   {
    "n_detectors": 32,
-   "optimization_iter": 30,
-   "overlap_cost": 0.2,
-   "sampling_margin": 0.0,
-   "self_radius": 0.25
+   "sampling_margin": 0.5,
+   "self_radius": 1.0,
+   "target_coverage": 1.0
   },
   {
    "n_detectors": 32,
-   "optimization_iter": 30,
-   "overlap_cost": 0.0,
    "sampling_margin": 0.05,
-   "self_radius": 4.0
+   "self_radius": 2.0,
+   "target_coverage": 0.99
+  },
+  {
+   "n_detectors": 256,
+   "sampling_margin": 0.25,
+   "self_radius": 0.25,
+   "target_coverage": 1.0
+  },
+  {
+   "n_detectors": 32,
+   "sampling_margin": 0.0,
+   "self_radius": 0.25,
+   "target_coverage": 0.9
   }
  ],
  "ChaoticNSA": [
@@ -5311,386 +5453,224 @@
   {
    "self_radius": 1.0,
    "sampling_margin": 0.5,
-   "resolution": 0.5
+   "n_grid": null
   },
   {
-   "resolution": 0.1,
+   "n_grid": 32,
    "sampling_margin": 0.5,
    "self_radius": 1.0
   },
   {
-   "resolution": 0.5,
+   "n_grid": 8,
    "sampling_margin": 0.1,
    "self_radius": 4.0
   },
   {
-   "resolution": 0.5,
+   "n_grid": 8,
    "sampling_margin": 0.25,
    "self_radius": 0.25
   },
   {
-   "resolution": 0.25,
-   "sampling_margin": 0.1,
-   "self_radius": 2.0
-  },
-  {
-   "resolution": 1.0,
+   "n_grid": 8,
    "sampling_margin": 0.25,
    "self_radius": 2.0
   },
   {
-   "resolution": 0.1,
-   "sampling_margin": 0.1,
-   "self_radius": 4.0
-  },
-  {
-   "resolution": 0.25,
-   "sampling_margin": 0.0,
-   "self_radius": 1.0
-  },
-  {
-   "resolution": 0.1,
-   "sampling_margin": 0.05,
+   "n_grid": 16,
+   "sampling_margin": 0.25,
    "self_radius": 0.25
   },
   {
-   "resolution": 0.25,
+   "n_grid": 8,
+   "sampling_margin": 0.5,
+   "self_radius": 0.5
+  },
+  {
+   "n_grid": null,
+   "sampling_margin": 0.1,
+   "self_radius": 0.25
+  },
+  {
+   "n_grid": 4,
+   "sampling_margin": 0.0,
+   "self_radius": 2.0
+  },
+  {
+   "n_grid": 4,
+   "sampling_margin": 0.5,
+   "self_radius": 0.25
+  },
+  {
+   "n_grid": 32,
    "sampling_margin": 0.25,
    "self_radius": 0.5
   },
   {
-   "resolution": 0.1,
-   "sampling_margin": 0.0,
-   "self_radius": 4.0
-  },
-  {
-   "resolution": 1.0,
-   "sampling_margin": 0.05,
-   "self_radius": 2.0
-  },
-  {
-   "resolution": 1.0,
+   "n_grid": 16,
    "sampling_margin": 0.25,
    "self_radius": 1.0
   },
   {
-   "resolution": 0.25,
-   "sampling_margin": 0.25,
-   "self_radius": 4.0
-  },
-  {
-   "resolution": 0.5,
-   "sampling_margin": 0.25,
-   "self_radius": 4.0
-  },
-  {
-   "resolution": 1.0,
+   "n_grid": 16,
    "sampling_margin": 0.5,
-   "self_radius": 4.0
-  },
-  {
-   "resolution": 0.1,
-   "sampling_margin": 0.05,
    "self_radius": 2.0
   },
   {
-   "resolution": 0.1,
-   "sampling_margin": 0.05,
+   "n_grid": 32,
+   "sampling_margin": 0.25,
+   "self_radius": 4.0
+  },
+  {
+   "n_grid": 32,
+   "sampling_margin": 0.0,
    "self_radius": 0.5
   },
   {
-   "resolution": 0.25,
+   "n_grid": 16,
    "sampling_margin": 0.5,
+   "self_radius": 0.5
+  },
+  {
+   "n_grid": 4,
+   "sampling_margin": 0.05,
+   "self_radius": 4.0
+  },
+  {
+   "n_grid": 32,
+   "sampling_margin": 0.5,
+   "self_radius": 2.0
+  },
+  {
+   "n_grid": 8,
+   "sampling_margin": 0.25,
    "self_radius": 1.0
   },
   {
-   "resolution": 1.0,
-   "sampling_margin": 0.25,
-   "self_radius": 4.0
-  }
- ],
- "NSSAC": [
-  {
-   "n_detectors": 128,
-   "self_radius": 1.0,
+   "n_grid": 4,
    "sampling_margin": 0.5,
-   "target_coverage": 0.99
-  },
-  {
-   "n_detectors": 512,
-   "sampling_margin": 0.25,
-   "self_radius": 1.0,
-   "target_coverage": 1.0
-  },
-  {
-   "n_detectors": 32,
-   "sampling_margin": 0.0,
-   "self_radius": 0.5,
-   "target_coverage": 0.9
-  },
-  {
-   "n_detectors": 256,
-   "sampling_margin": 0.0,
-   "self_radius": 0.5,
-   "target_coverage": 0.9
-  },
-  {
-   "n_detectors": 512,
-   "sampling_margin": 0.5,
-   "self_radius": 0.25,
-   "target_coverage": 1.0
-  },
-  {
-   "n_detectors": 512,
-   "sampling_margin": 0.05,
-   "self_radius": 1.0,
-   "target_coverage": 0.9
-  },
-  {
-   "n_detectors": 512,
-   "sampling_margin": 0.5,
-   "self_radius": 2.0,
-   "target_coverage": 0.99
-  },
-  {
-   "n_detectors": 128,
-   "sampling_margin": 0.1,
-   "self_radius": 2.0,
-   "target_coverage": 0.99
-  },
-  {
-   "n_detectors": 512,
-   "sampling_margin": 0.5,
-   "self_radius": 2.0,
-   "target_coverage": 1.0
-  },
-  {
-   "n_detectors": 256,
-   "sampling_margin": 0.0,
-   "self_radius": 0.25,
-   "target_coverage": 0.9
-  },
-  {
-   "n_detectors": 64,
-   "sampling_margin": 0.1,
-   "self_radius": 1.0,
-   "target_coverage": 0.9
-  },
-  {
-   "n_detectors": 32,
-   "sampling_margin": 0.25,
-   "self_radius": 1.0,
-   "target_coverage": 0.99
-  },
-  {
-   "n_detectors": 128,
-   "sampling_margin": 0.1,
-   "self_radius": 4.0,
-   "target_coverage": 1.0
-  },
-  {
-   "n_detectors": 32,
-   "sampling_margin": 0.1,
-   "self_radius": 1.0,
-   "target_coverage": 0.9
-  },
-  {
-   "n_detectors": 512,
-   "sampling_margin": 0.25,
-   "self_radius": 0.5,
-   "target_coverage": 0.9
-  },
-  {
-   "n_detectors": 64,
-   "sampling_margin": 0.5,
-   "self_radius": 0.25,
-   "target_coverage": 0.9
-  },
-  {
-   "n_detectors": 32,
-   "sampling_margin": 0.5,
-   "self_radius": 1.0,
-   "target_coverage": 0.99
-  },
-  {
-   "n_detectors": 32,
-   "sampling_margin": 0.25,
-   "self_radius": 2.0,
-   "target_coverage": 0.9
-  },
-  {
-   "n_detectors": 64,
-   "sampling_margin": 0.05,
-   "self_radius": 0.25,
-   "target_coverage": 0.9
-  },
-  {
-   "n_detectors": 32,
-   "sampling_margin": 0.25,
-   "self_radius": 1.0,
-   "target_coverage": 1.0
+   "self_radius": 2.0
   }
  ],
  "MNSA": [
   {
    "n_detectors": 128,
-   "n_estimators": 5,
-   "self_radius": 1.0,
-   "sampling_margin": 0.5,
-   "costimulation": 0.5,
-   "subsample": 0.7
+   "n_positive": null,
+   "n_bits": 32,
+   "sampling_margin": 0.5
   },
   {
-   "costimulation": 0.8,
+   "n_bits": 128,
    "n_detectors": 128,
-   "n_estimators": 5,
-   "sampling_margin": 0.05,
-   "self_radius": 0.25,
-   "subsample": 0.7
+   "n_positive": 4,
+   "sampling_margin": 0.05
   },
   {
-   "costimulation": 0.8,
+   "n_bits": 16,
    "n_detectors": 64,
-   "n_estimators": 5,
-   "sampling_margin": 0.05,
-   "self_radius": 0.5,
-   "subsample": 1.0
+   "n_positive": 4,
+   "sampling_margin": 0.05
   },
   {
-   "costimulation": 0.8,
+   "n_bits": 32,
    "n_detectors": 256,
-   "n_estimators": 10,
-   "sampling_margin": 0.5,
-   "self_radius": 1.0,
-   "subsample": 1.0
+   "n_positive": 32,
+   "sampling_margin": 0.5
   },
   {
-   "costimulation": 0.2,
+   "n_bits": 64,
    "n_detectors": 32,
-   "n_estimators": 3,
-   "sampling_margin": 0.1,
-   "self_radius": 2.0,
-   "subsample": 0.7
+   "n_positive": null,
+   "sampling_margin": 0.25
   },
   {
-   "costimulation": 0.5,
+   "n_bits": 128,
+   "n_detectors": 256,
+   "n_positive": null,
+   "sampling_margin": 0.1
+  },
+  {
+   "n_bits": 128,
    "n_detectors": 32,
-   "n_estimators": 3,
-   "sampling_margin": 0.05,
-   "self_radius": 4.0,
-   "subsample": 0.7
+   "n_positive": null,
+   "sampling_margin": 0.05
   },
   {
-   "costimulation": 0.5,
-   "n_detectors": 256,
-   "n_estimators": 3,
-   "sampling_margin": 0.05,
-   "self_radius": 0.5,
-   "subsample": 0.5
-  },
-  {
-   "costimulation": 0.5,
-   "n_detectors": 64,
-   "n_estimators": 3,
-   "sampling_margin": 0.05,
-   "self_radius": 4.0,
-   "subsample": 0.5
-  },
-  {
-   "costimulation": 0.2,
-   "n_detectors": 256,
-   "n_estimators": 10,
-   "sampling_margin": 0.1,
-   "self_radius": 1.0,
-   "subsample": 0.5
-  },
-  {
-   "costimulation": 0.5,
-   "n_detectors": 128,
-   "n_estimators": 10,
-   "sampling_margin": 0.05,
-   "self_radius": 0.5,
-   "subsample": 0.5
-  },
-  {
-   "costimulation": 0.5,
-   "n_detectors": 64,
-   "n_estimators": 3,
-   "sampling_margin": 0.5,
-   "self_radius": 4.0,
-   "subsample": 0.7
-  },
-  {
-   "costimulation": 0.5,
-   "n_detectors": 64,
-   "n_estimators": 5,
-   "sampling_margin": 0.5,
-   "self_radius": 4.0,
-   "subsample": 1.0
-  },
-  {
-   "costimulation": 0.5,
-   "n_detectors": 256,
-   "n_estimators": 3,
-   "sampling_margin": 0.1,
-   "self_radius": 0.25,
-   "subsample": 0.7
-  },
-  {
-   "costimulation": 0.5,
-   "n_detectors": 32,
-   "n_estimators": 3,
-   "sampling_margin": 0.0,
-   "self_radius": 4.0,
-   "subsample": 1.0
-  },
-  {
-   "costimulation": 0.8,
-   "n_detectors": 64,
-   "n_estimators": 3,
-   "sampling_margin": 0.05,
-   "self_radius": 0.5,
-   "subsample": 0.5
-  },
-  {
-   "costimulation": 0.5,
-   "n_detectors": 128,
-   "n_estimators": 5,
-   "sampling_margin": 0.25,
-   "self_radius": 1.0,
-   "subsample": 0.7
-  },
-  {
-   "costimulation": 0.8,
-   "n_detectors": 256,
-   "n_estimators": 3,
-   "sampling_margin": 0.05,
-   "self_radius": 4.0,
-   "subsample": 0.7
-  },
-  {
-   "costimulation": 0.2,
-   "n_detectors": 32,
-   "n_estimators": 5,
-   "sampling_margin": 0.25,
-   "self_radius": 4.0,
-   "subsample": 0.5
-  },
-  {
-   "costimulation": 0.5,
+   "n_bits": 128,
    "n_detectors": 512,
-   "n_estimators": 3,
-   "sampling_margin": 0.5,
-   "self_radius": 1.0,
-   "subsample": 1.0
+   "n_positive": 4,
+   "sampling_margin": 0.05
   },
   {
-   "costimulation": 0.5,
+   "n_bits": 16,
+   "n_detectors": 64,
+   "n_positive": 4,
+   "sampling_margin": 0.0
+  },
+  {
+   "n_bits": 32,
+   "n_detectors": 512,
+   "n_positive": null,
+   "sampling_margin": 0.0
+  },
+  {
+   "n_bits": 128,
+   "n_detectors": 128,
+   "n_positive": 4,
+   "sampling_margin": 0.1
+  },
+  {
+   "n_bits": 16,
+   "n_detectors": 64,
+   "n_positive": 32,
+   "sampling_margin": 0.1
+  },
+  {
+   "n_bits": 64,
+   "n_detectors": 64,
+   "n_positive": 32,
+   "sampling_margin": 0.05
+  },
+  {
+   "n_bits": 16,
    "n_detectors": 256,
-   "n_estimators": 10,
-   "sampling_margin": 0.05,
-   "self_radius": 4.0,
-   "subsample": 0.5
+   "n_positive": 4,
+   "sampling_margin": 0.05
+  },
+  {
+   "n_bits": 16,
+   "n_detectors": 512,
+   "n_positive": null,
+   "sampling_margin": 0.25
+  },
+  {
+   "n_bits": 32,
+   "n_detectors": 64,
+   "n_positive": 4,
+   "sampling_margin": 0.5
+  },
+  {
+   "n_bits": 64,
+   "n_detectors": 512,
+   "n_positive": 32,
+   "sampling_margin": 0.25
+  },
+  {
+   "n_bits": 32,
+   "n_detectors": 32,
+   "n_positive": 4,
+   "sampling_margin": 0.05
+  },
+  {
+   "n_bits": 16,
+   "n_detectors": 32,
+   "n_positive": null,
+   "sampling_margin": 0.5
+  },
+  {
+   "n_bits": 64,
+   "n_detectors": 64,
+   "n_positive": null,
+   "sampling_margin": 0.05
   }
  ],
  "MultiShapeNSA": [

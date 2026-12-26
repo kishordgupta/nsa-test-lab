@@ -4,7 +4,7 @@ Fits every detector on three synthetic data sets and stores the data, the
 scores of the test rows and the fit times in results/cross_language.json.
 cross_language.mjs then fits the JavaScript detectors on the same data.
 
-Usage: python cross_language.py            (needs nsa-od 1.1.0)
+Usage: python cross_language.py            (needs nsa-od 2.0.1)
 """
 
 import json

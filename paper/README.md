@@ -40,7 +40,7 @@ anomalies; training does not.
 
 ## Running them again
 
-Needs Python with `nsa-od` 1.1.0, scikit-learn and matplotlib, and Node.js
+Needs Python with `nsa-od` 2.0.1, scikit-learn and matplotlib, and Node.js
 22 or later.
 
 ```bash
@@ -59,16 +59,23 @@ python make_tables.py
 cd ../figures && python make_figures.py
 ```
 
-The recorded results come from version 1.1.0 of the Python package and
-version 0.1.1 of the JavaScript package. Version 0.1.2 of the JavaScript
-package differs from 0.1.1 only in its version string and its
-documentation.
+The public-data benchmarks were recorded with version 1.1.0 of the Python
+package. Version 2.0.0 rewrote eight detectors to follow their papers
+(`AINSA`, `ANSA`, `AntigenNSA`, `MatrixNSA`, `MNSA`, `NSSAC`, `ODNSA` and
+`OALIDetector`). Their rows in `collections/`, `tuned/` and `cold_start/`
+were computed again with version 2.0.1, which differs from 2.0.0 by one fix
+in `AntigenNSA`; the rows of the other detectors and of the baselines, which
+did not change, were kept. `--models A,B` on the three benchmark scripts
+does this: it runs the named methods again and keeps the other rows of a
+file that exists. `synthetic.csv` is from version 2.0.0.
 
-Version 2.0.0 of the Python package rewrote eight detectors to follow their
-papers (`AINSA`, `ANSA`, `AntigenNSA`, `MatrixNSA`, `MNSA`, `NSSAC`, `ODNSA` and
-`OALIDetector`), so their rows change when the scripts are run with it, and
-the tuning ranges in `benchmark_tuned.py` name parameters that these classes
-no longer have.
+The comparison of the two languages and the false-alarm experiment were
+recorded with version 1.1.0 of the Python package and version 0.1.1 of the
+JavaScript package. The JavaScript package still has the earlier form of
+the eight rewritten classes, so `make_tables.py` and `make_figures.py`
+leave these classes out of the two experiments (`REWRITTEN` in both
+scripts). Version 0.1.2 of the JavaScript package differs from 0.1.1 only
+in its version string and its documentation.
 
 The three benchmark scripts take data set names and `--seeds`, write one
 file per data set and split, and skip the files that exist, so a run can

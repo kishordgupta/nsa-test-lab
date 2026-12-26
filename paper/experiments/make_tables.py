@@ -28,6 +28,11 @@ HERE = Path(__file__).parent
 RESULTS = HERE / "results"
 OUT = HERE.parent / "generated"
 JS_RELEASE = "0.1.2"  # Current release of the JavaScript package.
+# Classes that version 2.0.0 of the Python package rewrote to follow their
+# papers. The JavaScript package still has their earlier form, so the two
+# experiments that involve it (agreement and speed, false alarms) leave them out.
+REWRITTEN = {"AINSA", "ANSA", "AntigenNSA", "MatrixNSA", "MNSA", "NSSAC", "ODNSA",
+             "OALIDetector"}
 
 # family -> (class, citation key, fidelity, extras). C: core mechanism,
 # I: interpretation. y: uses labels, o: online. A dagger marks a class whose
@@ -36,7 +41,8 @@ CATALOGUE = {
     "Binary": [("BinaryNSA", "forrest1994self", "C", ""),
                ("RChunkNSA", "balthrop2002coverage", "C", "")],
     "Real-valued": [("RNSA", "gonzalez2003anomaly", "C", ""),
-                    ("RRNSA", "gonzalez2003randomized", "C", "")],
+                    ("RRNSA", "gonzalez2003randomized", "C", ""),
+                    ("MatrixNSA", "yi2008matrix", "C", "")],
     "Variable radius": [("VDetector", "ji2009vdetector", "C", ""),
                         ("BoundaryVDetector", "gupta2022negative", "I", "d"),
                         ("IVRNSA", "gupta2022negative", "I", "d"),
@@ -45,11 +51,11 @@ CATALOGUE = {
     "Grid": [("GridNSA", "gupta2022negative", "C", ""),
              ("GFRNSA", "chen2014gfrnsa", "I", ""),
              ("GBRNSA", "zhang2013gbrnsa", "C", ""),
-             ("MatrixNSA", "yi2008matrix", "I", "")],
+             ("NSSAC", "fakhari2011nssac", "C", "y")],
     "Boundary": [("FBNSA", "li2015fbnsa", "C", ""),
                  ("VORNSA", "zhu2017vornsa", "C", "")],
-    "Adaptive": [("ANSA", "zeng2009ansa", "I", ""),
-                 ("AINSA", "deng2020ainsa", "I", "")],
+    "Adaptive": [("ANSA", "zeng2009ansa", "C", "yo"),
+                 ("AINSA", "deng2020ainsa", "C", "y")],
     "Robust": [("ORNSA", "li2010ornsa", "C", ""),
                ("FtNSA", "gong2012ftnsa", "C", "")],
     "Clustering": [("CBNSA", "chen2013cbnsa", "C", ""),
@@ -57,23 +63,22 @@ CATALOGUE = {
                    ("PRR2NSA", "zheng2013prr2", "C", ""),
                    ("CNSA", "chikh2019cnsa", "I", "")],
     "Density": [("DENSA", "fouladvand2017densa", "I", ""),
-                ("AntigenNSA", "yang2017antigen", "I", "")],
-    "Optimisation": [("OptimizedNSA", "xu2011optimization", "I", ""),
+                ("AntigenNSA", "yang2017antigen", "C", "")],
+    "Optimisation": [("OptimizedNSA", "xu2011optimization", "C", ""),
                      ("EvoSeedRNSA", "zhang2014evoseed", "C", ""),
                      ("NSADE", "idris2014de", "I", ""),
                      ("NSAPSO", "idris2014pso", "I", ""),
                      ("GANSA", "gao2006genetic", "I", ""),
                      ("ClonalNSA", "gao2006clonal", "I", ""),
                      ("IORNSA", "xiao2015iornsa", "I", ""),
-                     ("ODNSA", "selahshoor2019odnsa", "I", ""),
+                     ("ODNSA", "selahshoor2019odnsa", "C", ""),
                      ("ChaoticNSA", "aydin2010chaotic", "I", "")],
     "Hybrid": [("HNSAIDSA", "chikh2014hnsaidsa", "I", "y"),
                ("NSAII", "gupta2022negative", "I", "y"),
                ("NSNAD", "belhadj2020nsnad", "I", "y")],
     "Online": [("OALFBNSA", "li2016oalfb", "I", "yo"),
-               ("OALIDetector", "li2015oali", "I", "yo"),
-               ("NSSAC", "fakhari2011nssac", "I", "yo")],
-    "Ensemble": [("MNSA", "pamukov2017mnsa", "I", "")],
+               ("OALIDetector", "li2015oali", "C", "o")],
+    "Ensemble": [("MNSA", "pamukov2017mnsa", "C", "")],
     "Shape": [("MultiShapeNSA", "balachandran2007multishape", "I", ""),
               ("FuzzyNSA", "gomez2003fuzzy", "I", "")],
 }
@@ -175,8 +180,9 @@ def tuned_results(numbers, datasets, detectors, methods, n_splits, data, runs, g
 
     assert all((name, d) in tuned for name in BASELINES for d in datasets)
     # Statements of the paper that are made in words.
-    assert tuned_ranked[:2] == ["OALIDetector", "FtNSA"]
-    assert abs(tuned_overall["OALIDetector"] - tuned_overall["1-NN"]) < 0.001
+    assert tuned_ranked[:3] == ["FtNSA", "HNSAIDSA", "OALIDetector"]
+    assert f"{tuned_overall['HNSAIDSA']:.3f}" == f"{tuned_overall['OALIDetector']:.3f}"
+    assert not any(tuned_beats(name, "1-NN") for name in detectors)
     assert max(detectors, key=tuned_wins.get) == "FtNSA"
     numbers.update(
         tunedConfigs=max(len(configs) for configs in table.values()),
@@ -200,6 +206,7 @@ def tuned_results(numbers, datasets, detectors, methods, n_splits, data, runs, g
         tunedGainMax=f"{max(gains[name] for name in detectors):.3f}",
         tunedGainMaxName=max(detectors, key=gains.get),
         tunedVD=f"{tuned_overall['VDetector']:.3f}", tunedGainVD=f"{gains['VDetector']:.3f}",
+        tunedGainOALI=f"{gains['OALIDetector']:.3f}",
         tunedWinsVD=tuned_wins["VDetector"],
         tunedWinsMax=max(tuned_wins[name] for name in detectors),
         tunedWinsMaxName=max(detectors, key=tuned_wins.get),
@@ -408,6 +415,10 @@ def main():
     OUT.mkdir(exist_ok=True)
     classes = [row for rows in CATALOGUE.values() for row in rows]
     assert sorted(name for name, *_ in classes) == sorted(model_names())
+    for name, _, fidelity, extras in classes:
+        info = model_info(name)
+        assert fidelity == info.fidelity[0].upper(), name
+        assert ("y" in extras, "o" in extras) == (info.semi_supervised, info.online), name
     numbers = {
         "nModels": len(classes),
         "nFamilies": len(CATALOGUE),
@@ -503,8 +514,14 @@ def main():
         numbers[f"realAboveNN{letter}"] = sum(beats(name, "1-NN", group) for name in detectors)
         numbers[f"realAboveIF{letter}"] = sum(beats(name, "IsolationForest", group) for name in detectors)
     others = [name for name in detectors if name != "OALIDetector"]
-    assert max(detectors, key=wins.get) == "RChunkNSA"
+    assert sorted(detectors, key=wins.get)[-2:] == ["RChunkNSA", "OALIDetector"]
+    assert ranked[0] == "OALIDetector"
     numbers.update(
+        # OALIDetector against 1-NN, data set by data set.
+        realOALISame=sum(runs["OALIDetector", d] == runs["1-NN", d] for d in datasets),
+        realWinsOALI=wins["OALIDetector"],
+        realLossOALI=sum(mean["OALIDetector", d] < mean["1-NN", d] for d in datasets),
+        realNSSAC=f"{overall['NSSAC']:.3f}",
         realSomeWin=sum(
             max(mean[name, d] for name in others if (name, d) in mean)
             > max(mean[name, d] for name in BASELINES) for d in datasets),
@@ -554,7 +571,7 @@ def main():
     shown.sort(key=lambda name: -overall[name])
     # Classes that coincide in a batch fit without labels (Section 3 of the paper).
     twins = {(a, b) for i, a in enumerate(detectors) for b in detectors[i + 1:] if same(a, b)}
-    assert twins == {("VDetector", "IVRNSA"), ("VDetector", "NSSAC"), ("IVRNSA", "NSSAC"),
+    assert twins == {("VDetector", "IVRNSA"), ("VDetector", "ANSA"), ("IVRNSA", "ANSA"),
                      ("FtNSA", "HNSAIDSA")}, twins
     numbers.update(realDistinct=len(detectors) - 3)
 
@@ -631,7 +648,7 @@ def main():
     (OUT / "catalogue.tex").write_text("\n".join(lines) + "\n")
 
     # -- cross-language agreement and speed ---------------------------------------
-    rows = read("cross_language.csv")
+    rows = [row for row in read("cross_language.csv") if row["model"] not in REWRITTEN]
     differences = np.array([float(row["max_abs_difference"]) for row in rows])
     agree = differences < 1e-9
     assert all(row["auc_rank_identical"] == "true" for row, ok in zip(rows, agree) if ok)
@@ -661,7 +678,7 @@ def main():
         fmaShare=f"{100 * chaos['numpy_uniform_last_bit_share']:.0f}")
 
     # -- false alarms -----------------------------------------------------------------
-    rows = read("false_alarms.csv")
+    rows = [row for row in read("false_alarms.csv") if row["model"] not in REWRITTEN]
     runs = defaultdict(list)
     per_model = defaultdict(list)
     detected = defaultdict(list)
@@ -694,8 +711,10 @@ def main():
     meta = json.loads((RESULTS / "cross_language_meta.json").read_text())
     # The experiments ran with jsExpVersion. JS_RELEASE is the current release;
     # its library code differs from jsExpVersion only in the version string.
-    numbers.update(jsVersion=JS_RELEASE, jsExpVersion=meta["javascript_version"], pyLines=thousands(5717), jsLines=thousands(10873),
-                   pyTests=thousands(1357), jsTests=thousands(1636))
+    numbers.update(jsVersion=JS_RELEASE, jsExpVersion=meta["javascript_version"],
+                   pyOldVersion=meta["python_version"], nShared=len(classes) - len(REWRITTEN),
+                   nRewritten=len(REWRITTEN), pyLines=thousands(6274),
+                   jsLines=thousands(10873), pyTests=thousands(1365), jsTests=thousands(1636))
 
     (OUT / "numbers.tex").write_text(
         "% Written by experiments/make_tables.py. Do not edit.\n"

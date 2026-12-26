@@ -1,6 +1,6 @@
 """Draws the figures of the paper from the files in experiments/results.
 
-Usage: python make_figures.py      (needs nsa-od 1.1.0 and matplotlib)
+Usage: python make_figures.py      (needs nsa-od 2.0.1 and matplotlib)
 
 figures/demo.png, the screenshot of the browser demo, is not drawn here:
 figures/capture_demo.mjs takes it from the live page.
@@ -36,9 +36,15 @@ plt.rcParams.update({
 })
 
 
+# Classes that version 2.0.0 of the Python package rewrote; the JavaScript
+# package, which the two experiments below used, still has their earlier form.
+REWRITTEN = {"AINSA", "ANSA", "AntigenNSA", "MatrixNSA", "MNSA", "NSSAC", "ODNSA",
+             "OALIDetector"}
+
+
 def read(name):
     with (RESULTS / name).open() as handle:
-        return list(csv.DictReader(handle))
+        return [row for row in csv.DictReader(handle) if row["model"] not in REWRITTEN]
 
 
 def gallery():
@@ -101,7 +107,8 @@ def false_alarms():
                    label="cross-fitted threshold (5 folds)"),
         plt.Line2D([], [], color=GREEN, linewidth=0.9, linestyle=(0, (3, 2)),
                    label="requested rate"),
-        plt.Line2D([], [], color=INK, linewidth=1.0, label="mean of 43 detectors"),
+        plt.Line2D([], [], color=INK, linewidth=1.0,
+                   label=f"mean of {len(by_model) // 6} detectors"),
     ]
     fig.legend(handles=handles, loc="outside upper center", ncols=2, handlelength=1.6,
                columnspacing=1.2, labelspacing=0.25, borderaxespad=0.1)
@@ -123,7 +130,7 @@ def speed():
                    [float(r["js_fit_seconds"]) for r in part], s=11, color=color,
                    marker=marker, linewidths=0.3, edgecolors="white", alpha=0.85,
                    label=f"{d} features", zorder=3)
-    labelled = {("10", "MatrixNSA"): (-1, 7), ("10", "EvoSeedRNSA"): (-5, 0)}
+    labelled = {("10", "EvoSeedRNSA"): (-5, 0)}
     for row in rows:
         shift = labelled.get((row["n_features"], row["model"]))
         if shift:

@@ -305,26 +305,6 @@ Hepatitis,3,GBRNSA,16,"error: ValueError: No detector survived negative selectio
 Hepatitis,3,GBRNSA,17,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.00
 Hepatitis,3,GBRNSA,18,ok,0.769231,0.724490,0.794872,0.01
 Hepatitis,3,GBRNSA,19,ok,0.632479,0.622449,0.628205,0.03
-Hepatitis,3,MatrixNSA,0,ok,0.787749,0.857143,0.711538,0.01
-Hepatitis,3,MatrixNSA,1,ok,0.588319,0.515306,0.647436,0.01
-Hepatitis,3,MatrixNSA,2,ok,0.663818,0.724490,0.596154,0.01
-Hepatitis,3,MatrixNSA,3,ok,0.779202,0.658163,0.942308,0.01
-Hepatitis,3,MatrixNSA,4,ok,0.783476,0.831633,0.750000,0.02
-Hepatitis,3,MatrixNSA,5,ok,0.623932,0.581633,0.705128,0.01
-Hepatitis,3,MatrixNSA,6,ok,0.756410,0.673469,0.865385,0.01
-Hepatitis,3,MatrixNSA,7,ok,0.918803,0.867347,0.980769,0.01
-Hepatitis,3,MatrixNSA,8,ok,0.747863,0.673469,0.871795,0.01
-Hepatitis,3,MatrixNSA,9,ok,0.762108,0.709184,0.807692,0.01
-Hepatitis,3,MatrixNSA,10,ok,0.816239,0.846939,0.794872,0.01
-Hepatitis,3,MatrixNSA,11,ok,0.910256,0.877551,0.948718,0.01
-Hepatitis,3,MatrixNSA,12,ok,0.764957,0.836735,0.673077,0.02
-Hepatitis,3,MatrixNSA,13,ok,0.686610,0.627551,0.717949,0.01
-Hepatitis,3,MatrixNSA,14,ok,0.548433,0.596939,0.500000,0.01
-Hepatitis,3,MatrixNSA,15,ok,0.836182,0.867347,0.801282,0.02
-Hepatitis,3,MatrixNSA,16,ok,0.762108,0.709184,0.833333,0.02
-Hepatitis,3,MatrixNSA,17,ok,0.663818,0.693878,0.621795,0.01
-Hepatitis,3,MatrixNSA,18,ok,0.821937,0.816327,0.846154,0.01
-Hepatitis,3,MatrixNSA,19,ok,0.792023,0.780612,0.807692,0.02
 Hepatitis,3,FBNSA,0,ok,0.686610,0.653061,0.730769,0.00
 Hepatitis,3,FBNSA,1,ok,0.733618,0.714286,0.730769,0.01
 Hepatitis,3,FBNSA,2,ok,0.820513,0.806122,0.820513,0.01
@@ -365,46 +345,6 @@ Hepatitis,3,VORNSA,16,ok,0.789174,0.765306,0.820513,1.35
 Hepatitis,3,VORNSA,17,ok,0.700855,0.602041,0.794872,1.31
 Hepatitis,3,VORNSA,18,ok,0.660969,0.561224,0.730769,0.65
 Hepatitis,3,VORNSA,19,ok,0.777778,0.755102,0.794872,1.28
-Hepatitis,3,ANSA,0,ok,0.527066,0.591837,0.448718,0.02
-Hepatitis,3,ANSA,1,ok,0.649573,0.591837,0.679487,0.01
-Hepatitis,3,ANSA,2,ok,0.678063,0.591837,0.782051,0.04
-Hepatitis,3,ANSA,3,ok,0.717949,0.561224,0.884615,0.02
-Hepatitis,3,ANSA,4,ok,0.646724,0.693878,0.615385,0.05
-Hepatitis,3,ANSA,5,ok,0.179487,0.153061,0.141026,0.03
-Hepatitis,3,ANSA,6,ok,0.723647,0.744898,0.679487,0.01
-Hepatitis,3,ANSA,7,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.00
-Hepatitis,3,ANSA,8,ok,0.113960,0.132653,0.051282,0.01
-Hepatitis,3,ANSA,9,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.00
-Hepatitis,3,ANSA,10,ok,0.772080,0.775510,0.769231,0.00
-Hepatitis,3,ANSA,11,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.00
-Hepatitis,3,ANSA,12,ok,0.706553,0.612245,0.807692,0.01
-Hepatitis,3,ANSA,13,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.00
-Hepatitis,3,ANSA,14,ok,0.581197,0.479592,0.679487,0.01
-Hepatitis,3,ANSA,15,ok,0.512821,0.469388,0.602564,0.02
-Hepatitis,3,ANSA,16,ok,0.649573,0.673469,0.564103,0.21
-Hepatitis,3,ANSA,17,ok,0.618234,0.673469,0.538462,0.01
-Hepatitis,3,ANSA,18,ok,0.649573,0.591837,0.679487,0.01
-Hepatitis,3,ANSA,19,ok,0.652422,0.663265,0.628205,0.08
-Hepatitis,3,AINSA,0,ok,0.515670,0.581633,0.487179,0.07
-Hepatitis,3,AINSA,1,ok,0.589744,0.602041,0.576923,0.11
-Hepatitis,3,AINSA,2,ok,0.735043,0.887755,0.564103,0.23
-Hepatitis,3,AINSA,3,ok,0.695157,0.795918,0.538462,0.45
-Hepatitis,3,AINSA,4,ok,0.774929,0.826531,0.679487,0.39
-Hepatitis,3,AINSA,5,ok,0.621083,0.683673,0.564103,0.09
-Hepatitis,3,AINSA,6,ok,0.675214,0.632653,0.756410,0.07
-Hepatitis,3,AINSA,7,ok,0.584046,0.571429,0.615385,0.02
-Hepatitis,3,AINSA,8,ok,0.589744,0.795918,0.346154,0.02
-Hepatitis,3,AINSA,9,ok,0.675214,0.806122,0.512821,0.02
-Hepatitis,3,AINSA,10,ok,0.729345,0.744898,0.705128,0.01
-Hepatitis,3,AINSA,11,ok,0.549858,0.602041,0.525641,0.57
-Hepatitis,3,AINSA,12,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.04
-Hepatitis,3,AINSA,13,ok,0.760684,0.836735,0.653846,0.03
-Hepatitis,3,AINSA,14,ok,0.666667,0.714286,0.576923,0.33
-Hepatitis,3,AINSA,15,ok,0.641026,0.683673,0.589744,0.01
-Hepatitis,3,AINSA,16,ok,0.675214,0.867347,0.461538,0.36
-Hepatitis,3,AINSA,17,ok,0.695157,0.663265,0.730769,0.75
-Hepatitis,3,AINSA,18,ok,0.817664,0.897959,0.705128,0.72
-Hepatitis,3,AINSA,19,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.21
 Hepatitis,3,ORNSA,0,ok,0.652422,0.724490,0.576923,0.01
 Hepatitis,3,ORNSA,1,ok,0.632479,0.653061,0.602564,0.01
 Hepatitis,3,ORNSA,2,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.00
@@ -545,26 +485,6 @@ Hepatitis,3,DENSA,16,ok,0.655271,0.693878,0.666667,0.01
 Hepatitis,3,DENSA,17,ok,0.518519,0.357143,0.692308,0.03
 Hepatitis,3,DENSA,18,ok,0.743590,0.704082,0.807692,0.01
 Hepatitis,3,DENSA,19,ok,0.524217,0.367347,0.692308,0.03
-Hepatitis,3,AntigenNSA,0,ok,0.646724,0.632653,0.653846,0.02
-Hepatitis,3,AntigenNSA,1,ok,0.783476,0.734694,0.846154,0.01
-Hepatitis,3,AntigenNSA,2,ok,0.578348,0.612245,0.474359,0.02
-Hepatitis,3,AntigenNSA,3,ok,0.757835,0.673469,0.846154,0.02
-Hepatitis,3,AntigenNSA,4,ok,0.692308,0.755102,0.628205,0.25
-Hepatitis,3,AntigenNSA,5,ok,0.598291,0.520408,0.679487,0.01
-Hepatitis,3,AntigenNSA,6,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.00
-Hepatitis,3,AntigenNSA,7,ok,0.803419,0.683673,0.961538,0.01
-Hepatitis,3,AntigenNSA,8,ok,0.809117,0.816327,0.782051,0.27
-Hepatitis,3,AntigenNSA,9,ok,0.703704,0.724490,0.615385,0.02
-Hepatitis,3,AntigenNSA,10,ok,0.660969,0.632653,0.717949,0.04
-Hepatitis,3,AntigenNSA,11,ok,0.609687,0.653061,0.564103,0.01
-Hepatitis,3,AntigenNSA,12,ok,0.680912,0.775510,0.525641,0.02
-Hepatitis,3,AntigenNSA,13,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.00
-Hepatitis,3,AntigenNSA,14,ok,0.692308,0.683673,0.653846,0.02
-Hepatitis,3,AntigenNSA,15,ok,0.811966,0.795918,0.807692,0.27
-Hepatitis,3,AntigenNSA,16,ok,0.860399,0.836735,0.846154,0.23
-Hepatitis,3,AntigenNSA,17,ok,0.749288,0.755102,0.705128,0.21
-Hepatitis,3,AntigenNSA,18,ok,0.592593,0.683673,0.397436,0.05
-Hepatitis,3,AntigenNSA,19,ok,0.800570,0.755102,0.807692,0.22
 Hepatitis,3,OptimizedNSA,0,ok,0.717949,0.816327,0.576923,0.11
 Hepatitis,3,OptimizedNSA,1,ok,0.834758,0.877551,0.769231,0.16
 Hepatitis,3,OptimizedNSA,2,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.00
@@ -705,26 +625,6 @@ Hepatitis,3,IORNSA,16,ok,0.581197,0.520408,0.653846,0.01
 Hepatitis,3,IORNSA,17,ok,0.749288,0.724490,0.769231,0.06
 Hepatitis,3,IORNSA,18,ok,0.686610,0.602041,0.846154,0.05
 Hepatitis,3,IORNSA,19,ok,0.706553,0.714286,0.679487,0.01
-Hepatitis,3,ODNSA,0,ok,0.715100,0.673469,0.782051,0.03
-Hepatitis,3,ODNSA,1,ok,0.752137,0.683673,0.820513,0.02
-Hepatitis,3,ODNSA,2,ok,0.831909,0.918367,0.743590,0.03
-Hepatitis,3,ODNSA,3,ok,0.675214,0.693878,0.679487,0.01
-Hepatitis,3,ODNSA,4,ok,0.720798,0.724490,0.730769,0.01
-Hepatitis,3,ODNSA,5,ok,0.698006,0.663265,0.705128,0.06
-Hepatitis,3,ODNSA,6,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.02
-Hepatitis,3,ODNSA,7,ok,0.823362,0.795918,0.846154,0.19
-Hepatitis,3,ODNSA,8,ok,0.740741,0.602041,0.884615,0.04
-Hepatitis,3,ODNSA,9,ok,0.641026,0.693878,0.589744,0.11
-Hepatitis,3,ODNSA,10,ok,0.772080,0.816327,0.717949,0.01
-Hepatitis,3,ODNSA,11,ok,0.792023,0.704082,0.871795,0.03
-Hepatitis,3,ODNSA,12,ok,0.715100,0.673469,0.782051,0.03
-Hepatitis,3,ODNSA,13,ok,0.811966,0.887755,0.769231,0.02
-Hepatitis,3,ODNSA,14,ok,0.749288,0.673469,0.782051,0.04
-Hepatitis,3,ODNSA,15,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.01
-Hepatitis,3,ODNSA,16,ok,0.777778,0.836735,0.717949,0.03
-Hepatitis,3,ODNSA,17,ok,0.695157,0.693878,0.705128,0.10
-Hepatitis,3,ODNSA,18,ok,0.777778,0.724490,0.871795,0.01
-Hepatitis,3,ODNSA,19,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.01
 Hepatitis,3,ChaoticNSA,0,ok,0.672365,0.673469,0.641026,0.02
 Hepatitis,3,ChaoticNSA,1,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.01
 Hepatitis,3,ChaoticNSA,2,ok,0.737892,0.642857,0.871795,0.01
@@ -825,66 +725,6 @@ Hepatitis,3,OALFBNSA,16,ok,0.730769,0.714286,0.730769,0.06
 Hepatitis,3,OALFBNSA,17,ok,0.686610,0.653061,0.730769,0.01
 Hepatitis,3,OALFBNSA,18,ok,0.720798,0.714286,0.730769,0.01
 Hepatitis,3,OALFBNSA,19,ok,0.686610,0.653061,0.730769,0.01
-Hepatitis,3,OALIDetector,0,ok,0.757835,0.744898,0.756410,0.00
-Hepatitis,3,OALIDetector,1,ok,0.757835,0.744898,0.756410,0.00
-Hepatitis,3,OALIDetector,2,ok,0.618234,0.663265,0.551282,0.00
-Hepatitis,3,OALIDetector,3,ok,0.757835,0.744898,0.756410,0.00
-Hepatitis,3,OALIDetector,4,ok,0.754986,0.724490,0.756410,0.00
-Hepatitis,3,OALIDetector,5,ok,0.649573,0.714286,0.538462,0.00
-Hepatitis,3,OALIDetector,6,ok,0.757835,0.724490,0.756410,0.00
-Hepatitis,3,OALIDetector,7,ok,0.757835,0.744898,0.756410,0.00
-Hepatitis,3,OALIDetector,8,ok,0.757835,0.744898,0.756410,0.00
-Hepatitis,3,OALIDetector,9,ok,0.757835,0.744898,0.756410,0.00
-Hepatitis,3,OALIDetector,10,ok,0.780627,0.795918,0.756410,0.00
-Hepatitis,3,OALIDetector,11,ok,0.692308,0.765306,0.576923,0.00
-Hepatitis,3,OALIDetector,12,ok,0.754986,0.744898,0.743590,0.00
-Hepatitis,3,OALIDetector,13,ok,0.757835,0.755102,0.743590,0.00
-Hepatitis,3,OALIDetector,14,ok,0.652422,0.724490,0.538462,0.00
-Hepatitis,3,OALIDetector,15,ok,0.344729,0.346939,0.320513,0.00
-Hepatitis,3,OALIDetector,16,ok,0.783476,0.775510,0.756410,0.00
-Hepatitis,3,OALIDetector,17,ok,0.757835,0.744898,0.756410,0.00
-Hepatitis,3,OALIDetector,18,ok,0.757835,0.744898,0.756410,0.00
-Hepatitis,3,OALIDetector,19,ok,0.410256,0.459184,0.320513,0.00
-Hepatitis,3,NSSAC,0,ok,0.652422,0.724490,0.576923,0.01
-Hepatitis,3,NSSAC,1,ok,0.552707,0.612245,0.410256,0.01
-Hepatitis,3,NSSAC,2,ok,0.794872,0.877551,0.769231,0.01
-Hepatitis,3,NSSAC,3,ok,0.786325,0.795918,0.782051,0.01
-Hepatitis,3,NSSAC,4,ok,0.686610,0.765306,0.576923,0.02
-Hepatitis,3,NSSAC,5,ok,0.641026,0.602041,0.653846,0.01
-Hepatitis,3,NSSAC,6,ok,0.777778,0.714286,0.833333,0.01
-Hepatitis,3,NSSAC,7,ok,0.769231,0.683673,0.846154,0.01
-Hepatitis,3,NSSAC,8,ok,0.777778,0.714286,0.833333,0.01
-Hepatitis,3,NSSAC,9,ok,0.723647,0.765306,0.705128,0.01
-Hepatitis,3,NSSAC,10,ok,0.700855,0.734694,0.653846,0.01
-Hepatitis,3,NSSAC,11,ok,0.658120,0.836735,0.538462,0.01
-Hepatitis,3,NSSAC,12,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.00
-Hepatitis,3,NSSAC,13,ok,0.712251,0.765306,0.705128,0.00
-Hepatitis,3,NSSAC,14,ok,0.686610,0.714286,0.628205,0.02
-Hepatitis,3,NSSAC,15,ok,0.789174,0.897959,0.705128,0.01
-Hepatitis,3,NSSAC,16,ok,0.595442,0.714286,0.525641,0.00
-Hepatitis,3,NSSAC,17,ok,0.740741,0.755102,0.769231,0.00
-Hepatitis,3,NSSAC,18,ok,0.829060,0.836735,0.846154,0.01
-Hepatitis,3,NSSAC,19,ok,0.658120,0.836735,0.538462,0.00
-Hepatitis,3,MNSA,0,ok,0.754986,0.744898,0.782051,0.05
-Hepatitis,3,MNSA,1,ok,0.723647,0.663265,0.807692,0.02
-Hepatitis,3,MNSA,2,ok,0.766382,0.816327,0.743590,0.02
-Hepatitis,3,MNSA,3,ok,0.811966,0.816327,0.820513,0.31
-Hepatitis,3,MNSA,4,ok,0.749288,0.653061,0.871795,0.01
-Hepatitis,3,MNSA,5,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.00
-Hepatitis,3,MNSA,6,ok,0.757835,0.663265,0.897436,0.06
-Hepatitis,3,MNSA,7,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.00
-Hepatitis,3,MNSA,8,ok,0.740741,0.653061,0.858974,0.33
-Hepatitis,3,MNSA,9,ok,0.786325,0.663265,0.935897,0.08
-Hepatitis,3,MNSA,10,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.00
-Hepatitis,3,MNSA,11,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.01
-Hepatitis,3,MNSA,12,ok,0.863248,0.836735,0.884615,0.04
-Hepatitis,3,MNSA,13,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.00
-Hepatitis,3,MNSA,14,ok,0.763533,0.744898,0.782051,0.01
-Hepatitis,3,MNSA,15,ok,0.783476,0.826531,0.756410,0.05
-Hepatitis,3,MNSA,16,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.01
-Hepatitis,3,MNSA,17,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.01
-Hepatitis,3,MNSA,18,ok,0.834758,0.826531,0.871795,0.39
-Hepatitis,3,MNSA,19,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.02
 Hepatitis,3,MultiShapeNSA,0,ok,0.653846,0.673469,0.628205,0.24
 Hepatitis,3,MultiShapeNSA,1,ok,0.668091,0.658163,0.679487,0.21
 Hepatitis,3,MultiShapeNSA,2,error: ValueError: No detector survived negative selection. Reduce self_radius or increase max_cand,,,,0.00
@@ -925,3 +765,163 @@ Hepatitis,3,FuzzyNSA,16,ok,0.776353,0.744898,0.833333,0.01
 Hepatitis,3,FuzzyNSA,17,ok,0.601140,0.602041,0.608974,0.01
 Hepatitis,3,FuzzyNSA,18,ok,0.700855,0.760204,0.634615,0.01
 Hepatitis,3,FuzzyNSA,19,ok,0.586895,0.607143,0.564103,0.01
+Hepatitis,3,OALIDetector,0,ok,0.757835,0.744898,0.756410,0.02
+Hepatitis,3,OALIDetector,1,ok,0.757835,0.744898,0.756410,0.00
+Hepatitis,3,OALIDetector,2,ok,0.757835,0.724490,0.756410,0.00
+Hepatitis,3,OALIDetector,3,ok,0.695157,0.678571,0.692308,0.00
+Hepatitis,3,OALIDetector,4,ok,0.760684,0.755102,0.756410,0.00
+Hepatitis,3,OALIDetector,5,ok,0.695157,0.678571,0.692308,0.00
+Hepatitis,3,OALIDetector,6,ok,0.757835,0.744898,0.743590,0.01
+Hepatitis,3,OALIDetector,7,ok,0.695157,0.678571,0.692308,0.00
+Hepatitis,3,OALIDetector,8,ok,0.774929,0.775510,0.756410,0.00
+Hepatitis,3,OALIDetector,9,ok,0.742165,0.714286,0.743590,0.00
+Hepatitis,3,OALIDetector,10,ok,0.746439,0.765306,0.717949,0.00
+Hepatitis,3,OALIDetector,11,ok,0.757835,0.744898,0.756410,0.00
+Hepatitis,3,OALIDetector,12,ok,0.757835,0.744898,0.756410,0.00
+Hepatitis,3,OALIDetector,13,ok,0.760684,0.755102,0.756410,0.00
+Hepatitis,3,OALIDetector,14,ok,0.717949,0.673469,0.730769,0.00
+Hepatitis,3,OALIDetector,15,ok,0.757835,0.744898,0.743590,0.00
+Hepatitis,3,OALIDetector,16,ok,0.792023,0.795918,0.756410,0.00
+Hepatitis,3,OALIDetector,17,ok,0.757835,0.744898,0.756410,0.00
+Hepatitis,3,OALIDetector,18,ok,0.757835,0.744898,0.756410,0.00
+Hepatitis,3,OALIDetector,19,ok,0.757835,0.744898,0.756410,0.00
+Hepatitis,3,MatrixNSA,0,ok,0.766382,0.734694,0.807692,0.01
+Hepatitis,3,MatrixNSA,1,error: ValueError: No detector survived negative selection. Reduce self_radius or increase max_cand,,,,0.00
+Hepatitis,3,MatrixNSA,2,ok,0.769231,0.704082,0.807692,0.01
+Hepatitis,3,MatrixNSA,3,ok,0.789174,0.877551,0.705128,0.00
+Hepatitis,3,MatrixNSA,4,ok,0.621083,0.591837,0.653846,0.01
+Hepatitis,3,MatrixNSA,5,ok,0.740741,0.653061,0.820513,0.00
+Hepatitis,3,MatrixNSA,6,ok,0.757835,0.653061,0.884615,0.00
+Hepatitis,3,MatrixNSA,7,ok,0.769231,0.704082,0.846154,0.00
+Hepatitis,3,MatrixNSA,8,error: ValueError: No detector survived negative selection. Reduce self_radius or increase max_cand,,,,0.00
+Hepatitis,3,MatrixNSA,9,error: ValueError: No detector survived negative selection. Reduce self_radius or increase max_cand,,,,0.00
+Hepatitis,3,MatrixNSA,10,error: ValueError: No detector survived negative selection. Reduce self_radius or increase max_cand,,,,0.00
+Hepatitis,3,MatrixNSA,11,ok,0.754986,0.673469,0.833333,0.00
+Hepatitis,3,MatrixNSA,12,error: ValueError: No detector survived negative selection. Reduce self_radius or increase max_cand,,,,0.00
+Hepatitis,3,MatrixNSA,13,error: ValueError: No detector survived negative selection. Reduce self_radius or increase max_cand,,,,0.00
+Hepatitis,3,MatrixNSA,14,ok,0.740741,0.653061,0.820513,0.00
+Hepatitis,3,MatrixNSA,15,ok,0.757835,0.673469,0.846154,0.00
+Hepatitis,3,MatrixNSA,16,ok,0.641026,0.602041,0.653846,0.01
+Hepatitis,3,MatrixNSA,17,ok,0.786325,0.704082,0.897436,0.00
+Hepatitis,3,MatrixNSA,18,ok,0.754986,0.673469,0.833333,0.00
+Hepatitis,3,MatrixNSA,19,ok,0.772080,0.704082,0.858974,0.01
+Hepatitis,3,MNSA,0,ok,0.776353,0.780612,0.775641,0.10
+Hepatitis,3,MNSA,1,ok,0.836182,0.846939,0.801282,0.17
+Hepatitis,3,MNSA,2,ok,0.725071,0.653061,0.807692,0.07
+Hepatitis,3,MNSA,3,ok,0.745014,0.719388,0.782051,0.18
+Hepatitis,3,MNSA,4,ok,0.611111,0.663265,0.551282,0.04
+Hepatitis,3,MNSA,5,ok,0.849003,0.826531,0.865385,0.33
+Hepatitis,3,MNSA,6,ok,0.806268,0.744898,0.884615,0.08
+Hepatitis,3,MNSA,7,ok,0.866097,0.887755,0.801282,0.66
+Hepatitis,3,MNSA,8,ok,0.809117,0.795918,0.820513,0.06
+Hepatitis,3,MNSA,9,ok,0.856125,0.836735,0.878205,0.36
+Hepatitis,3,MNSA,10,ok,0.766382,0.755102,0.782051,0.15
+Hepatitis,3,MNSA,11,ok,0.786325,0.765306,0.807692,0.07
+Hepatitis,3,MNSA,12,ok,0.725071,0.704082,0.750000,0.07
+Hepatitis,3,MNSA,13,ok,0.732194,0.755102,0.717949,0.16
+Hepatitis,3,MNSA,14,ok,0.685185,0.683673,0.698718,0.29
+Hepatitis,3,MNSA,15,ok,0.650997,0.683673,0.608974,0.06
+Hepatitis,3,MNSA,16,ok,0.696581,0.714286,0.692308,0.27
+Hepatitis,3,MNSA,17,ok,0.754986,0.693878,0.814103,0.04
+Hepatitis,3,MNSA,18,ok,0.450142,0.372449,0.519231,0.04
+Hepatitis,3,MNSA,19,ok,0.699430,0.653061,0.750000,0.07
+Hepatitis,3,ODNSA,0,ok,0.760684,0.785714,0.717949,0.01
+Hepatitis,3,ODNSA,1,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.00
+Hepatitis,3,ODNSA,2,ok,0.703704,0.612245,0.807692,0.01
+Hepatitis,3,ODNSA,3,ok,0.774929,0.816327,0.730769,0.00
+Hepatitis,3,ODNSA,4,ok,0.783476,0.806122,0.769231,0.00
+Hepatitis,3,ODNSA,5,ok,0.857550,0.887755,0.833333,0.00
+Hepatitis,3,ODNSA,6,ok,0.817664,0.887755,0.782051,0.00
+Hepatitis,3,ODNSA,7,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.00
+Hepatitis,3,ODNSA,8,ok,0.712251,0.877551,0.538462,0.00
+Hepatitis,3,ODNSA,9,ok,0.817664,0.785714,0.858974,0.01
+Hepatitis,3,ODNSA,10,ok,0.641026,0.663265,0.615385,0.01
+Hepatitis,3,ODNSA,11,ok,0.712251,0.673469,0.743590,0.01
+Hepatitis,3,ODNSA,12,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.00
+Hepatitis,3,ODNSA,13,ok,0.866097,0.857143,0.858974,0.01
+Hepatitis,3,ODNSA,14,ok,0.803419,0.806122,0.820513,0.00
+Hepatitis,3,ODNSA,15,ok,0.735043,0.755102,0.692308,0.01
+Hepatitis,3,ODNSA,16,ok,0.712251,0.785714,0.641026,0.00
+Hepatitis,3,ODNSA,17,ok,0.806268,0.867347,0.717949,0.00
+Hepatitis,3,ODNSA,18,ok,0.757835,0.857143,0.641026,0.02
+Hepatitis,3,ODNSA,19,ok,0.712251,0.673469,0.743590,0.00
+Hepatitis,3,AntigenNSA,0,ok,0.569801,0.581633,0.538462,0.01
+Hepatitis,3,AntigenNSA,1,ok,0.566952,0.571429,0.564103,0.01
+Hepatitis,3,AntigenNSA,2,ok,0.564103,0.561224,0.564103,0.01
+Hepatitis,3,AntigenNSA,3,ok,0.672365,0.622449,0.705128,0.01
+Hepatitis,3,AntigenNSA,4,ok,0.669516,0.622449,0.692308,0.03
+Hepatitis,3,AntigenNSA,5,ok,0.635328,0.602041,0.628205,0.01
+Hepatitis,3,AntigenNSA,6,ok,0.598291,0.602041,0.615385,0.01
+Hepatitis,3,AntigenNSA,7,ok,0.749288,0.734694,0.730769,0.03
+Hepatitis,3,AntigenNSA,8,ok,0.549858,0.612245,0.500000,0.01
+Hepatitis,3,AntigenNSA,9,ok,0.621083,0.612245,0.641026,0.01
+Hepatitis,3,AntigenNSA,10,ok,0.709402,0.704082,0.705128,0.02
+Hepatitis,3,AntigenNSA,11,ok,0.678063,0.622449,0.730769,0.04
+Hepatitis,3,AntigenNSA,12,ok,0.581197,0.530612,0.653846,0.01
+Hepatitis,3,AntigenNSA,13,ok,0.649573,0.642857,0.653846,0.03
+Hepatitis,3,AntigenNSA,14,ok,0.660969,0.653061,0.692308,0.04
+Hepatitis,3,AntigenNSA,15,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.01
+Hepatitis,3,AntigenNSA,16,ok,0.680912,0.612245,0.769231,0.02
+Hepatitis,3,AntigenNSA,17,ok,0.592593,0.510204,0.692308,0.03
+Hepatitis,3,AntigenNSA,18,ok,0.558405,0.561224,0.564103,0.01
+Hepatitis,3,AntigenNSA,19,ok,0.698006,0.632653,0.756410,0.03
+Hepatitis,3,AINSA,0,ok,0.723647,0.704082,0.730769,0.23
+Hepatitis,3,AINSA,1,ok,0.740741,0.714286,0.756410,0.17
+Hepatitis,3,AINSA,2,ok,0.792023,0.816327,0.769231,0.02
+Hepatitis,3,AINSA,3,ok,0.746439,0.642857,0.794872,0.17
+Hepatitis,3,AINSA,4,ok,0.712251,0.704082,0.717949,0.11
+Hepatitis,3,AINSA,5,ok,0.809117,0.775510,0.858974,0.06
+Hepatitis,3,AINSA,6,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.01
+Hepatitis,3,AINSA,7,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.01
+Hepatitis,3,AINSA,8,ok,0.809117,0.816327,0.769231,1.76
+Hepatitis,3,AINSA,9,ok,0.706553,0.775510,0.641026,0.16
+Hepatitis,3,AINSA,10,ok,0.660969,0.734694,0.602564,0.02
+Hepatitis,3,AINSA,11,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.01
+Hepatitis,3,AINSA,12,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.01
+Hepatitis,3,AINSA,13,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.01
+Hepatitis,3,AINSA,14,ok,0.692308,0.724490,0.705128,0.05
+Hepatitis,3,AINSA,15,ok,0.746439,0.734694,0.730769,0.07
+Hepatitis,3,AINSA,16,ok,0.737892,0.795918,0.692308,0.66
+Hepatitis,3,AINSA,17,ok,0.689459,0.714286,0.615385,0.03
+Hepatitis,3,AINSA,18,ok,0.663818,0.591837,0.743590,0.02
+Hepatitis,3,AINSA,19,ok,0.686610,0.673469,0.730769,4.95
+Hepatitis,3,NSSAC,0,ok,0.733618,0.724490,0.730769,0.00
+Hepatitis,3,NSSAC,1,ok,0.754986,0.744898,0.756410,0.01
+Hepatitis,3,NSSAC,2,ok,0.733618,0.724490,0.730769,0.00
+Hepatitis,3,NSSAC,3,ok,0.733618,0.724490,0.730769,0.00
+Hepatitis,3,NSSAC,4,ok,0.763533,0.755102,0.769231,0.01
+Hepatitis,3,NSSAC,5,ok,0.754986,0.744898,0.756410,0.02
+Hepatitis,3,NSSAC,6,ok,0.766382,0.734694,0.769231,0.01
+Hepatitis,3,NSSAC,7,ok,0.766382,0.734694,0.769231,0.01
+Hepatitis,3,NSSAC,8,ok,0.754986,0.744898,0.756410,0.01
+Hepatitis,3,NSSAC,9,ok,0.766382,0.734694,0.769231,0.01
+Hepatitis,3,NSSAC,10,ok,0.757835,0.744898,0.756410,0.01
+Hepatitis,3,NSSAC,11,ok,0.757835,0.744898,0.756410,0.02
+Hepatitis,3,NSSAC,12,ok,0.757835,0.744898,0.756410,0.02
+Hepatitis,3,NSSAC,13,ok,0.754986,0.744898,0.756410,0.01
+Hepatitis,3,NSSAC,14,ok,0.766382,0.734694,0.769231,0.01
+Hepatitis,3,NSSAC,15,ok,0.757835,0.744898,0.756410,0.02
+Hepatitis,3,NSSAC,16,ok,0.766382,0.734694,0.769231,0.01
+Hepatitis,3,NSSAC,17,ok,0.757835,0.744898,0.756410,0.02
+Hepatitis,3,NSSAC,18,ok,0.757835,0.744898,0.756410,0.01
+Hepatitis,3,NSSAC,19,ok,0.763533,0.755102,0.769231,0.01
+Hepatitis,3,ANSA,0,ok,0.652422,0.724490,0.576923,0.01
+Hepatitis,3,ANSA,1,ok,0.672365,0.530612,0.794872,0.01
+Hepatitis,3,ANSA,2,ok,0.698006,0.663265,0.705128,0.03
+Hepatitis,3,ANSA,3,ok,0.829060,0.816327,0.833333,0.01
+Hepatitis,3,ANSA,4,ok,0.780627,0.795918,0.769231,0.01
+Hepatitis,3,ANSA,5,ok,0.669516,0.612245,0.807692,0.01
+Hepatitis,3,ANSA,6,ok,0.774929,0.795918,0.743590,0.13
+Hepatitis,3,ANSA,7,ok,0.777778,0.714286,0.833333,0.12
+Hepatitis,3,ANSA,8,ok,0.789174,0.897959,0.705128,0.01
+Hepatitis,3,ANSA,9,ok,0.800570,0.857143,0.756410,0.01
+Hepatitis,3,ANSA,10,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.01
+Hepatitis,3,ANSA,11,ok,0.752137,0.683673,0.820513,0.01
+Hepatitis,3,ANSA,12,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.00
+Hepatitis,3,ANSA,13,ok,0.794872,0.846939,0.717949,0.05
+Hepatitis,3,ANSA,14,ok,0.629630,0.744898,0.512821,0.01
+Hepatitis,3,ANSA,15,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.01
+Hepatitis,3,ANSA,16,ok,0.840456,0.836735,0.833333,0.01
+Hepatitis,3,ANSA,17,ok,0.660969,0.744898,0.602564,0.01
+Hepatitis,3,ANSA,18,ok,0.720798,0.724490,0.730769,0.01
+Hepatitis,3,ANSA,19,ok,0.752137,0.744898,0.730769,0.01
