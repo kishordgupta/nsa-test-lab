@@ -7,7 +7,8 @@ from scipy.spatial.distance import cdist
 from sklearn.neighbors import NearestNeighbors
 
 __all__ = ["SelfSpace", "estimate_coverage", "greedy_cover",
-           "select_uncovered", "sphere_margin", "unit_vectors"]
+           "select_uncovered", "sphere_margin", "unit_vectors",
+           "variable_clearance"]
 
 # Upper bound on the entries of any temporary pairwise matrix (~16 MiB).
 _MAX_BLOCK = 2 ** 21
@@ -29,6 +30,19 @@ def sphere_margin(points, centers, radii):
     if len(centers):
         for block in _blocks(len(points), len(centers)):
             out[block] = (radii - cdist(points[block], centers)).max(axis=1)
+    return out
+
+
+def variable_clearance(points, samples, radii):
+    """Largest radius at each point that avoids self balls of unequal size.
+
+    Returns ``min_i(distance(point, sample_i) - radii_i)`` per point, which is
+    negative inside a self ball.
+    """
+    out = np.full(len(points), np.inf)
+    if len(samples):
+        for block in _blocks(len(points), len(samples)):
+            out[block] = (cdist(points[block], samples) - radii).min(axis=1)
     return out
 
 
@@ -96,6 +110,8 @@ class SelfSpace:
         self._nn = NearestNeighbors().fit(samples)
         self.self_radius = (self._auto_radius() if self_radius is None
                             else float(self_radius))
+        #: Set by detectors that replace ``self_radius`` with a learned one.
+        self.regulated = False
 
     @property
     def n_features(self):
@@ -106,6 +122,7 @@ class SelfSpace:
         """
         other = SelfSpace(self.samples[keep], self.self_radius)
         other.low, other.high = self.low, self.high
+        other.regulated = self.regulated
         return other
 
     def _auto_radius(self):

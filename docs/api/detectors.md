@@ -28,6 +28,7 @@ their detector set. [Algorithms](../algorithms.md) compares them in one table, a
 
    RNSA
    RRNSA
+   MatrixNSA
 ```
 
 ## Variable-radius
@@ -58,7 +59,7 @@ their detector set. [Algorithms](../algorithms.md) compares them in one table, a
    GridNSA
    GFRNSA
    GBRNSA
-   MatrixNSA
+   NSSAC
 ```
 
 ## Boundary
@@ -173,7 +174,6 @@ their detector set. [Algorithms](../algorithms.md) compares them in one table, a
 
    OALFBNSA
    OALIDetector
-   NSSAC
 ```
 
 ## Ensemble

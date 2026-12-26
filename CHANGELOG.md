@@ -2,6 +2,65 @@
 
 This project follows [Semantic Versioning](https://semver.org).
 
+## 2.0.0 (2026-12-26)
+
+Eight detectors are rewritten to follow their papers. The earlier classes were
+written from abstracts or from the review, and a check against the full papers
+showed that each of them implemented a different mechanism. **Scores, results
+and some parameters of these eight classes differ from 1.x.** The other
+detectors are unchanged.
+
+### Changed
+
+- `OALIDetector` stores the boundary self samples of a grid with their
+  position information and uses the test with the two nearest boundary
+  samples. Before, it was a distance to a condensed copy of the training set,
+  close to a nearest-neighbour detector. `partial_fit` takes the label -1 for
+  unlabelled rows and learns those that extend the boundary. The method learns
+  from self samples only, so `fit` ignores `y` and `partial_fit` rejects the
+  label 1. `resolution` is replaced by `n_grid` and `max_iter`.
+- `MatrixNSA` discards candidates by a threshold and detects with the range of
+  matching values each detector has with the self set. `n_grid` is replaced by
+  `self_radius`.
+- `MNSA` works on bit strings with r-contiguous matching and has a negative
+  and a positive detector set. An alarm is confirmed when the positive set
+  stays silent. `detection_level` returns the three outcomes. `n_estimators`,
+  `costimulation`, `subsample` and `self_radius` are replaced by `n_positive`,
+  `n_bits` and `r`.
+- `ODNSA` gives every self sample a radius from its affinity density, removes
+  self samples whose ball lies inside another, and then generates
+  variable-radius detectors. `optimization_iter` and `overlap_cost` are
+  replaced by `target_coverage` and `confidence`.
+- `AntigenNSA` generates detectors inside the subspaces given by the features
+  that are zero, suppresses candidates by angle, and stops at a suppression
+  rate. `density_weight` is replaced by `suppression_angle` and
+  `suppression_rate`.
+- `AINSA` uses labelled non-self samples to regulate the self radius, and
+  clones and mutates detectors from the self boundary outwards. It accepts
+  `fit(X, y)`. New parameters: `population_size`, `n_clones`,
+  `target_coverage`, `self_rate` and `nonself_rate`. `optimization_iter` now
+  defaults to 100.
+- `NSSAC` builds box-shaped detectors by splitting the space again and again,
+  without random candidates. It has no `partial_fit` any more, and its
+  parameters are `self_radius` and `max_depth`.
+- `ANSA` is an online detector: self samples carry their own radius, and
+  `partial_fit` applies the paper's rules for new self samples and confirmed
+  non-self samples. It accepts `fit(X, y)`. `growth_steps` is replaced by
+  `self_growth` and `self_shrink`. Use it where 1.x used
+  `NSSAC.partial_fit`.
+- These eight classes and `OptimizedNSA`, which the check found to match its
+  paper, are now marked `core` in the registry and the algorithm table.
+- `MatrixNSA` is listed in the real-valued family and `NSSAC` in the grid
+  family.
+
+### Added
+
+- DOIs for `OALIDetector`, `RENNSA` and `HNSAIDSA`.
+
+### Fixed
+
+- The desktop app passed a parameter that only the old `MNSA` had.
+
 ## 1.1.0 (2026-12-25)
 
 ### Changed

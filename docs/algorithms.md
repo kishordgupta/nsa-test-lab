@@ -4,8 +4,8 @@ Every detector has its own module in `nsa_test_lab.models`. The class docstring 
 
 ## How close each class is to its paper
 
-- **core**: the central published mechanism is implemented. Stopping rules, budgets and scoring are adapted to one common interface.
-- **interpretation**: we only had an abstract or a secondary description, mainly the [TAI review](https://doi.org/10.1109/TAI.2021.3114661). The class implements that idea and the details are ours.
+- **core**: the central published mechanism is implemented from the paper. Stopping rules, budgets and scoring are adapted to one common interface, and the class docstring lists what differs.
+- **interpretation**: the class was written from an abstract or a secondary description, mainly the [TAI review](https://doi.org/10.1109/TAI.2021.3114661), or it has not been brought in line with the full paper. It implements the idea and the details are ours.
 
 No class is a line-by-line reproduction. Do not report results from these classes as results of the original papers.
 
@@ -24,6 +24,7 @@ No class is a line-by-line reproduction. Do not report results from these classe
 | --- | --- | --- | --- | --- |
 | `RNSA` | Equal-radius detectors that migrate and age | core |  | [Gonzalez and Dasgupta, 2003](https://doi.org/10.1023/A:1026195112518) |
 | `RRNSA` | Monte Carlo detector count, then simulated annealing | core |  | [Gonzalez et al., 2003](https://doi.org/10.1007/978-3-540-45192-1_25) |
+| `MatrixNSA` | Detectors that test a ring of matching values | core |  | [Yi et al., 2008](https://doi.org/10.1109/CEC.2008.4630915) |
 
 ## Variable-radius
 
@@ -33,7 +34,7 @@ No class is a line-by-line reproduction. Do not report results from these classe
 | `BoundaryVDetector` | V-detector that treats edge self samples collectively | interpretation |  | Ji et al., 2005 |
 | `IVRNSA` | Skips tolerance checks for covered candidates | interpretation |  | Wu and Zheng, 2012 |
 | `BIORVNSA` | Self-edge inhibition and detector self-inhibition | interpretation |  | [Cui et al., 2015](https://doi.org/10.1016/j.asoc.2015.03.031) |
-| `RENNSA` | Limits pairwise detector overlap | interpretation |  | Ren et al., 2020 |
+| `RENNSA` | Limits pairwise detector overlap | interpretation |  | [Ren et al., 2020](https://doi.org/10.1109/TIM.2020.3031166) |
 
 ## Grid
 
@@ -42,7 +43,7 @@ No class is a line-by-line reproduction. Do not report results from these classe
 | `GridNSA` | Empty grid cells as detectors | core |  | [Gupta and Dasgupta, 2022](https://doi.org/10.1109/TAI.2021.3114661) |
 | `GFRNSA` | Grid file: candidates shared out over adaptive cells | interpretation |  | [Chen et al., 2014](https://doi.org/10.1016/j.knosys.2013.10.018) |
 | `GBRNSA` | Ordered candidate filtering and removal of contained detectors | core |  | [Zhang et al., 2013](https://doi.org/10.1155/2013/268639) |
-| `MatrixNSA` | Feature-by-level matrices matched by inner product | interpretation |  | [Yi et al., 2008](https://doi.org/10.1109/CEC.2008.4630915) |
+| `NSSAC` | Boxes from repeated splitting, sized by the data | core | y | [Fakhari and Moghadam, 2011](https://doi.org/10.1109/INISTA.2011.5946064) |
 
 ## Boundary
 
@@ -55,8 +56,8 @@ No class is a line-by-line reproduction. Do not report results from these classe
 
 | Class | Mechanism | Fidelity | Extras | Source |
 | --- | --- | --- | --- | --- |
-| `ANSA` | Adaptive self profile and growing detectors | interpretation |  | [Zeng et al., 2009](https://doi.org/10.1016/j.pnsc.2008.06.008) |
-| `AINSA` | Immunoregulated positions and adaptive self radii | interpretation |  | [Deng and Yang, 2020](https://doi.org/10.1109/ICCIA49625.2020.00041) |
+| `ANSA` | Self radii and detectors that follow confirmed samples | core | y, online | [Zeng et al., 2009](https://doi.org/10.1016/j.pnsc.2008.06.008) |
+| `AINSA` | Antigens regulate the self radius and the cloning of detectors | core | y | [Deng and Yang, 2020](https://doi.org/10.1109/ICCIA49625.2020.00041) |
 
 ## Robust
 
@@ -79,27 +80,27 @@ No class is a line-by-line reproduction. Do not report results from these classe
 | Class | Mechanism | Fidelity | Extras | Source |
 | --- | --- | --- | --- | --- |
 | `DENSA` | Gaussian-mixture self region, dynamic detector count | interpretation |  | [Fouladvand et al., 2017](https://doi.org/10.1016/j.engappai.2016.08.014) |
-| `AntigenNSA` | Candidates concentrated by antigen density | interpretation |  | [Yang et al., 2017](https://doi.org/10.1016/j.asoc.2017.09.005) |
+| `AntigenNSA` | Detectors inside populated subspaces, suppressed by angle | core |  | [Yang et al., 2017](https://doi.org/10.1016/j.asoc.2017.09.005) |
 
 ## Optimization
 
 | Class | Mechanism | Fidelity | Extras | Source |
 | --- | --- | --- | --- | --- |
-| `OptimizedNSA` | Re-heating simulated annealing | interpretation |  | [Xu et al., 2011](https://doi.org/10.1016/j.proeng.2011.11.2496) |
+| `OptimizedNSA` | Re-heating simulated annealing | core |  | [Xu et al., 2011](https://doi.org/10.1016/j.proeng.2011.11.2496) |
 | `EvoSeedRNSA` | Evolves the random seeds of the detector set | core |  | [Zhang and Luo, 2014](https://doi.org/10.1016/j.asoc.2014.01.025) |
 | `NSADE` | Differential evolution with a LOF objective | interpretation |  | [Idris et al., 2014](https://doi.org/10.1016/j.engappai.2013.12.001) |
 | `NSAPSO` | Particle swarm with ring neighbourhoods | interpretation |  | [Idris and Selamat, 2014](https://doi.org/10.1016/j.asoc.2014.05.002) |
 | `GANSA` | Genetic algorithm over detector positions | interpretation |  | [Gao et al., 2006](https://doi.org/10.1109/SMCALS.2006.250704) |
 | `ClonalNSA` | Clonal selection with receptor editing | interpretation |  | [Gao et al., 2006](https://doi.org/10.1109/ICSMC.2006.385120) |
 | `IORNSA` | Immune optimisation in layers from far to near | interpretation |  | [Xiao et al., 2015](https://doi.org/10.1007/s10489-014-0599-9) |
-| `ODNSA` | Optimised detector radii | interpretation |  | [Selahshoor et al., 2019](https://doi.org/10.1109/ICSPIS48872.2019.9066040) |
+| `ODNSA` | Self radii from affinity density, contained self samples removed | core |  | [Selahshoor et al., 2019](https://doi.org/10.1109/ICSPIS48872.2019.9066040) |
 | `ChaoticNSA` | Chaotic candidate generation and local search | interpretation |  | [Aydin et al., 2010](https://doi.org/10.1016/j.eswa.2010.01.011) |
 
 ## Hybrid
 
 | Class | Mechanism | Fidelity | Extras | Source |
 | --- | --- | --- | --- | --- |
-| `HNSAIDSA` | Detectors from self and from known attacks | interpretation | y | Chikh and Chikhi, 2014 |
+| `HNSAIDSA` | Detectors from self and from known attacks | interpretation | y | [Chikh and Chikhi, 2014](https://doi.org/10.4018/IJISP.2014100101) |
 | `NSAII` | Equal-radius self and non-self detectors that vote | interpretation | y | [Gupta and Dasgupta, 2022](https://doi.org/10.1109/TAI.2021.3114661) |
 | `NSNAD` | V-detector on a relevant feature subset | interpretation | y | [Belhadj Aissa et al., 2020](https://doi.org/10.1007/s00521-019-04396-2) |
 
@@ -108,14 +109,13 @@ No class is a line-by-line reproduction. Do not report results from these classe
 | Class | Mechanism | Fidelity | Extras | Source |
 | --- | --- | --- | --- | --- |
 | `OALFBNSA` | Boundary-fixed NSA with online learning | interpretation | y, online | [Li et al., 2016](https://doi.org/10.1016/j.engappai.2015.12.014) |
-| `OALIDetector` | Online interface between self and non-self | interpretation | y, online | Li et al., 2015 |
-| `NSSAC` | Detectors that resize and move with feedback | interpretation | y, online | [Fakhari and Moghadam, 2011](https://doi.org/10.1109/INISTA.2011.5946064) |
+| `OALIDetector` | Boundary self samples with position information | core | online | [Li et al., 2015](https://doi.org/10.1016/j.neucom.2014.08.022) |
 
 ## Ensemble
 
 | Class | Mechanism | Fidelity | Extras | Source |
 | --- | --- | --- | --- | --- |
-| `MNSA` | Several populations with co-stimulation | interpretation |  | [Pamukov and Poulkov, 2017](https://doi.org/10.1109/IDAACS.2017.8095140) |
+| `MNSA` | Negative set confirmed by a silent positive set | core |  | [Pamukov and Poulkov, 2017](https://doi.org/10.1109/IDAACS.2017.8095140) |
 
 ## Shape
 
@@ -137,7 +137,7 @@ A positive score means a detector recognises `x` as non-self. A point outside th
 - `predict` compares the score with `threshold_`. `contamination` places it on scores that the training rows get from detectors generated without them (`calibration_folds`), so about that share of new normal data is flagged.
 - `is_nonself` compares it with 0, the native negative selection decision. It ignores `contamination`.
 
-Detectors tolerate every self sample, so training scores are at most 0. The exceptions are `ORNSA`, which may flag training outliers, and `MNSA`, whose populations each see part of the data.
+Detectors tolerate every self sample, so training scores are at most 0. The exceptions are `ORNSA`, which may flag training outliers, and `OALIDetector`, whose published test can misjudge a few self samples inside the self region.
 
 ## Not implemented
 

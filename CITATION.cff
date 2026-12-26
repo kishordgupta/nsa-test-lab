@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: If you use this software, please cite the review it is based on.
 title: nsa-od
-version: 1.1.0
+version: 2.0.0
 license: BSD-2-Clause
 repository-code: https://github.com/kishordgupta/nsa-test-lab
 authors:

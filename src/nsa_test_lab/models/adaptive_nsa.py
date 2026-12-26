@@ -1,102 +1,142 @@
-"""Self-adaptive NSA: adaptive self profile and growing detectors."""
+"""Self-adaptive NSA: self radii and detectors that follow feedback."""
 
 from __future__ import annotations
 
 import numpy as np
-from scipy.spatial.distance import cdist
 
+from ..utils.space import select_uncovered, sphere_margin, variable_clearance
+from ._online import OnlineMixin
 from .base_nsa import BaseSphereNSA
 
 __all__ = ["ANSA"]
 
 
-class ANSA(BaseSphereNSA):
-    """NSA that adapts the self radii and grows its detectors.
+class ANSA(OnlineMixin, BaseSphereNSA):
+    """Self-adaptive NSA: the self set and the detectors change over time.
 
-    The self profile is built from part of the self set. Each chosen sample
-    gets a radius matched to its local density and large enough to contain
-    the samples it stands for. Detectors then move away from the profile
-    while doing so lets them grow.
+    The first self set is assumed to be incomplete. Every self sample has
+    its own radius, and both the radii and the detectors follow the samples
+    that are confirmed later through :meth:`partial_fit`:
+
+    - A self sample learned after :meth:`fit` gets the radius
+      ``self_growth * self_radius``.
+    - A confirmed non-self sample inside the radius of a self sample divides
+      that radius by ``self_shrink``.
+    - A confirmed non-self sample that no detector recognises becomes a new
+      detector centred on it.
+    - A detector that reaches into the ball of a self sample is shrunk, and
+      a detector whose centre lies inside one is removed.
+
+    The radius of a new detector is its distance to the nearest self ball.
+    ``y`` may be passed to :meth:`fit` as well, with 0 for self and 1 for
+    confirmed non-self.
 
     Parameters
     ----------
-    growth_steps : int, optional (default=10)
-        Attempts to move and enlarge each detector.
+    self_growth : float, optional (default=1.5)
+        Radius of a self sample learned after :meth:`fit`, relative to the
+        initial self radius. At least 1.
+    self_shrink : float, optional (default=2.0)
+        Divisor applied to the radius of a self sample that contains a
+        confirmed non-self sample. Greater than 1.
 
     Attributes
     ----------
-    profile_centers_, profile_radii_ : ndarray
-        The adaptive self profile.
+    self_radii_ : ndarray of shape (n_self_samples,)
+        Radius of every self sample in ``space_.samples``.
+    n_added_, n_resized_, n_removed_ : int
+        Detectors added, shrunk and removed since :meth:`fit`.
 
     See :class:`~nsa_test_lab.models.base_nsa.BaseSphereNSA` for the others.
+    Feedback can raise the number of detectors above ``n_detectors``.
+
+    Notes
+    -----
+    The paper divides a self radius once for each confirmed non-self sample.
+    Here the division is repeated until the sample is outside the ball, so
+    that it can be recognised afterwards.
 
     References
     ----------
     J. Zeng et al., "A self-adaptive negative selection algorithm used for
-    anomaly detection," Progress in Natural Science, 2009.
+    anomaly detection," Progress in Natural Science, vol. 19, 2009.
     """
 
+    _uses_labels = True
+
     def __init__(self, contamination=0.1, n_detectors=128, self_radius=None,
-                 max_candidates=None, sampling_margin=0.5, growth_steps=10,
-                 random_state=None, calibration_folds=5):
+                 max_candidates=None, sampling_margin=0.5, self_growth=1.5,
+                 self_shrink=2.0, random_state=None, calibration_folds=5):
         super().__init__(contamination=contamination, n_detectors=n_detectors,
                          self_radius=self_radius,
                          max_candidates=max_candidates,
                          sampling_margin=sampling_margin,
                          random_state=random_state,
                          calibration_folds=calibration_folds)
-        self.growth_steps = growth_steps
+        self.self_growth = self_growth
+        self.self_shrink = self_shrink
 
-    def _generate(self, space, rng):
-        radii = adaptive_radii(space)
-        chosen = _cover(space.samples, radii)
-        self.profile_centers_ = space.samples[chosen]
-        self.profile_radii_ = radii[chosen]
+    def _check_params(self):
+        super()._check_params()
+        if not self.self_growth >= 1:
+            raise ValueError("self_growth must be at least 1, got: "
+                             f"{self.self_growth!r}")
+        if not self.self_shrink > 1:
+            raise ValueError("self_shrink must be greater than 1, got: "
+                             f"{self.self_shrink!r}")
 
-        def allowed(points):
-            gap = cdist(points, self.profile_centers_) - self.profile_radii_
-            nearest = gap.argmin(axis=1)
-            return gap[np.arange(len(points)), nearest], nearest
-
+    def _fit_detectors(self, space, rng):
+        self.n_added_ = self.n_resized_ = self.n_removed_ = 0
+        self.self_radii_ = np.full(len(space.samples), space.self_radius)
+        self._shrink_self(space, self.nonself_samples_)
         points = space.sample(rng, self._budget)
-        size, nearest = allowed(points)
-        points, size, nearest = (a[size > 0] for a in (points, size, nearest))
-        step = 0.5 * float(np.median(size)) if len(size) else 0.0
-        for _ in range(self.growth_steps):
-            away = points - self.profile_centers_[nearest]
-            away /= np.maximum(np.linalg.norm(away, axis=1, keepdims=True),
-                               1e-12)
-            # Half the candidates grow; the rest keep covering the boundary.
-            moved = points.copy()
-            moved[::2] = space.clip(points[::2] + step * away[::2])
-            new_size, new_nearest = allowed(moved)
-            better = new_size > size
-            points[better] = moved[better]
-            size[better], nearest[better] = (new_size[better],
-                                             new_nearest[better])
-            step *= 0.7
-        return self._mature(space, points, size)
+        radii = self._clearance(space, points)
+        keep = select_uncovered(points, radii, self.n_detectors)
+        self._set_detectors(points[keep], radii[keep])
+        self._add_detectors(space, self.nonself_samples_)
 
+    def _update(self, space, fresh_self, fresh_nonself):
+        self.self_radii_ = np.r_[self.self_radii_, np.full(
+            len(fresh_self), self.self_growth * space.self_radius)]
+        self._shrink_self(space, fresh_nonself)
+        limit = self._clearance(space, self.detectors_)
+        alive = limit > 0
+        self.n_removed_ += int(np.sum(~alive))
+        self.n_resized_ += int(np.sum(alive & (limit < self.detector_radii_)))
+        self.detectors_ = self.detectors_[alive]
+        self.detector_radii_ = np.minimum(self.detector_radii_, limit)[alive]
+        self._add_detectors(space, fresh_nonself)
 
-def adaptive_radii(space, k=3, low=0.5, high=2.0):
-    """Self radius per sample: wider where the self set is sparse."""
-    local = space.neighbor_distance(k)
-    scale = np.median(local)
-    ratio = local / scale if scale > 1e-12 else np.ones_like(local)
-    return space.self_radius * np.clip(ratio, low, high)
+    def _clearance(self, space, points):
+        return variable_clearance(points, space.samples, self.self_radii_)
 
+    def _shrink_self(self, space, nonself):
+        """Divide the radius of self samples that hold confirmed non-self."""
+        for point in nonself:
+            distance = np.linalg.norm(space.samples - point, axis=1)
+            # A non-self sample equal to a self sample cannot be separated.
+            inside = (distance < self.self_radii_) & (distance > 1e-12)
+            steps = np.ceil(np.log(self.self_radii_[inside] / distance[inside])
+                            / np.log(self.self_shrink))
+            self.self_radii_[inside] /= self.self_shrink ** steps
 
-def _cover(points, radii):
-    """Choose samples whose own balls cover the whole self set."""
-    uncovered = np.ones(len(points), dtype=bool)
-    chosen = []
-    for index in np.argsort(-radii):
-        if not uncovered[index]:
-            continue
-        chosen.append(index)
-        gap = np.linalg.norm(points - points[index], axis=1)
-        uncovered &= gap > radii[index]
-        uncovered[index] = False
-        if not uncovered.any():
-            break
-    return np.asarray(chosen)
+    def _add_detectors(self, space, nonself):
+        """Centre a new detector on every unrecognised non-self sample."""
+        for point in nonself:
+            point = point[None, :]
+            if sphere_margin(point, self.detectors_,
+                             self.detector_radii_)[0] > 0:
+                continue
+            radius = self._clearance(space, point)[0]
+            if radius <= 0:
+                continue
+            self.detectors_ = np.vstack([self.detectors_, point])
+            self.detector_radii_ = np.r_[self.detector_radii_, radius]
+            self.n_added_ += 1
+        self.n_detectors_ = len(self.detectors_)
+
+    def _score(self, Z):
+        if not len(self.detectors_):
+            # Every detector was removed, so nothing is recognised.
+            return -1.0 - np.maximum(self._clearance(self.space_, Z), 0)
+        return super()._score(Z)

@@ -64,6 +64,12 @@ version 0.1.1 of the JavaScript package. Version 0.1.2 of the JavaScript
 package differs from 0.1.1 only in its version string and its
 documentation.
 
+Version 2.0.0 of the Python package rewrote eight detectors to follow their
+papers (`AINSA`, `ANSA`, `AntigenNSA`, `MatrixNSA`, `MNSA`, `NSSAC`, `ODNSA` and
+`OALIDetector`), so their rows change when the scripts are run with it, and
+the tuning ranges in `benchmark_tuned.py` name parameters that these classes
+no longer have.
+
 The three benchmark scripts take data set names and `--seeds`, write one
 file per data set and split, and skip the files that exist, so a run can
 be spread over processes and resumed. They stop a fit by wall-clock time

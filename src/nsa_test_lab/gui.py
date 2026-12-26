@@ -29,7 +29,6 @@ PARAMETERS = [
     ("n_bits", "32"),
     ("r", ""),
     ("n_clusters", "12"),
-    ("n_estimators", "5"),
     ("feature_subsample", "0.70"),
     ("optimization_iter", "15"),
     ("random_state", "42"),
@@ -182,7 +181,7 @@ class NSAGuiApp(tk.Tk):
 
     def _model_params(self) -> dict[str, object]:
         params: dict[str, object] = {"match_rule": self.match_rule.get()}
-        int_fields = {"n_detectors", "n_grid", "n_bits", "r", "n_clusters", "n_estimators", "optimization_iter", "random_state"}
+        int_fields = {"n_detectors", "n_grid", "n_bits", "r", "n_clusters", "optimization_iter", "random_state"}
         for name, var in self.parameter_vars.items():
             raw = var.get().strip()
             if raw == "":

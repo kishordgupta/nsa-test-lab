@@ -2,8 +2,9 @@
 
 ## Use known anomalies
 
-Six detectors accept labels in `fit(X, y)`, where 0 is normal and 1 is a known
-anomaly: `HNSAIDSA`, `NSAII`, `NSNAD`, `NSSAC`, `OALFBNSA` and `OALIDetector`.
+Seven detectors accept labels in `fit(X, y)`, where 0 is normal and 1 is a
+known anomaly: `AINSA`, `ANSA`, `HNSAIDSA`, `NSAII`, `NSNAD`, `NSSAC` and
+`OALFBNSA`.
 
 This example trains on 300 normal rows and 20 known attacks:
 
@@ -45,15 +46,15 @@ every row as normal. Remove known anomalies before you train them.
 
 ## Update a model with feedback
 
-`NSSAC`, `OALFBNSA` and `OALIDetector` have `partial_fit`. Use it when normal
+`ANSA`, `OALFBNSA` and `OALIDetector` have `partial_fit`. Use it when normal
 behaviour drifts, or when an analyst confirms an attack.
 
 ```{testcode}
-from nsa_test_lab import NSSAC
+from nsa_test_lab import ANSA
 from nsa_test_lab.utils import generate_data
 
 X_train, _, _ = generate_data(random_state=42)
-model = NSSAC(random_state=42).fit(X_train)
+model = ANSA(random_state=42).fit(X_train)
 
 # A new kind of normal behaviour appears and raises alarms.
 new_normal = rng.normal(0, 0.1, size=(50, 2))
@@ -80,3 +81,7 @@ Keep in mind:
 - The feature scaling and self radius stay as they were at the first `fit`. After
   a large drift, train again from scratch.
 - The model keeps all self samples, so its memory use grows with every update.
+- `OALIDetector` learns from normal rows only, so it rejects the label 1. It
+  also takes the label -1 for rows that nobody has checked. It learns such a
+  row only if the row lies just outside its current boundary, as its paper
+  describes.

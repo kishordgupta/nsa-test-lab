@@ -149,7 +149,8 @@ def test_partial_fit_keeps_rows_held_out(name, data, rng):
     model = MODEL_CLASSES[name](random_state=0).fit(X_train)
     fresh = rng.normal([0.0, 0.0], 0.1, size=(60, 2))
     model.partial_fit(fresh)
-    model.partial_fit(fresh[:1] + 0.01, [1])
+    if name != "OALIDetector":  # It learns from self samples only.
+        model.partial_fit(fresh[:1] + 0.01, [1])
     seen = model.decision_function(np.vstack([X_train, fresh]))
     assert model.decision_scores_.shape == seen.shape
     assert model.decision_scores_.mean() > seen.mean()
