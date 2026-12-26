@@ -18,9 +18,11 @@ A fit that raises an error, or that takes longer than --limit seconds, is
 recorded as such and has no score.
 
 Usage: python benchmark_collections.py PYOD_DIR ADBENCH_DIR [dataset ...]
-           [--seeds 0,1,2,3,4] [--limit 600]      (needs nsa-od 1.1.0)
+           [--seeds 0,1,2,3,4] [--limit 600] [--models A,B]   (needs nsa-od 2.0.1)
 Writes results/collections/<dataset>__seed<seed>.csv for each data set and seed,
-so that data sets and seeds can run in parallel processes.
+so that data sets and seeds can run in parallel processes. With --models only
+those methods are run, and the rows of the other methods in a file that exists
+are kept.
 """
 
 import argparse
@@ -94,6 +96,21 @@ def baseline(name, X_train, X_test, seed):
     return -OneClassSVM(gamma="scale").fit(A).score_samples(B)
 
 
+def write_rows(out, header, fresh, column, only=None):
+    """Writes a result file. With `only`, the rows that an existing file has for
+    other methods are kept; `column` holds the method's name."""
+    kept = []
+    if only and out.exists():
+        with out.open(newline="") as handle:
+            kept = [row for row in list(csv.reader(handle))[1:] if row[column] not in only]
+    partial = out.with_suffix(".part")
+    with partial.open("w", newline="") as handle:
+        writer = csv.writer(handle)
+        writer.writerow(header)
+        writer.writerows(kept + fresh)
+    partial.rename(out)
+
+
 class TooLong(Exception):
     pass
 
@@ -124,37 +141,36 @@ def main():
         X, y = load(path)
         for seed in seeds:
             out = out_dir / f"{dataset}__seed{seed}.csv"
-            with out.open("w", newline="") as handle:
-                writer = csv.writer(handle)
-                writer.writerow(["dataset", "collection", "n_rows", "n_anomalies",
-                                 "n_features", "n_train", "n_test", "model", "seed", "status",
-                                 "roc_auc", "average_precision", "seconds"])
-                X_train, X_test, y_test = split(X, y, seed)
-                for name in models:
-                    start = time.perf_counter()
-                    status, auc, precision = "ok", "", ""
-                    signal.alarm(args.limit)
-                    try:
-                        if name in BASELINES:
-                            scores = baseline(name, X_train, X_test, seed)
-                        else:
-                            # The threshold is not used, so skip its calibration.
-                            model = build_model(name, random_state=seed,
-                                                calibration_folds=None)
-                            scores = model.fit(X_train).decision_function(X_test)
-                        signal.alarm(0)
-                        auc = f"{roc_auc_score(y_test, scores):.6f}"
-                        precision = f"{average_precision_score(y_test, scores):.6f}"
-                    except TooLong:
-                        status = "too long"
-                    except Exception as error:  # noqa: BLE001
-                        signal.alarm(0)
-                        status = f"error: {type(error).__name__}: {str(error)[:120]}"
-                    seconds = time.perf_counter() - start
-                    writer.writerow([dataset, collection, len(y), int(y.sum()), X.shape[1],
-                                     len(X_train), len(X_test), name, seed, status, auc,
-                                     precision, f"{seconds:.3f}"])
-                    handle.flush()
+            header = ["dataset", "collection", "n_rows", "n_anomalies", "n_features",
+                      "n_train", "n_test", "model", "seed", "status", "roc_auc",
+                      "average_precision", "seconds"]
+            rows = []
+            X_train, X_test, y_test = split(X, y, seed)
+            for name in models:
+                start = time.perf_counter()
+                status, auc, precision = "ok", "", ""
+                signal.alarm(args.limit)
+                try:
+                    if name in BASELINES:
+                        scores = baseline(name, X_train, X_test, seed)
+                    else:
+                        # The threshold is not used, so skip its calibration.
+                        model = build_model(name, random_state=seed,
+                                            calibration_folds=None)
+                        scores = model.fit(X_train).decision_function(X_test)
+                    signal.alarm(0)
+                    auc = f"{roc_auc_score(y_test, scores):.6f}"
+                    precision = f"{average_precision_score(y_test, scores):.6f}"
+                except TooLong:
+                    status = "too long"
+                except Exception as error:  # noqa: BLE001
+                    signal.alarm(0)
+                    status = f"error: {type(error).__name__}: {str(error)[:120]}"
+                seconds = time.perf_counter() - start
+                rows.append([dataset, collection, len(y), int(y.sum()), X.shape[1],
+                             len(X_train), len(X_test), name, seed, status, auc,
+                             precision, f"{seconds:.3f}"])
+            write_rows(out, header, rows, 7, set(models) if args.models else None)
             print("nsa-od", nsa_test_lab.__version__, "->", out.name, flush=True)
 
 

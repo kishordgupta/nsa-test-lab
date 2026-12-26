@@ -20,9 +20,12 @@ The default configuration is stopped after --limit seconds, any other after
 stopped on a split, the rest are skipped.
 
 Usage: python benchmark_tuned.py PYOD_DIR ADBENCH_DIR [dataset ...]
-           [--seeds 0,1,2,3,4] [--configs 12] [--jobs 1]   (needs nsa-od 1.1.0)
+           [--seeds 0,1,2,3,4] [--configs 12] [--jobs 1] [--models A,B]
+           (needs nsa-od 2.0.1)
 Writes results/tuned/<dataset>__seed<seed>.csv and
-results/tuned_configurations.json. A file that exists is not computed again.
+results/tuned_configurations.json. A file that exists is not computed again,
+unless --models names the methods to run again in it; the rows of the other
+methods are then kept.
 """
 
 import os
@@ -31,7 +34,6 @@ for _name in ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "VECLIB_MAXIMUM_THREADS
     os.environ.setdefault(_name, "1")
 
 import argparse
-import csv
 import json
 import signal
 import sys
@@ -50,7 +52,7 @@ from sklearn.svm import OneClassSVM
 
 sys.path.insert(0, str(Path(__file__).parent))  # for python -I
 
-from benchmark_collections import BASELINES, TooLong, catalogue, load, split
+from benchmark_collections import BASELINES, TooLong, catalogue, load, split, write_rows
 
 import nsa_test_lab  # noqa: E402
 from nsa_test_lab import build_model, model_names
@@ -79,7 +81,6 @@ SEARCH = {
     "leaf_size": [4, 8, 16, 32],
     "batch_size": [16, 64, 256],
     "detector_size": ["constant", "variable"],
-    "growth_steps": [5, 10, 20],
     "outlier_fraction": [0.01, 0.05, 0.1],
     "self_detector_scale": [0.5, 1.0, 1.5, 2.0, 3.0],
     "n_clusters": [4, 8, 12, 24, 48],
@@ -87,7 +88,8 @@ SEARCH = {
     "n_flies": [3, 6, 12],
     "n_components": [1, 3, 5, 10],
     "boundary_quantile": [0.01, 0.05, 0.1],
-    "density_weight": [0.3, 0.5, 0.7, 0.9],
+    "suppression_angle": [90.0, 45.0, 135.0, 180.0],
+    "suppression_rate": [1.0, 0.5, 2.0, 5.0],
     "n_reheats": [1, 2, 4],
     "population_size": [5, 10, 20],
     "n_groups": [2, 4, 8],
@@ -99,17 +101,22 @@ SEARCH = {
     "mutation_scale": [0.05, 0.1, 0.2],
     "n_clones": [2, 4, 5, 10],
     "replace_fraction": [0.05, 0.1, 0.3],
-    "overlap_cost": [0.0, 0.2, 0.5],
     "feature_subsample": [0.3, 0.5, 0.7, 1.0],
-    "resolution": [0.1, 0.25, 0.5, 1.0],
-    "n_estimators": [3, 5, 10],
-    "costimulation": [0.2, 0.5, 0.8],
-    "subsample": [0.5, 0.7, 1.0],
+    "n_positive": [None, 4, 32],
+    "max_depth": [None, 2, 3, 4, 6, 8],
     "shapes": [["sphere", "box", "ellipsoid"], ["sphere"], ["sphere", "box"],
                ["sphere", "ellipsoid"]],
     "stretch": [1.5, 3.0, 5.0],
     "rule_size": [1, 2, 3],
     "tolerance": [0.1, 0.2, 0.4],
+}
+
+# Values that differ for one detector, because its default is not in the list
+# above. None leaves the parameter out of the search.
+OWN_SEARCH = {
+    "AINSA": {"population_size": [8, 16, 32], "optimization_iter": [30, 100, 300]},
+    # max_iter only matters for partial_fit.
+    "OALIDetector": {"n_grid": [None, 4, 8, 16, 32], "max_iter": None},
 }
 
 # The first value of each list is the default of benchmark_collections.py.
@@ -129,7 +136,8 @@ BASELINE_SEARCH = {
 def search_space(name):
     if name in BASELINES:
         return BASELINE_SEARCH[name]
-    return {key: SEARCH[key] for key in parameter_names(name) if key in SEARCH}
+    values = {**SEARCH, **OWN_SEARCH.get(name, {})}
+    return {key: values[key] for key in parameter_names(name) if values.get(key)}
 
 
 def default_configuration(name):
@@ -144,7 +152,7 @@ def default_configuration(name):
     if "shapes" in config:
         config["shapes"] = list(config["shapes"])
     for key, value in config.items():
-        assert value in SEARCH[key], (name, key, value)
+        assert value in search_space(name)[key], (name, key, value)
     return config
 
 
@@ -217,7 +225,7 @@ def _alarm(signum, frame):
 
 
 def run(task):
-    path, dataset, seed, count, limit, search_limit, out = task
+    path, dataset, seed, count, limit, search_limit, out, only = task
     signal.signal(signal.SIGALRM, _alarm)
     warnings.simplefilter("ignore")
     X, y = load(Path(path))
@@ -226,38 +234,35 @@ def run(task):
     scaler = MinMaxScaler().fit(X_train)
     A, B = scaler.transform(X_train), scaler.transform(X_test)
     first = halves(y_test, seed)
-    partial = out.with_suffix(".part")
-    with partial.open("w", newline="") as handle:
-        writer = csv.writer(handle)
-        writer.writerow(["dataset", "seed", "model", "config", "status", "roc_auc",
-                         "roc_auc_half1", "roc_auc_half2", "seconds"])
-        for name in [*BASELINES, *model_names()]:
-            stopped = 0
-            for index, config in enumerate(configurations(name, count)):
-                if stopped >= 3:
-                    writer.writerow([dataset, seed, name, index, "skipped", "", "", "", ""])
-                    continue
-                start = time.perf_counter()
-                status, aucs = "ok", ["", "", ""]
-                signal.alarm(limit if index == 0 else search_limit)
-                try:
-                    if name in BASELINES:
-                        scores = baseline_scores(name, config, A, B, seed)
-                    else:
-                        model = detector(name, config, A, seed).fit(X_train)
-                        scores = model.decision_function(X_test)
-                    signal.alarm(0)
-                    aucs = [f"{roc_auc_score(y_test[rows], scores[rows]):.6f}"
-                            for rows in (slice(None), first, ~first)]
-                except TooLong:
-                    status, stopped = "too long", stopped + 1
-                except Exception as error:  # noqa: BLE001
-                    signal.alarm(0)
-                    status = f"error: {type(error).__name__}: {str(error)[:80]}"
-                seconds = time.perf_counter() - start
-                writer.writerow([dataset, seed, name, index, status, *aucs, f"{seconds:.2f}"])
-                handle.flush()
-    partial.rename(out)
+    header = ["dataset", "seed", "model", "config", "status", "roc_auc", "roc_auc_half1",
+              "roc_auc_half2", "seconds"]
+    rows = []
+    for name in only or [*BASELINES, *model_names()]:
+        stopped = 0
+        for index, config in enumerate(configurations(name, count)):
+            if stopped >= 3:
+                rows.append([dataset, seed, name, index, "skipped", "", "", "", ""])
+                continue
+            start = time.perf_counter()
+            status, aucs = "ok", ["", "", ""]
+            signal.alarm(limit if index == 0 else search_limit)
+            try:
+                if name in BASELINES:
+                    scores = baseline_scores(name, config, A, B, seed)
+                else:
+                    model = detector(name, config, A, seed).fit(X_train)
+                    scores = model.decision_function(X_test)
+                signal.alarm(0)
+                aucs = [f"{roc_auc_score(y_test[rows], scores[rows]):.6f}"
+                        for rows in (slice(None), first, ~first)]
+            except TooLong:
+                status, stopped = "too long", stopped + 1
+            except Exception as error:  # noqa: BLE001
+                signal.alarm(0)
+                status = f"error: {type(error).__name__}: {str(error)[:80]}"
+            seconds = time.perf_counter() - start
+            rows.append([dataset, seed, name, index, status, *aucs, f"{seconds:.2f}"])
+    write_rows(out, header, rows, 2, only)
     return out.name
 
 
@@ -272,7 +277,9 @@ def main():
     parser.add_argument("--search-limit", type=int, default=120)
     parser.add_argument("--jobs", type=int, default=1)
     parser.add_argument("--out", default="tuned")
+    parser.add_argument("--models", default="")
     args = parser.parse_args()
+    only = args.models.split(",") if args.models else None
     found = catalogue(args.pyod_dir, args.adbench_dir)
     results = Path(__file__).parent / "results"
     out_dir = results / args.out
@@ -285,9 +292,9 @@ def main():
         path = found[dataset][1]
         for seed in (int(seed) for seed in args.seeds.split(",")):
             out = out_dir / f"{dataset}__seed{seed}.csv"
-            if not out.exists():
+            if only or not out.exists():
                 tasks.append((str(path), dataset, seed, args.configs, args.limit,
-                              args.search_limit, out))
+                              args.search_limit, out, only))
     # Large files first, so that the slowest tasks do not start last.
     tasks.sort(key=lambda task: -Path(task[0]).stat().st_size)
     print("nsa-od", nsa_test_lab.__version__, "-", len(tasks), "tasks", flush=True)
