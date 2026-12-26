@@ -2,6 +2,14 @@
 
 This project follows [Semantic Versioning](https://semver.org).
 
+## 2.0.1 (2026-12-26)
+
+### Fixed
+
+- `AntigenNSA` raised `ValueError` on data with so many zero-pattern subspaces
+  that one of them got no share of the candidate budget, which is common in
+  sparse data. Results on other data are unchanged.
+
 ## 2.0.0 (2026-12-26)
 
 Eight detectors are rewritten to follow their papers. The earlier classes were

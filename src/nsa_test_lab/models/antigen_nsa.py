@@ -112,6 +112,8 @@ class AntigenNSA(BaseSphereNSA):
         centers, radii, toward = mature
         kept = suppressed = 0
         points = space.sample(rng, n_try) * mask
+        if not len(points):
+            return 0  # A sparse subspace can have no share of the budget.
         distance, index = space.nearest(points)
         size = distance[:, 0] - space.self_radius
         for point, radius, nearest in zip(points, size, index[:, 0]):
