@@ -375,9 +375,8 @@ def cold_start_results(numbers, datasets, detectors, methods, n_splits, mean, **
     lines = [
         r"\begin{table}[t]",
         r"\caption{Cold start: mean AUC on the " + str(len(datasets)) + r" data sets by "
-        r"number of normal training rows (" + str(n_splits) + r" splits each, default "
-        r"parameters). Best and median: of the " + str(len(detectors)) + r" detectors; "
-        r"the best detector differs between the columns.}",
+        r"number of normal training rows (default parameters). Best and median: of "
+        r"the " + str(len(detectors)) + r" detectors; the best one differs by column.}",
         r"\label{tab:cold}",
         r"\footnotesize\setlength{\tabcolsep}{5pt}",
         r"\begin{tabular}{@{}lccccc@{}}",
@@ -574,9 +573,10 @@ def main():
         r"each). Wins: data sets with a higher AUC than 1-NN. Four baselines, the "
         r"best detectors, the V-detector, the best population-based variant, and the "
         r"median of all " + str(len(detectors)) + r" detectors. "
-        r"Tuned: all data sets, with the configuration selected by the random "
-        r"search. $\ast$: mean over the data sets on which the detector finished. "
-        r"Table~\ref{tab:catalogue} gives the mean of every detector.}",
+        r"Tuned: all data sets after the random search. "
+        + (r"$\ast$: mean over the data sets on which the detector finished. "
+           if any(problems[name] or name in tuning["partial"] for name in shown) else "")
+        + r"Table~\ref{tab:catalogue} gives the mean of every detector.}",
         r"\label{tab:real}",
         r"\footnotesize\setlength{\tabcolsep}{3.4pt}",
         r"\begin{tabular}{@{}lcccccc@{}}",
