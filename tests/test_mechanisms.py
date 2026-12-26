@@ -10,17 +10,19 @@ import nsa_test_lab as nsa
 from nsa_test_lab.factory import MODEL_CLASSES, MODEL_INFO
 from nsa_test_lab.models import BaseSphereNSA
 from nsa_test_lab.models.densa import ellipsoid_distance
+from nsa_test_lab.models.od_nsa import density_radii, prune_contained
 from nsa_test_lab.models.reduced_overlap_nsa import overlap
 from nsa_test_lab.models.vor_nsa import grow_ball
 from nsa_test_lab.utils import SelfSpace, estimate_coverage
 
-# These accept a match on a training sample by design: suppressed outliers,
-# and populations that each see only part of the self set.
-NOT_SELF_TOLERANT = {"ORNSA", "MNSA"}
+# These can match a training sample: ORNSA suppresses self outliers by
+# design, and the published test of the interface detector is approximate
+# for self samples inside the region.
+NOT_SELF_TOLERANT = {"ORNSA", "OALIDetector"}
 # Detectors with their own notion of the self radius.
 OWN_SELF_RADIUS = NOT_SELF_TOLERANT | {
     "AINSA", "ANSA", "BIORVNSA", "BoundaryVDetector", "DENSA", "FtNSA",
-    "HNSAIDSA", "NSAII", "PRR2NSA"}
+    "HNSAIDSA", "NSAII", "ODNSA", "PRR2NSA"}
 
 
 @pytest.mark.parametrize("name", sorted(set(MODEL_CLASSES)
@@ -245,13 +247,36 @@ def test_densa_detectors_stay_outside_the_mixture(moons):
         assert (model.detector_radii_ <= gap + 1e-9).all()
 
 
-def test_antigen_density_moves_detectors_towards_self(moons):
-    def mean_gap(weight):
-        model = nsa.AntigenNSA(density_weight=weight, n_detectors=40,
-                               random_state=0).fit(moons)
-        return cdist(model.detectors_, model.space_.samples).min(1).mean()
+def test_antigen_nsa_generates_inside_the_subspaces(rng):
+    X = rng.rand(300, 4)
+    X[:100, 2:] = 0.0
+    X[100:150, :2] = 0.0
+    model = nsa.AntigenNSA(random_state=0).fit(X)
+    assert list(model.subspace_density_) == [150, 100, 50]
+    counts = model.subspace_detectors_
+    assert counts.sum() == model.n_detectors_ and (counts > 0).all()
+    start = np.r_[0, np.cumsum(counts)]
+    for mask, first, last in zip(model.subspaces_, start, start[1:]):
+        assert (model.detectors_[first:last][:, ~mask] == 0).all()
 
-    assert mean_gap(1.0) < mean_gap(0.0)
+
+def test_antigen_nsa_suppresses_by_angle(moons):
+    def inside_an_earlier_one(angle):
+        model = nsa.AntigenNSA(suppression_angle=angle, suppression_rate=1e9,
+                               random_state=0).fit(moons)
+        gap = cdist(model.detectors_, model.detectors_)
+        return np.tril(gap < model.detector_radii_, -1).any(axis=1).sum()
+
+    # At 180 degrees every covered candidate is suppressed; at 90 those on
+    # the far side of a detector, seen from self, are kept.
+    assert inside_an_earlier_one(180) == 0
+    assert inside_an_earlier_one(90) > 0
+
+
+def test_antigen_nsa_stops_at_the_suppression_rate(moons):
+    few, many = (nsa.AntigenNSA(suppression_rate=rate, random_state=0).fit(
+        moons).n_detectors_ for rate in (0.2, 5.0))
+    assert few < many
 
 
 def test_evolution_never_loses_the_best(moons):
@@ -272,9 +297,29 @@ def test_optimisation_improves_small_populations(cls, moons):
     assert coverage(20) > coverage(1)
 
 
-def test_od_nsa_cost_decreases(moons):
-    history = nsa.ODNSA(random_state=0).fit(moons).cost_history_
-    assert (np.diff(history) <= 1e-12).all()
+def test_od_nsa_sets_self_radii_by_density(moons):
+    model = nsa.ODNSA(random_state=0).fit(moons)
+    space = model.space_
+    mean = cdist(space.samples, space.samples).sum(axis=1) / (
+        len(space.samples) - 1)
+    radii = density_radii(space.samples, space.self_radius)
+    assert radii.argmax() == mean.argmin()
+    assert radii.max() == pytest.approx(space.self_radius)
+    # The least dense sample would get zero.
+    assert radii.argmin() == mean.argmax()
+    assert radii.min() == pytest.approx(0.75 * np.sort(radii)[1])
+    assert (np.diff(radii[np.argsort(mean)][:-1]) <= 1e-12).all()
+    gap = cdist(model.detectors_, model.self_centers_) - model.self_radii_
+    assert (model.detector_radii_ <= gap.min(axis=1) + 1e-9).all()
+
+
+def test_od_nsa_removes_contained_self_samples():
+    samples = np.array([[0.0, 0.0], [0.01, 0.0], [1.0, 1.0], [0.0, 0.0]])
+    radii = np.array([0.2, 0.05, 0.1, 0.2])
+    assert list(prune_contained(samples, radii)) == [0, 2]
+    crowded = np.r_[np.zeros((30, 2)), np.eye(2), -np.eye(2)]
+    model = nsa.ODNSA(random_state=0).fit(crowded)
+    assert len(model.self_centers_) < len(crowded)
 
 
 def test_io_rnsa_layers_go_from_far_to_near(moons):
@@ -286,11 +331,81 @@ def test_io_rnsa_layers_go_from_far_to_near(moons):
         model.detector_radii_[:model.level_sizes_[0]].mean()
 
 
-def test_costimulation_lowers_alarms(moons, rng):
-    points = rng.uniform(moons.min(0), moons.max(0), size=(500, 2))
-    share = [nsa.MNSA(costimulation=c, random_state=0).fit(
-        moons).is_nonself(points).mean() for c in (0.2, 1.0)]
-    assert share[0] > share[1]
+def test_mnsa_positive_set_confirms_alarms(data):
+    X_train, X_test, _ = data
+    model = nsa.MNSA(random_state=0).fit(X_train)
+    strings = np.unique(model._encode(model.space_.samples), axis=0)
+
+    def matches_self(detectors):
+        return np.array([model._margin(model._agreement(
+            strings, detector, 0)).max() > 0 for detector in detectors])
+
+    assert not matches_self(model.detectors_).any()
+    assert matches_self(model.positive_detectors_).all()
+    level = model.detection_level(X_test)
+    assert set(np.unique(level)) == {0, 1, 2}
+    assert np.array_equal(level == 2, model.is_nonself(X_test))
+    scores = model.decision_function(X_test)
+    assert scores[level == 1].min() > scores[level == 0].max()
+    assert not model.detection_level(X_train).any()
+
+
+def test_matrix_nsa_tests_a_ring_around_every_detector(moons):
+    model = nsa.MatrixNSA(random_state=0).fit(moons)
+    selves = model.space_.samples
+    value = cdist(model.detectors_, selves) / np.sqrt(selves.shape[1])
+    assert np.allclose(model.ring_low_, value.min(axis=1))
+    assert np.allclose(model.ring_high_, value.max(axis=1))
+    assert (model.ring_low_ >= model.matching_threshold_).all()
+    # Closer to a detector than any self sample, and farther than any.
+    inner = model.detectors_[:1]
+    assert model._score(inner)[0] == pytest.approx(model.ring_low_[0])
+    direction = np.array([[1.0, 0.0]])
+    beyond = inner + direction * np.sqrt(2) * (model.ring_high_[0] + 0.1)
+    single = nsa.MatrixNSA(n_detectors=1, random_state=0).fit(moons)
+    assert single._score(beyond)[0] == pytest.approx(0.1)
+
+
+def test_ainsa_antigens_regulate_the_self_radius(data, rng):
+    X_train = data[0]
+    attacks = rng.normal([0.0, 0.0], 0.15, size=(20, 2))
+    X = np.vstack([X_train, attacks])
+    y = np.r_[np.zeros(len(X_train), int), np.ones(20, int)]
+    plain = nsa.AINSA(random_state=0).fit(X_train)
+    model = nsa.AINSA(random_state=0).fit(X, y)
+    assert not plain.self_radius_regulated_
+    assert model.self_radius_regulated_
+    assert model.space_.self_radius > plain.space_.self_radius
+    gap = model.space_.nearest(model._transform(attacks))[0][:, 0]
+    assert np.mean(gap >= model.space_.self_radius - 1e-12) >= 0.9
+    fixed = nsa.AINSA(self_radius=0.05, random_state=0).fit(X, y)
+    assert not fixed.self_radius_regulated_
+    assert fixed.space_.self_radius == 0.05
+
+
+def test_ainsa_clones_spread_from_the_self_boundary(moons):
+    history = nsa.AINSA(random_state=0).fit(moons).coverage_history_
+    assert history[0] < 0.1
+    assert history[-1] > 0.9
+
+
+def test_nssac_boxes_adapt_to_labelled_nonself(data):
+    X_train = data[0]
+    plain = nsa.NSSAC(random_state=0).fit(X_train)
+    assert np.allclose(plain.self_box_sizes_, 0.5 ** (plain.max_depth_ + 1))
+    gap = (np.abs(plain.space_.samples[:, None, :] - plain.self_boxes_)
+           - plain.self_box_sizes_[:, None])
+    assert (gap.max(axis=2).min(axis=1) <= 1e-12).all()
+    other = nsa.NSSAC(random_state=1).fit(X_train)
+    assert np.array_equal(other.self_boxes_, plain.self_boxes_)
+    # A known non-self sample in a self box splits that box further.
+    point = plain.scaler_.inverse_transform(plain.self_boxes_[:1])
+    assert not plain.is_nonself(point)[0]
+    model = nsa.NSSAC(random_state=0).fit(
+        np.vstack([X_train, point]), np.r_[np.zeros(len(X_train), int), 1])
+    assert model.is_nonself(point)[0]
+    assert model.self_box_sizes_.min() < plain.self_box_sizes_.min()
+    assert model.decision_function(X_train).max() <= 1e-9
 
 
 def test_nsnad_drops_redundant_and_constant_features(rng):

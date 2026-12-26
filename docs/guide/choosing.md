@@ -7,8 +7,8 @@ Start with `VDetector`. Switch when one of these fits better:
 | More than about 10 features | `RChunkNSA`, `FtNSA` | Best of the detectors we ran on [real data](../benchmarks.md#real-data) |
 | Training data may contain anomalies | `ORNSA` | Sets isolated rows aside |
 | You know some anomalies | `NSNAD`, `HNSAIDSA` | [Learn from labels](learning.md) |
-| Normal behaviour changes | `NSSAC`, `OALFBNSA`, `OALIDetector` | Have `partial_fit` |
-| Too many false alarms | `MNSA(costimulation=1.0)` | All populations must agree |
+| Normal behaviour changes | `ANSA`, `OALFBNSA`, `OALIDetector` | Have `partial_fit` |
+| Too many false alarms | `MNSA` | A second detector set must confirm each alarm |
 | You must explain decisions | `FuzzyNSA` | [Readable rules](inspecting.md#readable-rules) |
 | Same result without a seed | `FBNSA` | Deterministic |
 | Binary or categorical codes | `RChunkNSA`, `BinaryNSA` | Match symbols, not distances |
@@ -56,7 +56,7 @@ print([n for n in model_names() if model_info(n).family == "boundary"])
 ```
 
 ```{testoutput}
-['OALFBNSA', 'OALIDetector', 'NSSAC']
+['ANSA', 'OALFBNSA', 'OALIDetector']
 ['FBNSA', 'VORNSA']
 ```
 

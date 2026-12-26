@@ -17,16 +17,15 @@ __all__ = ["BaseNSA", "BaseSphereNSA"]
 
 _POSITIVE_INT = {
     "n_detectors", "max_candidates", "n_grid", "n_bits", "n_clusters",
-    "n_estimators", "n_levels", "n_components", "leaf_size", "max_iter",
-    "max_age", "optimization_iter", "population_size", "n_groups",
-    "rule_size", "n_permutations", "chunk_size", "n_flies", "n_clones",
-    "growth_steps", "batch_size",
+    "n_levels", "n_components", "leaf_size", "max_iter", "max_age",
+    "optimization_iter", "population_size", "n_groups", "rule_size",
+    "n_permutations", "chunk_size", "n_flies", "n_clones", "batch_size",
+    "max_depth", "n_positive",
 }
 _POSITIVE_REAL = {"radius", "cell_size"}
 _NONNEGATIVE_REAL = {"self_radius", "sampling_margin"}
-_UNIT_REAL = {"feature_subsample", "costimulation", "max_overlap",
-              "target_coverage", "outlier_fraction", "tolerance", "subsample",
-              "resolution"}
+_UNIT_REAL = {"feature_subsample", "max_overlap", "target_coverage",
+              "outlier_fraction", "tolerance", "self_rate", "nonself_rate"}
 
 
 class BaseNSA(BaseDetector):

@@ -44,8 +44,8 @@ class GridNSA(BaseNSA):
     Notes
     -----
     The number of cells grows as ``n_grid ** n_features``, so this detector
-    suits a handful of features. Use :class:`RChunkNSA` or
-    :class:`MatrixNSA` for more.
+    suits a handful of features. Use :class:`RChunkNSA` or :class:`NSSAC`
+    for more.
 
     References
     ----------

@@ -89,11 +89,11 @@ means `calibration_folds=None`.
 A rate as low as 1% needs a few hundred training rows. With fewer, the
 threshold rests on one or two scores and the rate varies from run to run.
 Detectors with only a few distinct scores, such as `RChunkNSA`, `BinaryNSA` and
-`MatrixNSA`, cannot hit every rate and stay below the target.
+`MNSA`, cannot hit every rate and stay below the target.
 
 ### Online detectors
 
-`NSSAC`, `OALFBNSA` and `OALIDetector` keep the detectors of every fold and
+`ANSA`, `OALFBNSA` and `OALIDetector` keep the detectors of every fold and
 update them in `partial_fit`, so the threshold stays valid as they learn. The
 fitted model is larger for it: it holds one extra copy of the detectors and of
 most self samples per fold.

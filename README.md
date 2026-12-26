@@ -82,18 +82,18 @@ model = build_model("VORNSA", n_detectors=64)
 
 ### Learn from feedback
 
-`NSSAC`, `OALFBNSA` and `OALIDetector` can be updated without retraining:
+`ANSA`, `OALFBNSA` and `OALIDetector` can be updated without retraining:
 
 ```python
-model = NSSAC().fit(X_train)
+model = ANSA().fit(X_train)
 model.partial_fit(X_new_normal)             # stop flagging this
 model.partial_fit(X_confirmed, y=[1] * 5)   # start flagging this
 ```
 
 ### Use known attacks
 
-`HNSAIDSA`, `NSAII`, `NSNAD` and the online detectors accept `fit(X, y)`, where
-1 marks a known anomaly.
+`AINSA`, `ANSA`, `HNSAIDSA`, `NSAII`, `NSNAD`, `NSSAC` and `OALFBNSA` accept
+`fit(X, y)`, where 1 marks a known anomaly.
 
 ## Which detector?
 
@@ -103,15 +103,15 @@ model.partial_fit(X_confirmed, y=[1] * 5)   # start flagging this
 | More than about 10 features | `RChunkNSA`, `FtNSA` |
 | Training data may contain outliers | `ORNSA` |
 | Some known anomalies | `NSNAD`, `HNSAIDSA` |
-| Normal behaviour changes over time | `NSSAC`, `OALFBNSA` |
-| Too many false alarms | A smaller `contamination` with `predict`, a larger `self_radius`, or `MNSA(costimulation=1.0)` |
+| Normal behaviour changes over time | `ANSA`, `OALFBNSA` |
+| Too many false alarms | A smaller `contamination` with `predict`, a larger `self_radius`, or `MNSA` |
 | You must explain decisions | `FuzzyNSA` (`model.rules()`) |
 | Same result every run, no seed | `FBNSA` |
 | Binary or categorical codes | `RChunkNSA`, `BinaryNSA` |
 
 The [algorithm table](https://kishordgupta.github.io/nsa-test-lab/algorithms.html) lists every detector with its
-mechanism and source. It also says how close each class is to its paper: many
-papers were only available to us as abstracts, and those classes are marked
+mechanism and source. It also says how close each class is to its paper:
+classes written from an abstract or a secondary description are marked
 `interpretation`.
 
 ## Limits

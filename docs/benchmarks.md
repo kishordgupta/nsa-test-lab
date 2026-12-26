@@ -12,7 +12,7 @@ class is normal, and the detectors train on 60% of it.
 | `FtNSA` | 0.935 | 0.952 | 0.979 |
 | `VORNSA` | 0.942 | 0.860 | 0.976 |
 | `ClonalNSA` | 0.903 | 0.867 | 0.975 |
-| `MNSA` | 0.887 | 0.812 | 0.975 |
+| `MNSA` | 0.898 | 0.958 | 0.935 |
 | `VDetector` | 0.850 | 0.828 | 0.970 |
 
 A nearest-neighbour baseline matches or beats most detectors here. Run
