@@ -260,6 +260,15 @@ def test_antigen_nsa_generates_inside_the_subspaces(rng):
         assert (model.detectors_[first:last][:, ~mask] == 0).all()
 
 
+def test_antigen_nsa_accepts_many_sparse_subspaces(rng):
+    """Regression: 2.0.0 failed when a subspace got no candidate."""
+    X = rng.rand(120, 12) * (rng.rand(120, 12) > 0.4)
+    model = nsa.AntigenNSA(max_candidates=50, random_state=0).fit(X)
+    assert len(model.subspaces_) > 50
+    assert (model.subspace_detectors_ == 0).any()
+    assert np.isfinite(model.decision_function(X)).all()
+
+
 def test_antigen_nsa_suppresses_by_angle(moons):
     def inside_an_earlier_one(angle):
         model = nsa.AntigenNSA(suppression_angle=angle, suppression_rate=1e9,
