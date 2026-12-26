@@ -1,0 +1,927 @@
+dataset,seed,model,config,status,roc_auc,roc_auc_half1,roc_auc_half2,seconds
+campaign,0,1-NN,0,ok,0.725593,0.723378,0.728070,0.05
+campaign,0,1-NN,1,ok,0.725593,0.723378,0.728070,0.04
+campaign,0,1-NN,2,ok,0.717016,0.712168,0.722092,0.03
+campaign,0,1-NN,3,ok,0.736728,0.731754,0.741584,0.03
+campaign,0,1-NN,4,ok,0.738670,0.734720,0.742126,0.02
+campaign,0,1-NN,5,ok,0.739074,0.727432,0.750668,0.15
+campaign,0,1-NN,6,ok,0.713328,0.705100,0.721518,0.10
+campaign,0,1-NN,7,ok,0.712723,0.701984,0.722892,0.07
+campaign,0,1-NN,8,ok,0.712074,0.706082,0.717980,0.08
+campaign,0,1-NN,9,ok,0.710469,0.704396,0.716472,0.04
+campaign,0,1-NN,10,ok,0.741500,0.736244,0.746688,0.04
+campaign,0,1-NN,11,ok,0.738580,0.729154,0.748218,0.03
+campaign,0,1-NN,12,ok,0.726297,0.719768,0.733240,0.06
+campaign,0,1-NN,13,ok,0.710386,0.702868,0.717652,0.11
+campaign,0,LOF,0,ok,0.685039,0.676567,0.693973,0.06
+campaign,0,LOF,1,ok,0.708330,0.702191,0.714463,0.16
+campaign,0,LOF,2,ok,0.704967,0.698450,0.711310,0.16
+campaign,0,LOF,3,ok,0.639802,0.636120,0.643228,1.14
+campaign,0,LOF,4,ok,0.717761,0.708694,0.726606,1.30
+campaign,0,LOF,5,ok,0.620528,0.606893,0.633962,0.08
+campaign,0,LOF,6,ok,0.617049,0.607547,0.626011,0.99
+campaign,0,LOF,7,ok,0.643191,0.634684,0.652187,0.06
+campaign,0,LOF,8,ok,0.698954,0.691977,0.705514,0.96
+campaign,0,LOF,9,ok,0.715523,0.703812,0.727248,0.26
+campaign,0,LOF,10,ok,0.724194,0.717491,0.730352,0.99
+campaign,0,LOF,11,ok,0.728176,0.718786,0.737426,1.23
+campaign,0,IsolationForest,0,ok,0.739093,0.733114,0.745380,0.15
+campaign,0,IsolationForest,1,ok,0.720414,0.713546,0.728100,0.29
+campaign,0,IsolationForest,2,ok,0.746171,0.741990,0.750634,0.45
+campaign,0,IsolationForest,3,ok,0.718682,0.715636,0.721832,0.43
+campaign,0,IsolationForest,4,ok,0.744996,0.739552,0.750806,0.43
+campaign,0,IsolationForest,5,ok,0.723790,0.719082,0.728902,0.62
+campaign,0,IsolationForest,6,ok,0.721441,0.720006,0.723000,0.11
+campaign,0,IsolationForest,7,ok,0.729651,0.725690,0.733626,0.79
+campaign,0,IsolationForest,8,ok,0.701620,0.700384,0.703383,0.12
+campaign,0,IsolationForest,9,ok,0.731041,0.721819,0.740500,0.13
+campaign,0,IsolationForest,10,ok,0.753369,0.747570,0.759432,0.73
+campaign,0,IsolationForest,11,ok,0.735675,0.726682,0.745098,0.23
+campaign,0,IsolationForest,12,ok,0.738180,0.736122,0.740186,0.40
+campaign,0,IsolationForest,13,ok,0.700091,0.694206,0.706212,0.12
+campaign,0,IsolationForest,14,ok,0.754699,0.749936,0.759166,0.85
+campaign,0,IsolationForest,15,ok,0.719317,0.717458,0.721279,0.11
+campaign,0,IsolationForest,16,ok,0.722695,0.714295,0.731632,0.11
+campaign,0,IsolationForest,17,ok,0.740114,0.732662,0.747806,0.32
+campaign,0,IsolationForest,18,ok,0.725913,0.726072,0.725698,0.13
+campaign,0,IsolationForest,19,ok,0.748448,0.746469,0.750294,0.81
+campaign,0,OneClassSVM,0,ok,0.697754,0.695332,0.700138,0.73
+campaign,0,OneClassSVM,1,ok,0.690192,0.688230,0.691788,0.63
+campaign,0,OneClassSVM,2,ok,0.703515,0.699533,0.707715,1.26
+campaign,0,OneClassSVM,3,ok,0.671715,0.675690,0.667772,0.30
+campaign,0,OneClassSVM,4,ok,0.620523,0.628364,0.612846,0.09
+campaign,0,OneClassSVM,5,ok,0.636912,0.645220,0.628500,0.18
+campaign,0,OneClassSVM,6,ok,0.671598,0.675308,0.667676,0.27
+campaign,0,OneClassSVM,7,ok,0.704189,0.700406,0.708229,1.22
+campaign,0,OneClassSVM,8,ok,0.648103,0.657634,0.638928,0.29
+campaign,0,OneClassSVM,9,ok,0.704203,0.700419,0.708196,1.22
+campaign,0,OneClassSVM,10,ok,0.703132,0.698996,0.707496,1.36
+campaign,0,OneClassSVM,11,ok,0.680686,0.685324,0.676682,0.41
+campaign,0,OneClassSVM,12,ok,0.714326,0.711614,0.716886,1.13
+campaign,0,OneClassSVM,13,ok,0.642778,0.648946,0.636730,0.20
+campaign,0,OneClassSVM,14,ok,0.641596,0.651252,0.632124,0.27
+campaign,0,OneClassSVM,15,ok,0.708900,0.706662,0.711102,0.77
+campaign,0,OneClassSVM,16,ok,0.690506,0.688550,0.692126,0.72
+campaign,0,OneClassSVM,17,ok,0.616918,0.625752,0.608650,0.10
+campaign,0,OneClassSVM,18,ok,0.704182,0.700393,0.708202,1.32
+campaign,0,OneClassSVM,19,ok,0.714322,0.711546,0.716910,1.39
+campaign,0,BinaryNSA,0,ok,0.497936,0.498294,0.497085,0.56
+campaign,0,BinaryNSA,1,ok,0.500250,0.499500,0.501000,0.30
+campaign,0,BinaryNSA,2,ok,0.388632,0.401060,0.376269,1.05
+campaign,0,BinaryNSA,3,ok,0.516272,0.519698,0.512934,1.47
+campaign,0,BinaryNSA,4,ok,0.507990,0.503995,0.511974,7.54
+campaign,0,BinaryNSA,5,ok,0.499750,0.499500,0.500000,0.25
+campaign,0,BinaryNSA,6,ok,0.497081,0.499117,0.495037,1.28
+campaign,0,BinaryNSA,7,ok,0.500500,0.500001,0.501000,0.32
+campaign,0,BinaryNSA,8,ok,0.415034,0.407247,0.422624,0.41
+campaign,0,BinaryNSA,9,ok,0.506486,0.504491,0.508483,0.43
+campaign,0,BinaryNSA,10,ok,0.473903,0.475273,0.472457,0.34
+campaign,0,BinaryNSA,11,ok,0.500500,0.499502,0.501499,0.31
+campaign,0,BinaryNSA,12,ok,0.507120,0.494954,0.519246,3.81
+campaign,0,BinaryNSA,13,ok,0.415034,0.407247,0.422624,0.38
+campaign,0,BinaryNSA,14,ok,0.513914,0.508426,0.519408,6.73
+campaign,0,BinaryNSA,15,ok,0.507120,0.494954,0.519246,3.55
+campaign,0,BinaryNSA,16,ok,0.523602,0.522409,0.524814,0.38
+campaign,0,BinaryNSA,17,ok,0.548773,0.556701,0.540616,0.97
+campaign,0,BinaryNSA,18,ok,0.506486,0.504491,0.508483,0.30
+campaign,0,BinaryNSA,19,ok,0.500000,0.500001,0.500000,0.23
+campaign,0,RChunkNSA,0,ok,0.615480,0.608895,0.622124,2.30
+campaign,0,RChunkNSA,1,ok,0.624130,0.627940,0.620305,2.33
+campaign,0,RChunkNSA,2,ok,0.571631,0.562202,0.581102,6.09
+campaign,0,RChunkNSA,3,ok,0.622359,0.615914,0.628806,6.63
+campaign,0,RChunkNSA,4,ok,0.653015,0.657523,0.648596,3.30
+campaign,0,RChunkNSA,5,ok,0.709902,0.717577,0.702356,3.53
+campaign,0,RChunkNSA,6,ok,0.686970,0.681588,0.692341,10.74
+campaign,0,RChunkNSA,7,ok,0.505493,0.503495,0.507491,0.19
+campaign,0,RChunkNSA,8,ok,0.668755,0.669791,0.667701,4.68
+campaign,0,RChunkNSA,9,ok,0.719729,0.717940,0.721582,5.00
+campaign,0,RChunkNSA,10,ok,0.649816,0.652542,0.647054,6.36
+campaign,0,RChunkNSA,11,ok,0.506242,0.502995,0.509489,0.22
+campaign,0,RChunkNSA,12,ok,0.508244,0.505488,0.511000,0.26
+campaign,0,RChunkNSA,13,ok,0.587008,0.582391,0.591664,2.45
+campaign,0,RChunkNSA,14,ok,0.506988,0.503488,0.510491,0.24
+campaign,0,RChunkNSA,15,ok,0.673552,0.676462,0.670675,3.64
+campaign,0,RChunkNSA,16,ok,0.740781,0.736872,0.744696,13.46
+campaign,0,RChunkNSA,17,ok,0.508244,0.505488,0.511000,0.21
+campaign,0,RChunkNSA,18,ok,0.506988,0.503488,0.510491,0.23
+campaign,0,RChunkNSA,19,ok,0.658794,0.652271,0.665301,13.50
+campaign,0,RNSA,0,ok,0.578421,0.564906,0.591526,0.24
+campaign,0,RNSA,1,ok,0.470649,0.459524,0.482484,0.10
+campaign,0,RNSA,2,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.62
+campaign,0,RNSA,3,ok,0.518325,0.491004,0.545290,0.72
+campaign,0,RNSA,4,ok,0.473973,0.447132,0.500522,0.53
+campaign,0,RNSA,5,ok,0.664236,0.641402,0.687772,0.45
+campaign,0,RNSA,6,ok,0.606836,0.604940,0.607376,0.10
+campaign,0,RNSA,7,ok,0.616916,0.617512,0.616396,0.07
+campaign,0,RNSA,8,ok,0.587060,0.586158,0.587806,1.26
+campaign,0,RNSA,9,ok,0.481838,0.451198,0.512846,1.26
+campaign,0,RNSA,10,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.08
+campaign,0,RNSA,11,ok,0.643948,0.635280,0.652872,0.04
+campaign,0,RNSA,12,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.30
+campaign,0,RNSA,13,ok,0.544694,0.545348,0.544036,0.06
+campaign,0,RNSA,14,ok,0.479152,0.470828,0.487346,0.09
+campaign,0,RNSA,15,ok,0.590833,0.592954,0.588406,0.43
+campaign,0,RNSA,16,ok,0.596442,0.576528,0.616284,1.20
+campaign,0,RNSA,17,ok,0.621559,0.631088,0.612334,0.13
+campaign,0,RNSA,18,ok,0.582324,0.553742,0.611246,0.09
+campaign,0,RNSA,19,ok,0.586110,0.593622,0.578464,0.04
+campaign,0,RRNSA,0,ok,0.499565,0.496568,0.502320,0.20
+campaign,0,RRNSA,1,ok,0.618371,0.618086,0.618216,0.05
+campaign,0,RRNSA,2,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.05
+campaign,0,RRNSA,3,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.04
+campaign,0,RRNSA,4,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.07
+campaign,0,RRNSA,5,ok,0.559697,0.561398,0.556862,0.07
+campaign,0,RRNSA,6,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.16
+campaign,0,RRNSA,7,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.11
+campaign,0,RRNSA,8,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.06
+campaign,0,RRNSA,9,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.13
+campaign,0,RRNSA,10,ok,0.549482,0.556454,0.542658,0.06
+campaign,0,RRNSA,11,ok,0.598729,0.584404,0.612966,0.16
+campaign,0,RRNSA,12,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.05
+campaign,0,RRNSA,13,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.13
+campaign,0,RRNSA,14,ok,0.538057,0.544178,0.531846,0.11
+campaign,0,RRNSA,15,ok,0.532191,0.526244,0.537866,0.11
+campaign,0,RRNSA,16,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.11
+campaign,0,RRNSA,17,ok,0.557243,0.554038,0.560140,0.96
+campaign,0,RRNSA,18,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.11
+campaign,0,RRNSA,19,ok,0.463947,0.464818,0.462132,0.09
+campaign,0,VDetector,0,ok,0.629249,0.642088,0.615874,0.06
+campaign,0,VDetector,1,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.07
+campaign,0,VDetector,2,ok,0.686160,0.678158,0.694310,0.23
+campaign,0,VDetector,3,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.09
+campaign,0,VDetector,4,ok,0.666897,0.661048,0.673130,0.11
+campaign,0,VDetector,5,ok,0.627416,0.639916,0.614340,0.07
+campaign,0,VDetector,6,ok,0.681577,0.674428,0.689140,0.19
+campaign,0,VDetector,7,ok,0.654444,0.661712,0.646648,0.11
+campaign,0,VDetector,8,ok,0.640986,0.623918,0.658094,0.05
+campaign,0,VDetector,9,ok,0.628588,0.615920,0.641450,0.05
+campaign,0,VDetector,10,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.06
+campaign,0,VDetector,11,ok,0.628588,0.615920,0.641450,0.08
+campaign,0,VDetector,12,ok,0.630005,0.625748,0.634302,0.04
+campaign,0,VDetector,13,ok,0.654034,0.652052,0.655936,0.10
+campaign,0,VDetector,14,ok,0.669656,0.667188,0.671998,0.12
+campaign,0,VDetector,15,ok,0.661003,0.662030,0.660014,0.15
+campaign,0,VDetector,16,ok,0.624374,0.608560,0.640350,0.07
+campaign,0,VDetector,17,ok,0.658932,0.665562,0.652012,0.10
+campaign,0,VDetector,18,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.06
+campaign,0,VDetector,19,ok,0.637255,0.629178,0.645278,0.06
+campaign,0,BoundaryVDetector,0,ok,0.638290,0.649572,0.626340,0.15
+campaign,0,BoundaryVDetector,1,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.10
+campaign,0,BoundaryVDetector,2,ok,0.630947,0.611770,0.650278,0.12
+campaign,0,BoundaryVDetector,3,ok,0.666294,0.664306,0.668266,0.27
+campaign,0,BoundaryVDetector,4,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.07
+campaign,0,BoundaryVDetector,5,ok,0.645779,0.656592,0.634352,0.11
+campaign,0,BoundaryVDetector,6,ok,0.623298,0.614226,0.631790,0.11
+campaign,0,BoundaryVDetector,7,ok,0.543645,0.529910,0.556830,0.13
+campaign,0,BoundaryVDetector,8,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.06
+campaign,0,BoundaryVDetector,9,ok,0.630036,0.625670,0.634412,0.14
+campaign,0,BoundaryVDetector,10,ok,0.626649,0.618772,0.633854,0.22
+campaign,0,BoundaryVDetector,11,ok,0.604456,0.591506,0.616634,0.12
+campaign,0,BoundaryVDetector,12,ok,0.619957,0.612344,0.627102,0.12
+campaign,0,BoundaryVDetector,13,ok,0.624374,0.608560,0.640350,0.07
+campaign,0,BoundaryVDetector,14,ok,0.640986,0.623918,0.658094,0.13
+campaign,0,BoundaryVDetector,15,ok,0.619957,0.612344,0.627102,0.09
+campaign,0,BoundaryVDetector,16,ok,0.608934,0.602138,0.615070,0.31
+campaign,0,BoundaryVDetector,17,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.16
+campaign,0,BoundaryVDetector,18,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.11
+campaign,0,BoundaryVDetector,19,ok,0.629244,0.616710,0.641942,0.09
+campaign,0,IVRNSA,0,ok,0.629249,0.642088,0.615874,0.07
+campaign,0,IVRNSA,1,ok,0.624374,0.608560,0.640350,0.06
+campaign,0,IVRNSA,2,ok,0.645422,0.656592,0.633634,0.04
+campaign,0,IVRNSA,3,ok,0.656552,0.655888,0.657534,0.12
+campaign,0,IVRNSA,4,ok,0.537267,0.525024,0.549298,0.08
+campaign,0,IVRNSA,5,ok,0.650043,0.653728,0.646038,0.08
+campaign,0,IVRNSA,6,ok,0.644092,0.651726,0.636356,0.12
+campaign,0,IVRNSA,7,ok,0.643763,0.639490,0.648376,0.28
+campaign,0,IVRNSA,8,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.24
+campaign,0,IVRNSA,9,ok,0.666897,0.661048,0.673130,0.08
+campaign,0,IVRNSA,10,ok,0.643466,0.636084,0.651658,0.03
+campaign,0,IVRNSA,11,ok,0.637255,0.629178,0.645278,0.11
+campaign,0,IVRNSA,12,ok,0.650179,0.652312,0.647918,0.22
+campaign,0,IVRNSA,13,ok,0.670964,0.664258,0.677860,0.08
+campaign,0,IVRNSA,14,ok,0.654444,0.661712,0.646648,0.12
+campaign,0,IVRNSA,15,ok,0.642289,0.644758,0.639390,0.18
+campaign,0,IVRNSA,16,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.14
+campaign,0,IVRNSA,17,ok,0.681577,0.674428,0.689140,0.20
+campaign,0,IVRNSA,18,ok,0.643931,0.635652,0.652064,0.10
+campaign,0,IVRNSA,19,ok,0.637255,0.629178,0.645278,0.05
+campaign,0,BIORVNSA,0,ok,0.637833,0.643464,0.631476,0.21
+campaign,0,BIORVNSA,1,ok,0.682747,0.682720,0.683022,1.02
+campaign,0,BIORVNSA,2,ok,0.641215,0.645726,0.635970,0.18
+campaign,0,BIORVNSA,3,ok,0.634609,0.620786,0.648246,0.16
+campaign,0,BIORVNSA,4,ok,0.662047,0.652000,0.672130,0.17
+campaign,0,BIORVNSA,5,ok,0.648734,0.656822,0.640458,0.36
+campaign,0,BIORVNSA,6,ok,0.670396,0.663460,0.677466,0.15
+campaign,0,BIORVNSA,7,ok,0.646725,0.652312,0.640492,0.43
+campaign,0,BIORVNSA,8,ok,0.638266,0.616018,0.661086,0.11
+campaign,0,BIORVNSA,9,ok,0.643513,0.627736,0.660040,0.13
+campaign,0,BIORVNSA,10,ok,0.639597,0.619380,0.660684,0.15
+campaign,0,BIORVNSA,11,ok,0.652482,0.654958,0.649252,0.15
+campaign,0,BIORVNSA,12,ok,0.673823,0.673346,0.674692,0.96
+campaign,0,BIORVNSA,13,ok,0.642276,0.623198,0.661976,0.12
+campaign,0,BIORVNSA,14,ok,0.635275,0.612012,0.659190,0.11
+campaign,0,BIORVNSA,15,ok,0.678426,0.679324,0.677830,1.07
+campaign,0,BIORVNSA,16,ok,0.659138,0.661464,0.656250,0.28
+campaign,0,BIORVNSA,17,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.17
+campaign,0,BIORVNSA,18,ok,0.662767,0.652072,0.673568,0.19
+campaign,0,BIORVNSA,19,ok,0.677591,0.677154,0.678364,0.94
+campaign,0,RENNSA,0,ok,0.612850,0.612198,0.613426,0.12
+campaign,0,RENNSA,1,ok,0.591813,0.598550,0.585656,0.09
+campaign,0,RENNSA,2,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.10
+campaign,0,RENNSA,3,ok,0.631503,0.633556,0.629866,0.08
+campaign,0,RENNSA,4,ok,0.688249,0.682078,0.694444,0.93
+campaign,0,RENNSA,5,ok,0.688249,0.682078,0.694444,0.88
+campaign,0,RENNSA,6,ok,0.613840,0.619652,0.608858,0.08
+campaign,0,RENNSA,7,ok,0.631060,0.628624,0.634060,0.11
+campaign,0,RENNSA,8,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.18
+campaign,0,RENNSA,9,ok,0.683678,0.677076,0.690322,1.00
+campaign,0,RENNSA,10,ok,0.608218,0.619034,0.597420,0.04
+campaign,0,RENNSA,11,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.04
+campaign,0,RENNSA,12,ok,0.656789,0.656840,0.656662,0.25
+campaign,0,RENNSA,13,ok,0.646521,0.640042,0.653514,0.30
+campaign,0,RENNSA,14,ok,0.610537,0.622656,0.598982,0.10
+campaign,0,RENNSA,15,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.03
+campaign,0,RENNSA,16,ok,0.655772,0.645088,0.665492,0.04
+campaign,0,RENNSA,17,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.20
+campaign,0,RENNSA,18,ok,0.591421,0.566564,0.617476,0.42
+campaign,0,RENNSA,19,ok,0.507674,0.517388,0.498164,0.12
+campaign,0,GridNSA,0,ok,0.507553,0.503713,0.511405,0.08
+campaign,0,GridNSA,1,ok,0.499750,0.499500,0.500000,0.11
+campaign,0,GridNSA,2,ok,0.505495,0.503495,0.507495,0.16
+campaign,0,GridNSA,3,ok,0.551006,0.545035,0.557209,0.16
+campaign,0,GridNSA,4,ok,0.493254,0.494482,0.492018,0.11
+campaign,0,GridNSA,5,ok,0.508746,0.508491,0.509000,0.09
+campaign,0,GridNSA,6,ok,0.505495,0.503495,0.507495,0.10
+campaign,0,GridNSA,7,ok,0.500000,0.500000,0.500000,0.12
+campaign,0,GridNSA,8,ok,0.510968,0.510956,0.510982,0.12
+campaign,0,GridNSA,9,ok,0.500000,0.500000,0.500000,0.12
+campaign,0,GridNSA,10,ok,0.570161,0.562806,0.577413,0.12
+campaign,0,GridNSA,11,ok,0.573923,0.564024,0.583696,0.10
+campaign,0,GridNSA,12,ok,0.491293,0.491558,0.491024,0.15
+campaign,0,GridNSA,13,ok,0.504227,0.500000,0.508470,0.13
+campaign,0,GridNSA,14,ok,0.550927,0.534903,0.566701,0.24
+campaign,0,GridNSA,15,ok,0.504236,0.500000,0.508484,0.13
+campaign,0,GridNSA,16,ok,0.500250,0.499500,0.501000,0.31
+campaign,0,GridNSA,17,ok,0.552413,0.550251,0.554571,0.06
+campaign,0,GridNSA,18,ok,0.499750,0.499500,0.500000,0.09
+campaign,0,GridNSA,19,ok,0.521433,0.520091,0.522773,0.04
+campaign,0,GFRNSA,0,ok,0.629249,0.642088,0.615874,0.14
+campaign,0,GFRNSA,1,ok,0.632702,0.641852,0.623744,0.33
+campaign,0,GFRNSA,2,ok,0.595741,0.591944,0.600022,0.53
+campaign,0,GFRNSA,3,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.06
+campaign,0,GFRNSA,4,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.08
+campaign,0,GFRNSA,5,ok,0.639725,0.650310,0.628320,0.13
+campaign,0,GFRNSA,6,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.09
+campaign,0,GFRNSA,7,ok,0.658128,0.651714,0.664740,0.07
+campaign,0,GFRNSA,8,ok,0.658932,0.665562,0.652012,0.14
+campaign,0,GFRNSA,9,ok,0.657721,0.658922,0.656378,0.88
+campaign,0,GFRNSA,10,ok,0.658932,0.665562,0.652012,0.10
+campaign,0,GFRNSA,11,ok,0.657721,0.658922,0.656378,0.84
+campaign,0,GFRNSA,12,ok,0.612487,0.611656,0.612958,0.11
+campaign,0,GFRNSA,13,ok,0.585840,0.598334,0.573680,0.11
+campaign,0,GFRNSA,14,ok,0.658932,0.665562,0.652012,0.08
+campaign,0,GFRNSA,15,ok,0.627416,0.639916,0.614340,0.13
+campaign,0,GFRNSA,16,ok,0.664677,0.663356,0.666026,0.23
+campaign,0,GFRNSA,17,ok,0.650043,0.653728,0.646038,0.20
+campaign,0,GFRNSA,18,ok,0.657471,0.659382,0.655586,0.35
+campaign,0,GFRNSA,19,ok,0.645050,0.649602,0.640556,0.06
+campaign,0,GBRNSA,0,ok,0.629249,0.642088,0.615874,0.06
+campaign,0,GBRNSA,1,ok,0.643629,0.648330,0.638678,0.12
+campaign,0,GBRNSA,2,ok,0.657721,0.658922,0.656378,0.25
+campaign,0,GBRNSA,3,ok,0.672050,0.665318,0.679204,0.07
+campaign,0,GBRNSA,4,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.21
+campaign,0,GBRNSA,5,ok,0.642289,0.644758,0.639390,0.20
+campaign,0,GBRNSA,6,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.08
+campaign,0,GBRNSA,7,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.12
+campaign,0,GBRNSA,8,ok,0.623440,0.619412,0.627724,0.24
+campaign,0,GBRNSA,9,ok,0.619247,0.616756,0.619820,0.08
+campaign,0,GBRNSA,10,ok,0.650537,0.643560,0.657226,0.04
+campaign,0,GBRNSA,11,ok,0.664390,0.645508,0.683776,0.65
+campaign,0,GBRNSA,12,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.14
+campaign,0,GBRNSA,13,ok,0.619058,0.613996,0.623208,0.11
+campaign,0,GBRNSA,14,ok,0.609239,0.601730,0.616700,0.13
+campaign,0,GBRNSA,15,ok,0.637255,0.629178,0.645278,0.06
+campaign,0,GBRNSA,16,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.04
+campaign,0,GBRNSA,17,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.06
+campaign,0,GBRNSA,18,ok,0.654444,0.661712,0.646648,0.10
+campaign,0,GBRNSA,19,ok,0.620334,0.622988,0.617884,0.15
+campaign,0,MatrixNSA,0,ok,0.605964,0.595527,0.616517,0.11
+campaign,0,MatrixNSA,1,ok,0.645905,0.641474,0.650497,0.11
+campaign,0,MatrixNSA,2,ok,0.634843,0.634657,0.634990,0.11
+campaign,0,MatrixNSA,3,ok,0.501026,0.508728,0.493127,0.13
+campaign,0,MatrixNSA,4,ok,0.675315,0.677022,0.673711,0.31
+campaign,0,MatrixNSA,5,ok,0.619248,0.603485,0.635401,0.10
+campaign,0,MatrixNSA,6,ok,0.529223,0.532891,0.525712,0.15
+campaign,0,MatrixNSA,7,ok,0.642327,0.649681,0.635364,0.21
+campaign,0,MatrixNSA,8,ok,0.628010,0.647500,0.609136,0.19
+campaign,0,MatrixNSA,9,ok,0.656783,0.653305,0.659789,0.15
+campaign,0,MatrixNSA,10,ok,0.623856,0.628692,0.619154,0.23
+campaign,0,MatrixNSA,11,ok,0.617800,0.618888,0.616728,0.08
+campaign,0,MatrixNSA,12,ok,0.641836,0.634750,0.648853,0.47
+campaign,0,MatrixNSA,13,ok,0.633498,0.630380,0.636430,0.15
+campaign,0,MatrixNSA,14,ok,0.626167,0.632075,0.620346,0.10
+campaign,0,MatrixNSA,15,ok,0.650849,0.660175,0.641789,0.43
+campaign,0,MatrixNSA,16,ok,0.652096,0.657103,0.647099,0.56
+campaign,0,MatrixNSA,17,ok,0.575030,0.562297,0.587864,0.11
+campaign,0,MatrixNSA,18,ok,0.618579,0.607114,0.629994,0.13
+campaign,0,MatrixNSA,19,ok,0.630181,0.640514,0.620160,0.25
+campaign,0,FBNSA,0,ok,0.505495,0.503495,0.507495,0.11
+campaign,0,FBNSA,1,ok,0.405745,0.405259,0.406232,0.09
+campaign,0,FBNSA,2,ok,0.675651,0.672904,0.678485,15.07
+campaign,0,FBNSA,3,ok,0.405745,0.405259,0.406232,0.07
+campaign,0,FBNSA,4,ok,0.505495,0.503495,0.507495,0.10
+campaign,0,FBNSA,5,ok,0.505494,0.503495,0.507495,0.07
+campaign,0,FBNSA,6,ok,0.674192,0.671092,0.677358,16.37
+campaign,0,FBNSA,7,ok,0.505495,0.503495,0.507495,0.05
+campaign,0,FBNSA,8,ok,0.505495,0.503495,0.507495,0.07
+campaign,0,FBNSA,9,ok,0.505495,0.503495,0.507495,0.09
+campaign,0,FBNSA,10,ok,0.405745,0.405259,0.406232,0.10
+campaign,0,FBNSA,11,ok,0.505495,0.503495,0.507495,0.07
+campaign,0,FBNSA,12,ok,0.505495,0.503495,0.507495,0.11
+campaign,0,FBNSA,13,ok,0.405745,0.405259,0.406232,0.06
+campaign,0,FBNSA,14,ok,0.505494,0.503495,0.507495,0.07
+campaign,0,FBNSA,15,ok,0.405745,0.405259,0.406232,0.06
+campaign,0,FBNSA,16,ok,0.505495,0.503495,0.507495,0.08
+campaign,0,FBNSA,17,ok,0.405745,0.405259,0.406232,0.12
+campaign,0,FBNSA,18,ok,0.505495,0.503495,0.507495,0.08
+campaign,0,FBNSA,19,ok,0.674240,0.671189,0.677358,14.89
+campaign,0,VORNSA,0,ok,0.661343,0.668966,0.654036,19.50
+campaign,0,VORNSA,1,ok,0.668377,0.665788,0.670896,9.86
+campaign,0,VORNSA,2,ok,0.728204,0.729436,0.727168,78.24
+campaign,0,VORNSA,3,ok,0.503490,0.499690,0.507636,71.93
+campaign,0,VORNSA,4,ok,0.603946,0.604332,0.604004,19.09
+campaign,0,VORNSA,5,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,9.99
+campaign,0,VORNSA,6,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,17.88
+campaign,0,VORNSA,7,ok,0.632550,0.649620,0.615022,38.95
+campaign,0,VORNSA,8,ok,0.603503,0.610508,0.596744,81.90
+campaign,0,VORNSA,9,ok,0.613354,0.607418,0.619748,19.93
+campaign,0,VORNSA,10,ok,0.696697,0.697770,0.695772,43.85
+campaign,0,VORNSA,11,ok,0.682249,0.693860,0.670806,22.58
+campaign,0,VORNSA,12,ok,0.578951,0.582804,0.575268,5.44
+campaign,0,VORNSA,13,ok,0.642201,0.647880,0.636988,44.60
+campaign,0,VORNSA,14,ok,0.613354,0.607418,0.619748,17.93
+campaign,0,VORNSA,15,ok,0.734058,0.733706,0.734808,78.49
+campaign,0,VORNSA,16,ok,0.751732,0.756222,0.747214,83.54
+campaign,0,VORNSA,17,ok,0.740433,0.736736,0.744082,79.85
+campaign,0,VORNSA,18,ok,0.503490,0.499690,0.507636,39.23
+campaign,0,VORNSA,19,ok,0.610000,0.620314,0.599368,74.56
+campaign,0,ANSA,0,ok,0.468616,0.478518,0.459048,0.23
+campaign,0,ANSA,1,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.04
+campaign,0,ANSA,2,ok,0.539660,0.540806,0.539206,4.15
+campaign,0,ANSA,3,ok,0.559660,0.563040,0.555794,2.21
+campaign,0,ANSA,4,ok,0.528494,0.546466,0.509324,2.94
+campaign,0,ANSA,5,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.05
+campaign,0,ANSA,6,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.17
+campaign,0,ANSA,7,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.10
+campaign,0,ANSA,8,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.04
+campaign,0,ANSA,9,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.05
+campaign,0,ANSA,10,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.05
+campaign,0,ANSA,11,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.05
+campaign,0,ANSA,12,ok,0.481827,0.480254,0.483084,1.59
+campaign,0,ANSA,13,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.04
+campaign,0,ANSA,14,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.03
+campaign,0,ANSA,15,ok,0.561012,0.569740,0.552662,3.23
+campaign,0,ANSA,16,ok,0.536200,0.551476,0.520098,8.16
+campaign,0,ANSA,17,ok,0.515876,0.530042,0.501280,1.68
+campaign,0,ANSA,18,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.04
+campaign,0,ANSA,19,ok,0.417735,0.405318,0.430238,0.45
+campaign,0,AINSA,0,ok,0.633532,0.637540,0.628606,0.49
+campaign,0,AINSA,1,ok,0.664178,0.651270,0.677766,0.44
+campaign,0,AINSA,2,ok,0.643145,0.635060,0.651592,1.00
+campaign,0,AINSA,3,ok,0.646273,0.635296,0.657802,1.93
+campaign,0,AINSA,4,ok,0.652512,0.644848,0.660384,1.85
+campaign,0,AINSA,5,ok,0.647459,0.657834,0.636460,0.53
+campaign,0,AINSA,6,ok,0.615202,0.613072,0.617386,0.36
+campaign,0,AINSA,7,ok,0.631205,0.621634,0.640716,0.16
+campaign,0,AINSA,8,ok,0.611157,0.590576,0.631964,0.10
+campaign,0,AINSA,9,ok,0.612156,0.600980,0.623030,0.13
+campaign,0,AINSA,10,ok,0.619766,0.610378,0.628808,0.17
+campaign,0,AINSA,11,ok,0.717942,0.716724,0.719772,2.62
+campaign,0,AINSA,12,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.25
+campaign,0,AINSA,13,ok,0.636616,0.634938,0.637984,0.31
+campaign,0,AINSA,14,ok,0.688873,0.683646,0.694044,2.07
+campaign,0,AINSA,15,ok,0.630248,0.611674,0.649624,0.13
+campaign,0,AINSA,16,ok,0.637289,0.626584,0.648122,1.84
+campaign,0,AINSA,17,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,2.70
+campaign,0,AINSA,18,ok,0.679694,0.670624,0.688880,3.70
+campaign,0,AINSA,19,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.99
+campaign,0,ORNSA,0,ok,0.629249,0.642088,0.615874,0.16
+campaign,0,ORNSA,1,ok,0.532295,0.522998,0.541380,0.14
+campaign,0,ORNSA,2,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.09
+campaign,0,ORNSA,3,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.07
+campaign,0,ORNSA,4,ok,0.643931,0.635652,0.652064,0.09
+campaign,0,ORNSA,5,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.05
+campaign,0,ORNSA,6,ok,0.674461,0.672136,0.676840,1.03
+campaign,0,ORNSA,7,ok,0.674461,0.672136,0.676840,0.97
+campaign,0,ORNSA,8,ok,0.649852,0.658636,0.640624,0.13
+campaign,0,ORNSA,9,ok,0.623684,0.610790,0.636872,0.19
+campaign,0,ORNSA,10,ok,0.638733,0.648740,0.628004,0.13
+campaign,0,ORNSA,11,ok,0.659060,0.660148,0.657976,0.97
+campaign,0,ORNSA,12,ok,0.670964,0.664258,0.677860,0.12
+campaign,0,ORNSA,13,ok,0.635272,0.640788,0.629018,0.30
+campaign,0,ORNSA,14,ok,0.623684,0.610790,0.636872,0.14
+campaign,0,ORNSA,15,ok,0.658017,0.667690,0.648280,0.24
+campaign,0,ORNSA,16,ok,0.637255,0.629178,0.645278,0.11
+campaign,0,ORNSA,17,ok,0.649852,0.658636,0.640624,0.19
+campaign,0,ORNSA,18,ok,0.643919,0.646682,0.640688,1.04
+campaign,0,ORNSA,19,ok,0.532295,0.522998,0.541380,0.10
+campaign,0,FtNSA,0,ok,0.631170,0.647190,0.615178,0.20
+campaign,0,FtNSA,1,ok,0.631006,0.644052,0.618004,0.29
+campaign,0,FtNSA,2,ok,0.702159,0.700343,0.704186,1.52
+campaign,0,FtNSA,3,ok,0.631810,0.647250,0.616454,0.21
+campaign,0,FtNSA,4,ok,0.633816,0.621600,0.646060,0.10
+campaign,0,FtNSA,5,ok,0.706366,0.708500,0.704066,1.67
+campaign,0,FtNSA,6,ok,0.625103,0.626796,0.622890,0.08
+campaign,0,FtNSA,7,ok,0.659181,0.652014,0.666742,0.75
+campaign,0,FtNSA,8,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.12
+campaign,0,FtNSA,9,ok,0.634164,0.621842,0.646282,0.15
+campaign,0,FtNSA,10,ok,0.635602,0.624554,0.646546,0.12
+campaign,0,FtNSA,11,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.03
+campaign,0,FtNSA,12,ok,0.630346,0.643388,0.617332,0.35
+campaign,0,FtNSA,13,ok,0.692082,0.686760,0.697176,1.25
+campaign,0,FtNSA,14,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.04
+campaign,0,FtNSA,15,ok,0.677767,0.672934,0.682822,0.80
+campaign,0,FtNSA,16,ok,0.682473,0.675904,0.688832,1.56
+campaign,0,FtNSA,17,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.08
+campaign,0,FtNSA,18,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.09
+campaign,0,FtNSA,19,ok,0.599590,0.604372,0.594830,0.11
+campaign,0,CBNSA,0,ok,0.544782,0.555760,0.533896,0.27
+campaign,0,CBNSA,1,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.18
+campaign,0,CBNSA,2,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.15
+campaign,0,CBNSA,3,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.21
+campaign,0,CBNSA,4,ok,0.545986,0.535570,0.556504,0.21
+campaign,0,CBNSA,5,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.15
+campaign,0,CBNSA,6,ok,0.561612,0.552884,0.570230,0.39
+campaign,0,CBNSA,7,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.18
+campaign,0,CBNSA,8,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.17
+campaign,0,CBNSA,9,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.17
+campaign,0,CBNSA,10,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.16
+campaign,0,CBNSA,11,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.18
+campaign,0,CBNSA,12,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.17
+campaign,0,CBNSA,13,ok,0.498273,0.516858,0.478876,0.20
+campaign,0,CBNSA,14,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.17
+campaign,0,CBNSA,15,ok,0.553656,0.560494,0.546264,0.82
+campaign,0,CBNSA,16,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.17
+campaign,0,CBNSA,17,ok,0.497012,0.515128,0.478050,0.20
+campaign,0,CBNSA,18,ok,0.512889,0.507674,0.518474,0.38
+campaign,0,CBNSA,19,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.12
+campaign,0,HCRNSA,0,ok,0.601534,0.601824,0.601284,0.47
+campaign,0,HCRNSA,1,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.02
+campaign,0,HCRNSA,2,ok,0.442600,0.436722,0.448500,0.54
+campaign,0,HCRNSA,3,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.03
+campaign,0,HCRNSA,4,ok,0.527680,0.529570,0.526066,0.47
+campaign,0,HCRNSA,5,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.02
+campaign,0,HCRNSA,6,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.02
+campaign,0,HCRNSA,7,ok,0.645063,0.631446,0.658494,0.21
+campaign,0,HCRNSA,8,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.02
+campaign,0,HCRNSA,9,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.13
+campaign,0,HCRNSA,10,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.02
+campaign,0,HCRNSA,11,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.06
+campaign,0,HCRNSA,12,ok,0.605558,0.611504,0.599834,0.95
+campaign,0,HCRNSA,13,ok,0.632373,0.622338,0.642672,0.32
+campaign,0,HCRNSA,14,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.03
+campaign,0,HCRNSA,15,ok,0.601534,0.601824,0.601284,0.41
+campaign,0,HCRNSA,16,ok,0.691588,0.687426,0.694720,0.65
+campaign,0,HCRNSA,17,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.06
+campaign,0,HCRNSA,18,ok,0.685099,0.688162,0.681646,0.71
+campaign,0,HCRNSA,19,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.10
+campaign,0,PRR2NSA,0,ok,0.477375,0.490106,0.465108,0.17
+campaign,0,PRR2NSA,1,ok,0.434832,0.450030,0.419076,0.47
+campaign,0,PRR2NSA,2,ok,0.561457,0.559226,0.563682,1.05
+campaign,0,PRR2NSA,3,ok,0.417662,0.413968,0.421162,0.14
+campaign,0,PRR2NSA,4,ok,0.467267,0.477618,0.456764,0.22
+campaign,0,PRR2NSA,5,ok,0.383889,0.391088,0.376660,0.33
+campaign,0,PRR2NSA,6,ok,0.421848,0.412280,0.431208,0.96
+campaign,0,PRR2NSA,7,ok,0.381473,0.378286,0.384708,0.19
+campaign,0,PRR2NSA,8,ok,0.541820,0.532396,0.552462,0.20
+campaign,0,PRR2NSA,9,ok,0.577416,0.576138,0.578046,1.09
+campaign,0,PRR2NSA,10,ok,0.359518,0.358110,0.360898,0.40
+campaign,0,PRR2NSA,11,ok,0.451341,0.443296,0.459214,0.10
+campaign,0,PRR2NSA,12,ok,0.437402,0.425392,0.449522,1.15
+campaign,0,PRR2NSA,13,ok,0.546056,0.523838,0.568434,0.40
+campaign,0,PRR2NSA,14,ok,0.386425,0.380886,0.392828,0.17
+campaign,0,PRR2NSA,15,ok,0.439621,0.443986,0.435832,0.35
+campaign,0,PRR2NSA,16,ok,0.544955,0.540106,0.550348,0.09
+campaign,0,PRR2NSA,17,ok,0.507983,0.495128,0.521190,1.06
+campaign,0,PRR2NSA,18,ok,0.454609,0.442664,0.466516,0.18
+campaign,0,PRR2NSA,19,ok,0.575898,0.566638,0.585598,1.00
+campaign,0,CNSA,0,ok,0.538808,0.515008,0.562578,1.03
+campaign,0,CNSA,1,ok,0.659175,0.673796,0.644032,13.96
+campaign,0,CNSA,2,ok,0.476053,0.457116,0.495180,0.24
+campaign,0,CNSA,3,ok,0.714925,0.718454,0.711192,15.32
+campaign,0,CNSA,4,ok,0.533565,0.539812,0.527366,2.42
+campaign,0,CNSA,5,ok,0.609010,0.603188,0.615216,0.99
+campaign,0,CNSA,6,ok,0.565855,0.576760,0.553834,0.35
+campaign,0,CNSA,7,ok,0.530103,0.519332,0.540830,0.40
+campaign,0,CNSA,8,ok,0.599801,0.585448,0.613548,2.46
+campaign,0,CNSA,9,ok,0.633117,0.627596,0.638900,2.81
+campaign,0,CNSA,10,ok,0.474145,0.463884,0.484860,0.37
+campaign,0,CNSA,11,ok,0.602857,0.604844,0.600554,0.68
+campaign,0,CNSA,12,ok,0.577198,0.587476,0.566828,1.04
+campaign,0,CNSA,13,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.33
+campaign,0,CNSA,14,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.65
+campaign,0,CNSA,15,ok,0.705608,0.700098,0.711702,11.03
+campaign,0,CNSA,16,ok,0.536314,0.539566,0.533582,10.40
+campaign,0,CNSA,17,ok,0.550158,0.584420,0.517022,0.65
+campaign,0,CNSA,18,ok,0.442017,0.427458,0.456256,1.60
+campaign,0,CNSA,19,ok,0.576697,0.568912,0.583358,0.32
+campaign,0,DENSA,0,ok,0.558036,0.548420,0.567262,0.29
+campaign,0,DENSA,1,ok,0.587577,0.575068,0.599260,0.20
+campaign,0,DENSA,2,ok,0.549299,0.532240,0.567796,0.11
+campaign,0,DENSA,3,ok,0.471573,0.457220,0.485860,0.20
+campaign,0,DENSA,4,ok,0.587577,0.575068,0.599260,0.19
+campaign,0,DENSA,5,ok,0.506920,0.489358,0.524352,0.69
+campaign,0,DENSA,6,ok,0.510548,0.520516,0.500604,0.34
+campaign,0,DENSA,7,ok,0.610984,0.601164,0.620142,0.41
+campaign,0,DENSA,8,ok,0.542393,0.536040,0.548946,0.19
+campaign,0,DENSA,9,ok,0.532567,0.528970,0.536284,0.47
+campaign,0,DENSA,10,ok,0.540321,0.554930,0.526624,0.90
+campaign,0,DENSA,11,ok,0.529289,0.513556,0.544744,0.12
+campaign,0,DENSA,12,ok,0.520190,0.527160,0.513050,0.12
+campaign,0,DENSA,13,ok,0.540767,0.540254,0.541740,0.11
+campaign,0,DENSA,14,ok,0.521465,0.527814,0.514810,0.19
+campaign,0,DENSA,15,ok,0.556770,0.558756,0.555270,1.03
+campaign,0,DENSA,16,ok,0.525768,0.511750,0.540168,0.12
+campaign,0,DENSA,17,ok,0.520831,0.526972,0.514344,0.49
+campaign,0,DENSA,18,ok,0.598272,0.588114,0.608224,0.10
+campaign,0,DENSA,19,ok,0.539379,0.556440,0.521990,0.38
+campaign,0,AntigenNSA,0,ok,0.594502,0.603612,0.585590,0.19
+campaign,0,AntigenNSA,1,ok,0.628106,0.627570,0.628172,0.13
+campaign,0,AntigenNSA,2,ok,0.626950,0.643084,0.610818,0.24
+campaign,0,AntigenNSA,3,ok,0.628619,0.626392,0.630270,0.17
+campaign,0,AntigenNSA,4,ok,0.656208,0.654354,0.658088,1.09
+campaign,0,AntigenNSA,5,ok,0.603552,0.605568,0.602160,0.17
+campaign,0,AntigenNSA,6,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.08
+campaign,0,AntigenNSA,7,ok,0.610241,0.598658,0.621816,0.21
+campaign,0,AntigenNSA,8,ok,0.649316,0.647042,0.651492,0.95
+campaign,0,AntigenNSA,9,ok,0.600541,0.609302,0.591938,0.22
+campaign,0,AntigenNSA,10,ok,0.602985,0.606632,0.599364,0.31
+campaign,0,AntigenNSA,11,ok,0.576086,0.555554,0.596364,0.12
+campaign,0,AntigenNSA,12,ok,0.604893,0.612402,0.597556,0.19
+campaign,0,AntigenNSA,13,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.04
+campaign,0,AntigenNSA,14,ok,0.594502,0.603612,0.585590,0.21
+campaign,0,AntigenNSA,15,ok,0.634167,0.643682,0.624556,1.12
+campaign,0,AntigenNSA,16,ok,0.648388,0.658982,0.637732,1.06
+campaign,0,AntigenNSA,17,ok,0.666761,0.661690,0.671808,0.94
+campaign,0,AntigenNSA,18,ok,0.632672,0.634214,0.631368,0.38
+campaign,0,AntigenNSA,19,ok,0.643218,0.653552,0.632730,1.11
+campaign,0,OptimizedNSA,0,ok,0.590860,0.585858,0.595450,0.33
+campaign,0,OptimizedNSA,1,ok,0.669480,0.678732,0.660224,0.49
+campaign,0,OptimizedNSA,2,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.07
+campaign,0,OptimizedNSA,3,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.04
+campaign,0,OptimizedNSA,4,ok,0.631085,0.639410,0.623158,0.59
+campaign,0,OptimizedNSA,5,ok,0.536913,0.553290,0.519740,0.15
+campaign,0,OptimizedNSA,6,ok,0.620876,0.611768,0.629940,1.04
+campaign,0,OptimizedNSA,7,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.10
+campaign,0,OptimizedNSA,8,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.03
+campaign,0,OptimizedNSA,9,ok,0.648597,0.648046,0.648994,8.78
+campaign,0,OptimizedNSA,10,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.21
+campaign,0,OptimizedNSA,11,ok,0.635081,0.645630,0.624708,1.59
+campaign,0,OptimizedNSA,12,ok,0.629742,0.628166,0.631522,1.61
+campaign,0,OptimizedNSA,13,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.10
+campaign,0,OptimizedNSA,14,ok,0.629650,0.624138,0.635192,0.54
+campaign,0,OptimizedNSA,15,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.10
+campaign,0,OptimizedNSA,16,ok,0.610047,0.612224,0.608160,0.15
+campaign,0,OptimizedNSA,17,ok,0.641763,0.632648,0.650454,1.02
+campaign,0,OptimizedNSA,18,ok,0.608486,0.592924,0.623962,0.16
+campaign,0,OptimizedNSA,19,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.09
+campaign,0,EvoSeedRNSA,0,ok,0.585118,0.592924,0.577056,5.18
+campaign,0,EvoSeedRNSA,1,ok,0.562825,0.549194,0.576496,17.78
+campaign,0,EvoSeedRNSA,2,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,13.55
+campaign,0,EvoSeedRNSA,3,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,11.75
+campaign,0,EvoSeedRNSA,4,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,9.32
+campaign,0,EvoSeedRNSA,5,ok,0.538399,0.538732,0.538518,8.04
+campaign,0,EvoSeedRNSA,6,ok,0.643511,0.633556,0.654016,1.19
+campaign,0,EvoSeedRNSA,7,ok,0.594043,0.583642,0.604186,2.98
+campaign,0,EvoSeedRNSA,8,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,1.02
+campaign,0,EvoSeedRNSA,9,ok,0.645027,0.639294,0.651784,13.78
+campaign,0,EvoSeedRNSA,10,ok,0.654024,0.645914,0.662530,1.25
+campaign,0,EvoSeedRNSA,11,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,17.44
+campaign,0,EvoSeedRNSA,12,ok,0.542314,0.547388,0.537160,2.03
+campaign,0,EvoSeedRNSA,13,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,1.73
+campaign,0,EvoSeedRNSA,14,ok,0.605320,0.610566,0.599498,6.66
+campaign,0,EvoSeedRNSA,15,ok,0.573995,0.570728,0.577106,8.36
+campaign,0,EvoSeedRNSA,16,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,3.36
+campaign,0,EvoSeedRNSA,17,ok,0.635916,0.623306,0.648642,12.99
+campaign,0,EvoSeedRNSA,18,ok,0.641945,0.648098,0.636034,1.24
+campaign,0,EvoSeedRNSA,19,ok,0.585089,0.591226,0.578948,1.78
+campaign,0,NSADE,0,ok,0.624387,0.634204,0.614512,0.42
+campaign,0,NSADE,1,ok,0.642996,0.653538,0.632800,0.53
+campaign,0,NSADE,2,ok,0.629566,0.622274,0.637000,0.20
+campaign,0,NSADE,3,ok,0.569238,0.573514,0.564858,0.17
+campaign,0,NSADE,4,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.48
+campaign,0,NSADE,5,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.28
+campaign,0,NSADE,6,ok,0.612197,0.621730,0.603290,1.07
+campaign,0,NSADE,7,ok,0.580193,0.572438,0.587946,0.55
+campaign,0,NSADE,8,ok,0.639293,0.632396,0.646102,0.67
+campaign,0,NSADE,9,ok,0.652604,0.661514,0.643704,0.59
+campaign,0,NSADE,10,ok,0.563468,0.560118,0.566426,0.29
+campaign,0,NSADE,11,ok,0.639144,0.635950,0.642084,0.69
+campaign,0,NSADE,12,ok,0.681590,0.676654,0.687528,1.00
+campaign,0,NSADE,13,ok,0.610766,0.616992,0.604840,0.66
+campaign,0,NSADE,14,ok,0.620277,0.627956,0.612488,0.63
+campaign,0,NSADE,15,ok,0.553013,0.539878,0.566186,0.14
+campaign,0,NSADE,16,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.34
+campaign,0,NSADE,17,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,1.07
+campaign,0,NSADE,18,ok,0.652077,0.653304,0.650794,0.63
+campaign,0,NSADE,19,ok,0.660014,0.665158,0.654392,0.34
+campaign,0,NSAPSO,0,ok,0.644122,0.629348,0.659038,0.25
+campaign,0,NSAPSO,1,ok,0.620128,0.617212,0.623048,0.29
+campaign,0,NSAPSO,2,ok,0.660703,0.657286,0.664090,0.89
+campaign,0,NSAPSO,3,ok,0.632296,0.640934,0.623386,0.38
+campaign,0,NSAPSO,4,ok,0.628945,0.634602,0.623562,0.38
+campaign,0,NSAPSO,5,ok,0.637649,0.646568,0.628714,0.78
+campaign,0,NSAPSO,6,ok,0.659329,0.669274,0.649588,0.33
+campaign,0,NSAPSO,7,ok,0.662738,0.641814,0.683648,0.42
+campaign,0,NSAPSO,8,ok,0.559380,0.554284,0.564292,0.79
+campaign,0,NSAPSO,9,ok,0.665714,0.668852,0.662384,1.22
+campaign,0,NSAPSO,10,ok,0.659425,0.655170,0.663258,0.39
+campaign,0,NSAPSO,11,ok,0.626739,0.611640,0.642162,0.19
+campaign,0,NSAPSO,12,ok,0.658350,0.650170,0.665100,0.91
+campaign,0,NSAPSO,13,ok,0.638644,0.645260,0.632306,0.40
+campaign,0,NSAPSO,14,ok,0.657724,0.658762,0.657092,0.88
+campaign,0,NSAPSO,15,ok,0.664824,0.646600,0.683246,0.39
+campaign,0,NSAPSO,16,ok,0.629626,0.619310,0.639938,0.13
+campaign,0,NSAPSO,17,ok,0.607773,0.595242,0.620374,0.14
+campaign,0,NSAPSO,18,ok,0.622864,0.620624,0.625204,0.17
+campaign,0,NSAPSO,19,ok,0.668219,0.671000,0.665466,0.50
+campaign,0,GANSA,0,ok,0.613212,0.625556,0.600582,0.36
+campaign,0,GANSA,1,ok,0.647519,0.649788,0.645344,2.42
+campaign,0,GANSA,2,ok,0.651627,0.642554,0.660850,0.34
+campaign,0,GANSA,3,ok,0.605824,0.598258,0.613482,0.29
+campaign,0,GANSA,4,ok,0.635766,0.648178,0.623696,0.24
+campaign,0,GANSA,5,ok,0.593992,0.581356,0.606238,0.15
+campaign,0,GANSA,6,ok,0.643719,0.645434,0.641886,0.15
+campaign,0,GANSA,7,ok,0.544207,0.542144,0.546166,0.78
+campaign,0,GANSA,8,ok,0.498611,0.504836,0.492014,0.21
+campaign,0,GANSA,9,ok,0.578578,0.588104,0.569044,0.13
+campaign,0,GANSA,10,ok,0.639521,0.641334,0.637432,0.34
+campaign,0,GANSA,11,ok,0.646364,0.651000,0.641906,1.22
+campaign,0,GANSA,12,ok,0.566728,0.561078,0.572224,0.17
+campaign,0,GANSA,13,ok,0.675868,0.687448,0.663476,0.47
+campaign,0,GANSA,14,ok,0.632543,0.620506,0.644520,0.11
+campaign,0,GANSA,15,ok,0.603604,0.616710,0.590680,0.10
+campaign,0,GANSA,16,ok,0.665493,0.672766,0.658100,0.96
+campaign,0,GANSA,17,ok,0.610548,0.628544,0.592112,0.25
+campaign,0,GANSA,18,ok,0.620001,0.605748,0.634398,0.28
+campaign,0,GANSA,19,ok,0.613660,0.601020,0.627166,0.17
+campaign,0,ClonalNSA,0,ok,0.655896,0.647274,0.663596,0.91
+campaign,0,ClonalNSA,1,ok,0.630475,0.635736,0.624890,5.81
+campaign,0,ClonalNSA,2,ok,0.673733,0.660926,0.686772,0.67
+campaign,0,ClonalNSA,3,ok,0.649860,0.647754,0.652016,0.52
+campaign,0,ClonalNSA,4,ok,0.617348,0.622526,0.611400,0.38
+campaign,0,ClonalNSA,5,ok,0.647385,0.654550,0.640580,0.34
+campaign,0,ClonalNSA,6,ok,0.603142,0.589582,0.616340,0.11
+campaign,0,ClonalNSA,7,ok,0.641903,0.639080,0.645000,0.46
+campaign,0,ClonalNSA,8,ok,0.672613,0.667672,0.676470,2.14
+campaign,0,ClonalNSA,9,ok,0.607489,0.596470,0.618602,1.87
+campaign,0,ClonalNSA,10,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.56
+campaign,0,ClonalNSA,11,ok,0.654937,0.665208,0.644466,0.69
+campaign,0,ClonalNSA,12,ok,0.645190,0.646880,0.643998,0.42
+campaign,0,ClonalNSA,13,ok,0.698518,0.692758,0.704300,3.68
+campaign,0,ClonalNSA,14,ok,0.688616,0.680096,0.696868,3.00
+campaign,0,ClonalNSA,15,ok,0.639220,0.628672,0.649830,7.20
+campaign,0,ClonalNSA,16,ok,0.653573,0.662620,0.644030,3.47
+campaign,0,ClonalNSA,17,ok,0.653303,0.657656,0.648390,0.21
+campaign,0,ClonalNSA,18,ok,0.649072,0.649118,0.649456,0.36
+campaign,0,ClonalNSA,19,ok,0.699525,0.693522,0.705142,2.73
+campaign,0,IORNSA,0,ok,0.492799,0.499514,0.485818,0.10
+campaign,0,IORNSA,1,ok,0.465761,0.468166,0.463516,0.06
+campaign,0,IORNSA,2,ok,0.402676,0.399462,0.405184,0.07
+campaign,0,IORNSA,3,ok,0.428266,0.431472,0.424908,0.08
+campaign,0,IORNSA,4,ok,0.462626,0.484490,0.441270,0.08
+campaign,0,IORNSA,5,ok,0.459030,0.450132,0.467700,0.31
+campaign,0,IORNSA,6,ok,0.489063,0.495170,0.483030,0.08
+campaign,0,IORNSA,7,ok,0.485268,0.481858,0.488136,0.08
+campaign,0,IORNSA,8,ok,0.517436,0.523052,0.511818,0.07
+campaign,0,IORNSA,9,ok,0.457825,0.470542,0.444866,0.05
+campaign,0,IORNSA,10,ok,0.452686,0.461744,0.443874,0.16
+campaign,0,IORNSA,11,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.05
+campaign,0,IORNSA,12,ok,0.379904,0.384140,0.375104,0.05
+campaign,0,IORNSA,13,ok,0.584133,0.576450,0.591922,0.06
+campaign,0,IORNSA,14,ok,0.509200,0.493854,0.524824,0.09
+campaign,0,IORNSA,15,ok,0.475697,0.470352,0.481124,0.15
+campaign,0,IORNSA,16,ok,0.473796,0.442232,0.505888,0.06
+campaign,0,IORNSA,17,ok,0.595186,0.578360,0.610890,0.35
+campaign,0,IORNSA,18,ok,0.491686,0.495740,0.487686,0.38
+campaign,0,IORNSA,19,ok,0.516755,0.513862,0.520340,0.05
+campaign,0,ODNSA,0,ok,0.629249,0.642088,0.615874,0.18
+campaign,0,ODNSA,1,ok,0.627416,0.639916,0.614340,0.15
+campaign,0,ODNSA,2,ok,0.554035,0.551066,0.557048,0.22
+campaign,0,ODNSA,3,ok,0.628588,0.615920,0.641450,0.07
+campaign,0,ODNSA,4,ok,0.643466,0.636084,0.651658,0.09
+campaign,0,ODNSA,5,ok,0.664677,0.663356,0.666026,0.28
+campaign,0,ODNSA,6,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.37
+campaign,0,ODNSA,7,ok,0.686160,0.678158,0.694310,0.79
+campaign,0,ODNSA,8,ok,0.649852,0.658636,0.640624,0.16
+campaign,0,ODNSA,9,ok,0.599716,0.599120,0.599956,0.44
+campaign,0,ODNSA,10,ok,0.647871,0.650200,0.645082,0.11
+campaign,0,ODNSA,11,ok,0.612002,0.614060,0.610194,0.17
+campaign,0,ODNSA,12,ok,0.629249,0.642088,0.615874,0.12
+campaign,0,ODNSA,13,ok,0.653560,0.645814,0.661282,0.10
+campaign,0,ODNSA,14,ok,0.585621,0.594396,0.577128,0.17
+campaign,0,ODNSA,15,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.34
+campaign,0,ODNSA,16,ok,0.619938,0.599778,0.639542,0.12
+campaign,0,ODNSA,17,ok,0.641276,0.633556,0.649074,0.39
+campaign,0,ODNSA,18,ok,0.660966,0.655738,0.666028,0.08
+campaign,0,ODNSA,19,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.33
+campaign,0,ChaoticNSA,0,ok,0.419949,0.430942,0.408816,0.10
+campaign,0,ChaoticNSA,1,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.05
+campaign,0,ChaoticNSA,2,ok,0.449399,0.447728,0.451152,0.08
+campaign,0,ChaoticNSA,3,ok,0.413425,0.411778,0.415390,0.10
+campaign,0,ChaoticNSA,4,ok,0.552218,0.542000,0.562592,0.11
+campaign,0,ChaoticNSA,5,ok,0.323949,0.327798,0.320424,0.06
+campaign,0,ChaoticNSA,6,ok,0.439797,0.462978,0.415840,0.12
+campaign,0,ChaoticNSA,7,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.15
+campaign,0,ChaoticNSA,8,ok,0.510193,0.513646,0.506894,0.11
+campaign,0,ChaoticNSA,9,ok,0.567633,0.575288,0.560248,0.25
+campaign,0,ChaoticNSA,10,ok,0.325492,0.329252,0.322370,0.08
+campaign,0,ChaoticNSA,11,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.04
+campaign,0,ChaoticNSA,12,ok,0.499112,0.493296,0.504794,0.07
+campaign,0,ChaoticNSA,13,ok,0.618791,0.625902,0.611190,0.13
+campaign,0,ChaoticNSA,14,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.04
+campaign,0,ChaoticNSA,15,ok,0.330685,0.333526,0.328084,0.05
+campaign,0,ChaoticNSA,16,ok,0.486248,0.498956,0.473728,0.10
+campaign,0,ChaoticNSA,17,ok,0.514954,0.508888,0.520716,0.09
+campaign,0,ChaoticNSA,18,ok,0.472237,0.462722,0.481632,0.74
+campaign,0,ChaoticNSA,19,ok,0.390690,0.381336,0.399316,0.18
+campaign,0,HNSAIDSA,0,ok,0.631170,0.647190,0.615178,0.11
+campaign,0,HNSAIDSA,1,ok,0.677668,0.671997,0.684128,0.63
+campaign,0,HNSAIDSA,2,ok,0.624789,0.628154,0.621486,0.74
+campaign,0,HNSAIDSA,3,ok,0.678252,0.674252,0.682548,1.13
+campaign,0,HNSAIDSA,4,ok,0.677117,0.671275,0.683718,0.56
+campaign,0,HNSAIDSA,5,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.03
+campaign,0,HNSAIDSA,6,ok,0.630772,0.638556,0.622538,0.06
+campaign,0,HNSAIDSA,7,ok,0.633298,0.622664,0.643714,0.25
+campaign,0,HNSAIDSA,8,ok,0.702257,0.698070,0.706248,1.28
+campaign,0,HNSAIDSA,9,ok,0.677859,0.673605,0.682462,0.85
+campaign,0,HNSAIDSA,10,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.05
+campaign,0,HNSAIDSA,11,ok,0.636558,0.622708,0.650116,0.08
+campaign,0,HNSAIDSA,12,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.05
+campaign,0,HNSAIDSA,13,ok,0.692521,0.686812,0.698024,0.98
+campaign,0,HNSAIDSA,14,ok,0.631225,0.643608,0.618774,0.21
+campaign,0,HNSAIDSA,15,ok,0.685310,0.685548,0.685358,1.00
+campaign,0,HNSAIDSA,16,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.06
+campaign,0,HNSAIDSA,17,ok,0.677198,0.669148,0.685890,1.16
+campaign,0,HNSAIDSA,18,ok,0.706356,0.708500,0.704056,1.00
+campaign,0,HNSAIDSA,19,ok,0.634164,0.621842,0.646282,0.08
+campaign,0,NSAII,0,ok,0.669670,0.675566,0.663470,0.11
+campaign,0,NSAII,1,ok,0.699744,0.690614,0.708934,1.13
+campaign,0,NSAII,2,ok,0.711070,0.704294,0.718362,1.08
+campaign,0,NSAII,3,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.09
+campaign,0,NSAII,4,ok,0.692712,0.686121,0.699447,0.84
+campaign,0,NSAII,5,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.07
+campaign,0,NSAII,6,ok,0.681372,0.668648,0.693794,0.82
+campaign,0,NSAII,7,ok,0.631563,0.619634,0.643406,0.16
+campaign,0,NSAII,8,ok,0.653071,0.655434,0.650664,0.17
+campaign,0,NSAII,9,ok,0.671404,0.662238,0.680876,0.82
+campaign,0,NSAII,10,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.10
+campaign,0,NSAII,11,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.11
+campaign,0,NSAII,12,ok,0.630123,0.618372,0.641526,0.04
+campaign,0,NSAII,13,ok,0.631875,0.618060,0.645354,0.09
+campaign,0,NSAII,14,ok,0.626383,0.612572,0.640106,0.08
+campaign,0,NSAII,15,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.07
+campaign,0,NSAII,16,ok,0.630628,0.618230,0.643076,0.06
+campaign,0,NSAII,17,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.07
+campaign,0,NSAII,18,ok,0.706929,0.700158,0.713780,1.32
+campaign,0,NSAII,19,ok,0.642777,0.636544,0.649026,0.10
+campaign,0,NSNAD,0,ok,0.613895,0.611766,0.616090,0.10
+campaign,0,NSNAD,1,ok,0.615611,0.609816,0.621731,0.08
+campaign,0,NSNAD,2,ok,0.645050,0.649602,0.640556,0.03
+campaign,0,NSNAD,3,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.07
+campaign,0,NSNAD,4,ok,0.632163,0.642024,0.622604,0.15
+campaign,0,NSNAD,5,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.05
+campaign,0,NSNAD,6,ok,0.602285,0.608956,0.595899,0.06
+campaign,0,NSNAD,7,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.05
+campaign,0,NSNAD,8,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.07
+campaign,0,NSNAD,9,ok,0.634184,0.635614,0.632776,0.26
+campaign,0,NSNAD,10,ok,0.623440,0.626932,0.619672,0.07
+campaign,0,NSNAD,11,ok,0.637255,0.629178,0.645278,0.04
+campaign,0,NSNAD,12,ok,0.620986,0.623298,0.619235,0.03
+campaign,0,NSNAD,13,ok,0.628588,0.615920,0.641450,0.04
+campaign,0,NSNAD,14,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.03
+campaign,0,NSNAD,15,ok,0.629966,0.640926,0.618874,0.16
+campaign,0,NSNAD,16,ok,0.575969,0.566416,0.585366,0.06
+campaign,0,NSNAD,17,ok,0.638014,0.639364,0.637246,0.09
+campaign,0,NSNAD,18,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.03
+campaign,0,NSNAD,19,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.06
+campaign,0,OALFBNSA,0,ok,0.505495,0.503495,0.507495,0.23
+campaign,0,OALFBNSA,1,ok,0.405745,0.405259,0.406232,0.34
+campaign,0,OALFBNSA,2,ok,0.671850,0.669159,0.674730,37.63
+campaign,0,OALFBNSA,3,ok,0.670516,0.667417,0.673779,36.76
+campaign,0,OALFBNSA,4,ok,0.505495,0.503495,0.507495,0.17
+campaign,0,OALFBNSA,5,ok,0.405745,0.405259,0.406232,0.18
+campaign,0,OALFBNSA,6,ok,0.673174,0.671163,0.675282,18.20
+campaign,0,OALFBNSA,7,ok,0.405745,0.405259,0.406232,0.21
+campaign,0,OALFBNSA,8,ok,0.505495,0.503495,0.507495,0.19
+campaign,0,OALFBNSA,9,ok,0.405745,0.405259,0.406232,0.17
+campaign,0,OALFBNSA,10,ok,0.505495,0.503495,0.507495,0.16
+campaign,0,OALFBNSA,11,ok,0.405745,0.405259,0.406232,0.19
+campaign,0,OALFBNSA,12,ok,0.670516,0.667417,0.673779,37.79
+campaign,0,OALFBNSA,13,ok,0.505495,0.503495,0.507495,0.21
+campaign,0,OALFBNSA,14,ok,0.505494,0.503495,0.507495,0.17
+campaign,0,OALFBNSA,15,ok,0.505495,0.503495,0.507495,0.22
+campaign,0,OALFBNSA,16,ok,0.505495,0.503495,0.507495,0.16
+campaign,0,OALFBNSA,17,ok,0.505495,0.503495,0.507495,0.17
+campaign,0,OALFBNSA,18,ok,0.405745,0.405259,0.406232,0.21
+campaign,0,OALFBNSA,19,ok,0.505495,0.503495,0.507495,0.15
+campaign,0,OALIDetector,0,ok,0.723431,0.721717,0.725348,1.06
+campaign,0,OALIDetector,1,ok,0.725078,0.722589,0.727778,1.09
+campaign,0,OALIDetector,2,ok,0.504715,0.486510,0.522848,0.02
+campaign,0,OALIDetector,3,ok,0.724004,0.722747,0.725468,0.99
+campaign,0,OALIDetector,4,ok,0.723360,0.721583,0.725348,1.10
+campaign,0,OALIDetector,5,ok,0.504715,0.486510,0.522848,0.04
+campaign,0,OALIDetector,6,ok,0.723297,0.721583,0.725206,1.06
+campaign,0,OALIDetector,7,ok,0.724221,0.721881,0.726806,0.97
+campaign,0,OALIDetector,8,ok,0.725593,0.723413,0.728032,1.06
+campaign,0,OALIDetector,9,ok,0.724004,0.722747,0.725468,1.05
+campaign,0,OALIDetector,10,ok,0.724204,0.721535,0.727108,0.93
+campaign,0,OALIDetector,11,ok,0.511337,0.488618,0.533712,0.04
+campaign,0,OALIDetector,12,ok,0.699031,0.694493,0.703212,0.43
+campaign,0,OALIDetector,13,ok,0.698944,0.694321,0.703212,0.47
+campaign,0,OALIDetector,14,ok,0.504715,0.486510,0.522848,0.04
+campaign,0,OALIDetector,15,ok,0.621599,0.609882,0.633178,0.03
+campaign,0,OALIDetector,16,ok,0.723159,0.721231,0.725306,1.03
+campaign,0,OALIDetector,17,ok,0.725313,0.723321,0.727636,1.24
+campaign,0,OALIDetector,18,ok,0.723543,0.721897,0.725408,1.05
+campaign,0,OALIDetector,19,ok,0.621561,0.609810,0.633178,0.03
+campaign,0,NSSAC,0,ok,0.629249,0.642088,0.615874,0.06
+campaign,0,NSSAC,1,ok,0.650179,0.652312,0.647918,0.10
+campaign,0,NSSAC,2,ok,0.618525,0.611150,0.625588,0.03
+campaign,0,NSSAC,3,ok,0.614148,0.606504,0.621576,0.04
+campaign,0,NSSAC,4,ok,0.652041,0.654190,0.649682,0.14
+campaign,0,NSSAC,5,ok,0.661003,0.662030,0.660014,0.10
+campaign,0,NSSAC,6,ok,0.643919,0.646682,0.640688,0.13
+campaign,0,NSSAC,7,ok,0.658079,0.656402,0.659510,0.05
+campaign,0,NSSAC,8,ok,0.643919,0.646682,0.640688,0.13
+campaign,0,NSSAC,9,ok,0.575969,0.566416,0.585366,0.03
+campaign,0,NSSAC,10,ok,0.650536,0.642960,0.658202,0.04
+campaign,0,NSSAC,11,ok,0.628588,0.615920,0.641450,0.04
+campaign,0,NSSAC,12,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.04
+campaign,0,NSSAC,13,ok,0.632973,0.620542,0.645510,0.06
+campaign,0,NSSAC,14,ok,0.659060,0.660148,0.657976,0.13
+campaign,0,NSSAC,15,ok,0.637255,0.629178,0.645278,0.04
+campaign,0,NSSAC,16,ok,0.623684,0.610790,0.636872,0.04
+campaign,0,NSSAC,17,ok,0.624374,0.608560,0.640350,0.05
+campaign,0,NSSAC,18,ok,0.543645,0.529910,0.556830,0.06
+campaign,0,NSSAC,19,ok,0.628588,0.615920,0.641450,0.03
+campaign,0,MNSA,0,ok,0.679364,0.668990,0.690088,0.33
+campaign,0,MNSA,1,ok,0.649564,0.652018,0.646880,0.13
+campaign,0,MNSA,2,ok,0.643477,0.649874,0.636980,0.19
+campaign,0,MNSA,3,ok,0.688747,0.691988,0.685416,2.05
+campaign,0,MNSA,4,ok,0.609994,0.594964,0.624820,0.16
+campaign,0,MNSA,5,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.11
+campaign,0,MNSA,6,ok,0.685856,0.672348,0.699980,0.57
+campaign,0,MNSA,7,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.07
+campaign,0,MNSA,8,ok,0.707830,0.700232,0.715186,1.73
+campaign,0,MNSA,9,ok,0.695546,0.680864,0.710672,0.55
+campaign,0,MNSA,10,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.04
+campaign,0,MNSA,11,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.09
+campaign,0,MNSA,12,ok,0.603062,0.598566,0.607632,0.33
+campaign,0,MNSA,13,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.05
+campaign,0,MNSA,14,ok,0.637339,0.635014,0.639326,0.11
+campaign,0,MNSA,15,ok,0.686148,0.675474,0.697008,0.30
+campaign,0,MNSA,16,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.10
+campaign,0,MNSA,17,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.07
+campaign,0,MNSA,18,ok,0.682090,0.676930,0.687566,2.19
+campaign,0,MNSA,19,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.29
+campaign,0,MultiShapeNSA,0,ok,0.493072,0.496203,0.489842,21.30
+campaign,0,MultiShapeNSA,1,ok,0.622167,0.625650,0.618818,19.20
+campaign,0,MultiShapeNSA,2,error: ValueError: No detector survived negative selection. Reduce self_radius or increase max_cand,,,,0.02
+campaign,0,MultiShapeNSA,3,ok,0.472036,0.463109,0.480953,17.97
+campaign,0,MultiShapeNSA,4,ok,0.536137,0.548948,0.523248,40.17
+campaign,0,MultiShapeNSA,5,ok,0.550036,0.545862,0.554092,21.04
+campaign,0,MultiShapeNSA,6,error: ValueError: No detector survived negative selection. Reduce self_radius or increase max_cand,,,,0.03
+campaign,0,MultiShapeNSA,7,error: ValueError: No detector survived negative selection. Reduce self_radius or increase max_cand,,,,0.04
+campaign,0,MultiShapeNSA,8,ok,0.623996,0.640434,0.607832,0.13
+campaign,0,MultiShapeNSA,9,error: ValueError: No detector survived negative selection. Reduce self_radius or increase max_cand,,,,0.09
+campaign,0,MultiShapeNSA,10,ok,0.521792,0.528238,0.515446,39.92
+campaign,0,MultiShapeNSA,11,ok,0.690218,0.694946,0.685376,0.33
+campaign,0,MultiShapeNSA,12,ok,0.654436,0.666304,0.642754,1.15
+campaign,0,MultiShapeNSA,13,ok,0.504725,0.514720,0.494844,18.71
+campaign,0,MultiShapeNSA,14,ok,0.501250,0.500500,0.502000,16.23
+campaign,0,MultiShapeNSA,15,ok,0.642174,0.644558,0.640082,0.16
+campaign,0,MultiShapeNSA,16,ok,0.631489,0.635280,0.627608,0.43
+campaign,0,MultiShapeNSA,17,ok,0.685102,0.681304,0.689100,0.28
+campaign,0,MultiShapeNSA,18,ok,0.512122,0.510760,0.513912,0.08
+campaign,0,MultiShapeNSA,19,ok,0.644158,0.642746,0.646132,0.19
+campaign,0,FuzzyNSA,0,ok,0.420405,0.414569,0.426275,0.13
+campaign,0,FuzzyNSA,1,ok,0.536420,0.534406,0.538424,0.16
+campaign,0,FuzzyNSA,2,ok,0.460671,0.470323,0.451095,0.11
+campaign,0,FuzzyNSA,3,ok,0.585443,0.584790,0.586250,0.04
+campaign,0,FuzzyNSA,4,ok,0.594353,0.590730,0.597996,0.50
+campaign,0,FuzzyNSA,5,ok,0.507674,0.501272,0.514067,0.13
+campaign,0,FuzzyNSA,6,ok,0.553435,0.550182,0.556650,0.04
+campaign,0,FuzzyNSA,7,ok,0.579707,0.572807,0.586346,0.05
+campaign,0,FuzzyNSA,8,ok,0.498924,0.496384,0.501469,0.13
+campaign,0,FuzzyNSA,9,ok,0.526951,0.528941,0.524959,0.14
+campaign,0,FuzzyNSA,10,ok,0.563000,0.563948,0.561987,0.28
+campaign,0,FuzzyNSA,11,ok,0.564891,0.577114,0.552685,0.58
+campaign,0,FuzzyNSA,12,ok,0.512081,0.507881,0.516255,0.12
+campaign,0,FuzzyNSA,13,ok,0.422345,0.423973,0.420592,0.05
+campaign,0,FuzzyNSA,14,ok,0.506000,0.504998,0.507004,0.38
+campaign,0,FuzzyNSA,15,ok,0.503501,0.501985,0.505016,0.14
+campaign,0,FuzzyNSA,16,ok,0.592288,0.592929,0.591609,0.16
+campaign,0,FuzzyNSA,17,ok,0.448559,0.447133,0.449909,0.41
+campaign,0,FuzzyNSA,18,ok,0.439009,0.445720,0.432323,0.08
+campaign,0,FuzzyNSA,19,ok,0.499750,0.499500,0.500000,0.07

@@ -1,0 +1,927 @@
+dataset,seed,model,config,status,roc_auc,roc_auc_half1,roc_auc_half2,seconds
+optdigits,1,1-NN,0,ok,0.997690,0.996453,0.998853,0.02
+optdigits,1,1-NN,1,ok,0.997690,0.996453,0.998853,0.01
+optdigits,1,1-NN,2,ok,0.997980,0.996600,0.999293,0.04
+optdigits,1,1-NN,3,ok,0.997353,0.995787,0.998960,0.02
+optdigits,1,1-NN,4,ok,0.997367,0.995733,0.999200,0.01
+optdigits,1,1-NN,5,ok,0.994110,0.991680,0.996467,0.02
+optdigits,1,1-NN,6,ok,0.991553,0.989093,0.993680,0.09
+optdigits,1,1-NN,7,ok,0.995317,0.993200,0.997453,0.02
+optdigits,1,1-NN,8,ok,0.997893,0.996440,0.999347,0.03
+optdigits,1,1-NN,9,ok,0.997540,0.996080,0.999120,0.04
+optdigits,1,1-NN,10,ok,0.996117,0.994067,0.998227,0.03
+optdigits,1,1-NN,11,ok,0.990022,0.987587,0.992220,0.08
+optdigits,1,1-NN,12,ok,0.976463,0.975880,0.976867,0.06
+optdigits,1,1-NN,13,ok,0.996613,0.994853,0.998467,0.02
+optdigits,1,LOF,0,ok,0.996387,0.994707,0.997987,0.05
+optdigits,1,LOF,1,ok,0.995693,0.993427,0.997787,0.09
+optdigits,1,LOF,2,ok,0.994967,0.992600,0.997173,0.12
+optdigits,1,LOF,3,ok,0.994627,0.993107,0.996200,0.78
+optdigits,1,LOF,4,ok,0.992647,0.990280,0.994853,0.78
+optdigits,1,LOF,5,ok,0.996533,0.994187,0.998573,0.05
+optdigits,1,LOF,6,ok,0.994110,0.991120,0.997000,0.65
+optdigits,1,LOF,7,ok,0.996463,0.994440,0.998440,0.05
+optdigits,1,LOF,8,ok,0.994283,0.993053,0.995467,0.75
+optdigits,1,LOF,9,ok,0.990147,0.988040,0.992320,0.19
+optdigits,1,LOF,10,ok,0.993640,0.991267,0.995920,0.79
+optdigits,1,LOF,11,ok,0.988443,0.986427,0.990413,0.93
+optdigits,1,IsolationForest,0,ok,0.866637,0.876360,0.857987,0.10
+optdigits,1,IsolationForest,1,ok,0.814540,0.826600,0.803093,0.24
+optdigits,1,IsolationForest,2,ok,0.881113,0.888067,0.874227,0.35
+optdigits,1,IsolationForest,3,ok,0.795463,0.802547,0.788733,0.32
+optdigits,1,IsolationForest,4,ok,0.853517,0.861720,0.845000,0.17
+optdigits,1,IsolationForest,5,ok,0.765923,0.779827,0.752987,0.59
+optdigits,1,IsolationForest,6,ok,0.826023,0.828307,0.823453,0.08
+optdigits,1,IsolationForest,7,ok,0.815547,0.826333,0.805493,0.64
+optdigits,1,IsolationForest,8,ok,0.862583,0.876387,0.848413,0.08
+optdigits,1,IsolationForest,9,ok,0.820037,0.827453,0.812440,0.09
+optdigits,1,IsolationForest,10,ok,0.881010,0.888773,0.872613,0.66
+optdigits,1,IsolationForest,11,ok,0.831230,0.840827,0.822787,0.27
+optdigits,1,IsolationForest,12,ok,0.812980,0.819547,0.806840,0.29
+optdigits,1,IsolationForest,13,ok,0.790923,0.797080,0.784853,0.13
+optdigits,1,IsolationForest,14,ok,0.858557,0.864667,0.852960,0.73
+optdigits,1,IsolationForest,15,ok,0.788417,0.780573,0.796667,0.09
+optdigits,1,IsolationForest,16,ok,0.834840,0.836347,0.832973,0.09
+optdigits,1,IsolationForest,17,ok,0.874547,0.879987,0.868960,0.26
+optdigits,1,IsolationForest,18,ok,0.820500,0.827147,0.814387,0.09
+optdigits,1,IsolationForest,19,ok,0.815313,0.822613,0.808040,0.63
+optdigits,1,OneClassSVM,0,ok,0.696007,0.681547,0.710000,0.48
+optdigits,1,OneClassSVM,1,ok,0.592707,0.568373,0.615613,0.48
+optdigits,1,OneClassSVM,2,ok,0.997455,0.996273,0.998600,0.85
+optdigits,1,OneClassSVM,3,ok,0.598790,0.569667,0.626320,0.17
+optdigits,1,OneClassSVM,4,ok,0.568357,0.534827,0.600973,0.06
+optdigits,1,OneClassSVM,5,ok,0.676817,0.648280,0.705400,0.12
+optdigits,1,OneClassSVM,6,ok,0.590510,0.560733,0.618760,0.22
+optdigits,1,OneClassSVM,7,ok,0.997818,0.996600,0.998987,0.90
+optdigits,1,OneClassSVM,8,ok,0.886213,0.869173,0.902680,0.16
+optdigits,1,OneClassSVM,9,ok,0.997818,0.996600,0.998987,0.89
+optdigits,1,OneClassSVM,10,ok,0.997450,0.996280,0.998587,0.89
+optdigits,1,OneClassSVM,11,ok,0.881757,0.867720,0.895693,0.23
+optdigits,1,OneClassSVM,12,ok,0.994513,0.991627,0.997120,0.68
+optdigits,1,OneClassSVM,13,ok,0.577790,0.545547,0.608573,0.14
+optdigits,1,OneClassSVM,14,ok,0.882167,0.860867,0.902467,0.09
+optdigits,1,OneClassSVM,15,ok,0.876723,0.869920,0.883507,0.51
+optdigits,1,OneClassSVM,16,ok,0.600857,0.576840,0.623520,0.48
+optdigits,1,OneClassSVM,17,ok,0.583290,0.549240,0.615853,0.06
+optdigits,1,OneClassSVM,18,ok,0.997815,0.996587,0.998987,0.87
+optdigits,1,OneClassSVM,19,ok,0.994517,0.991640,0.997120,0.60
+optdigits,1,BinaryNSA,0,ok,0.202262,0.191920,0.211993,0.30
+optdigits,1,BinaryNSA,1,ok,0.499500,0.499000,0.500000,0.18
+optdigits,1,BinaryNSA,2,ok,0.504360,0.521253,0.487387,0.77
+optdigits,1,BinaryNSA,3,ok,0.603873,0.595967,0.611380,1.21
+optdigits,1,BinaryNSA,4,ok,0.563680,0.606073,0.521127,5.98
+optdigits,1,BinaryNSA,5,ok,0.499250,0.499000,0.499500,0.12
+optdigits,1,BinaryNSA,6,ok,0.457577,0.445273,0.469813,0.64
+optdigits,1,BinaryNSA,7,ok,0.499250,0.499000,0.499500,0.15
+optdigits,1,BinaryNSA,8,ok,0.437518,0.430427,0.445167,0.25
+optdigits,1,BinaryNSA,9,ok,0.499250,0.499000,0.499500,0.36
+optdigits,1,BinaryNSA,10,ok,0.573955,0.584507,0.563313,0.18
+optdigits,1,BinaryNSA,11,ok,0.499250,0.499000,0.499500,0.19
+optdigits,1,BinaryNSA,12,ok,0.729655,0.754960,0.702793,2.76
+optdigits,1,BinaryNSA,13,ok,0.437518,0.430427,0.445167,0.26
+optdigits,1,BinaryNSA,14,ok,0.647518,0.684580,0.610213,3.91
+optdigits,1,BinaryNSA,15,ok,0.729655,0.754960,0.702793,3.73
+optdigits,1,BinaryNSA,16,ok,0.718340,0.718567,0.718300,0.37
+optdigits,1,BinaryNSA,17,ok,0.277510,0.263887,0.291140,0.89
+optdigits,1,BinaryNSA,18,ok,0.499250,0.499000,0.499500,0.22
+optdigits,1,BinaryNSA,19,ok,0.499250,0.499000,0.499500,0.22
+optdigits,1,RChunkNSA,0,ok,0.491667,0.492720,0.490853,2.32
+optdigits,1,RChunkNSA,1,ok,0.529145,0.519873,0.539153,2.85
+optdigits,1,RChunkNSA,2,ok,0.485457,0.484547,0.486380,6.19
+optdigits,1,RChunkNSA,3,ok,0.624935,0.651567,0.598373,5.78
+optdigits,1,RChunkNSA,4,ok,0.714285,0.757700,0.670327,4.26
+optdigits,1,RChunkNSA,5,ok,0.769940,0.795153,0.744587,11.92
+optdigits,1,RChunkNSA,6,ok,0.730383,0.769120,0.689140,14.26
+optdigits,1,RChunkNSA,7,ok,0.499000,0.498500,0.499500,0.25
+optdigits,1,RChunkNSA,8,ok,0.523073,0.528520,0.518300,8.55
+optdigits,1,RChunkNSA,9,ok,0.780767,0.804920,0.755300,16.23
+optdigits,1,RChunkNSA,10,ok,0.475747,0.467740,0.483927,7.24
+optdigits,1,RChunkNSA,11,ok,0.498250,0.498000,0.498500,0.21
+optdigits,1,RChunkNSA,12,ok,0.497250,0.497000,0.497500,0.23
+optdigits,1,RChunkNSA,13,ok,0.494237,0.505840,0.482713,2.12
+optdigits,1,RChunkNSA,14,ok,0.497500,0.497500,0.497500,0.19
+optdigits,1,RChunkNSA,15,ok,0.734392,0.792587,0.674180,6.66
+optdigits,1,RChunkNSA,16,ok,0.784705,0.801193,0.768133,31.26
+optdigits,1,RChunkNSA,17,ok,0.497250,0.497000,0.497500,0.24
+optdigits,1,RChunkNSA,18,ok,0.497500,0.497500,0.497500,0.19
+optdigits,1,RChunkNSA,19,ok,0.639320,0.650480,0.628127,12.38
+optdigits,1,RNSA,0,ok,0.606260,0.638040,0.575093,0.22
+optdigits,1,RNSA,1,ok,0.539767,0.534507,0.543760,0.14
+optdigits,1,RNSA,2,ok,0.926360,0.945613,0.907387,0.53
+optdigits,1,RNSA,3,ok,0.537607,0.568933,0.507627,0.62
+optdigits,1,RNSA,4,ok,0.558367,0.557813,0.558640,0.39
+optdigits,1,RNSA,5,ok,0.897340,0.918667,0.874333,0.43
+optdigits,1,RNSA,6,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.06
+optdigits,1,RNSA,7,ok,0.808563,0.807067,0.810733,0.09
+optdigits,1,RNSA,8,ok,0.729440,0.761880,0.697000,1.08
+optdigits,1,RNSA,9,ok,0.800480,0.818693,0.783360,1.01
+optdigits,1,RNSA,10,ok,0.903497,0.908120,0.898813,0.08
+optdigits,1,RNSA,11,ok,0.660367,0.695533,0.624267,0.04
+optdigits,1,RNSA,12,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.25
+optdigits,1,RNSA,13,ok,0.562660,0.577867,0.547947,0.05
+optdigits,1,RNSA,14,ok,0.736007,0.768067,0.703013,0.08
+optdigits,1,RNSA,15,ok,0.756450,0.777333,0.735627,0.45
+optdigits,1,RNSA,16,ok,0.979000,0.988853,0.969400,1.14
+optdigits,1,RNSA,17,ok,0.801707,0.817920,0.783947,0.11
+optdigits,1,RNSA,18,ok,0.621407,0.652133,0.590333,0.05
+optdigits,1,RNSA,19,ok,0.657520,0.710853,0.603427,0.05
+optdigits,1,RRNSA,0,ok,0.550100,0.567267,0.532947,0.14
+optdigits,1,RRNSA,1,ok,0.529260,0.573093,0.485507,0.06
+optdigits,1,RRNSA,2,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.05
+optdigits,1,RRNSA,3,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.06
+optdigits,1,RRNSA,4,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.06
+optdigits,1,RRNSA,5,ok,0.800600,0.831467,0.769307,0.10
+optdigits,1,RRNSA,6,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.08
+optdigits,1,RRNSA,7,ok,0.739897,0.776613,0.704173,0.08
+optdigits,1,RRNSA,8,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.06
+optdigits,1,RRNSA,9,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.10
+optdigits,1,RRNSA,10,ok,0.733947,0.738507,0.729120,0.09
+optdigits,1,RRNSA,11,ok,0.908497,0.914093,0.902133,0.08
+optdigits,1,RRNSA,12,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.08
+optdigits,1,RRNSA,13,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.11
+optdigits,1,RRNSA,14,ok,0.913040,0.920253,0.905493,0.05
+optdigits,1,RRNSA,15,ok,0.416740,0.423693,0.410680,0.12
+optdigits,1,RRNSA,16,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.04
+optdigits,1,RRNSA,17,ok,0.892657,0.919080,0.864280,0.90
+optdigits,1,RRNSA,18,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.11
+optdigits,1,RRNSA,19,ok,0.900577,0.899040,0.902600,0.10
+optdigits,1,VDetector,0,ok,0.851123,0.845107,0.857627,0.17
+optdigits,1,VDetector,1,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.09
+optdigits,1,VDetector,2,ok,0.964280,0.973800,0.954533,0.12
+optdigits,1,VDetector,3,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.13
+optdigits,1,VDetector,4,ok,0.880323,0.888280,0.872747,0.09
+optdigits,1,VDetector,5,ok,0.851123,0.845107,0.857627,0.09
+optdigits,1,VDetector,6,ok,0.966357,0.975560,0.956120,0.23
+optdigits,1,VDetector,7,ok,0.880323,0.888280,0.872747,0.06
+optdigits,1,VDetector,8,ok,0.895847,0.908400,0.883507,0.04
+optdigits,1,VDetector,9,ok,0.794303,0.830133,0.757933,0.04
+optdigits,1,VDetector,10,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.09
+optdigits,1,VDetector,11,ok,0.794303,0.830133,0.757933,0.06
+optdigits,1,VDetector,12,ok,0.918840,0.930200,0.907773,0.05
+optdigits,1,VDetector,13,ok,0.908407,0.928707,0.887827,0.09
+optdigits,1,VDetector,14,ok,0.899557,0.917747,0.881920,0.10
+optdigits,1,VDetector,15,ok,0.966340,0.975547,0.956093,0.14
+optdigits,1,VDetector,16,ok,0.794303,0.830133,0.757933,0.04
+optdigits,1,VDetector,17,ok,0.881277,0.893453,0.868880,0.05
+optdigits,1,VDetector,18,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.06
+optdigits,1,VDetector,19,ok,0.876480,0.883400,0.869440,0.04
+optdigits,1,BoundaryVDetector,0,ok,0.798493,0.809200,0.788707,0.07
+optdigits,1,BoundaryVDetector,1,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.14
+optdigits,1,BoundaryVDetector,2,ok,0.775227,0.808560,0.741693,0.11
+optdigits,1,BoundaryVDetector,3,ok,0.965050,0.976880,0.952947,0.19
+optdigits,1,BoundaryVDetector,4,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.09
+optdigits,1,BoundaryVDetector,5,ok,0.854183,0.857573,0.851813,0.13
+optdigits,1,BoundaryVDetector,6,ok,0.739393,0.786347,0.691640,0.08
+optdigits,1,BoundaryVDetector,7,ok,0.835463,0.875080,0.794600,0.08
+optdigits,1,BoundaryVDetector,8,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.09
+optdigits,1,BoundaryVDetector,9,ok,0.887867,0.906667,0.869347,0.10
+optdigits,1,BoundaryVDetector,10,ok,0.887613,0.911627,0.864160,0.13
+optdigits,1,BoundaryVDetector,11,ok,0.810417,0.844653,0.776400,0.10
+optdigits,1,BoundaryVDetector,12,ok,0.810103,0.847440,0.774133,0.14
+optdigits,1,BoundaryVDetector,13,ok,0.778023,0.820493,0.735000,0.17
+optdigits,1,BoundaryVDetector,14,ok,0.883750,0.898587,0.869253,0.09
+optdigits,1,BoundaryVDetector,15,ok,0.805160,0.840853,0.769640,0.15
+optdigits,1,BoundaryVDetector,16,ok,0.869027,0.899920,0.837053,0.40
+optdigits,1,BoundaryVDetector,17,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.13
+optdigits,1,BoundaryVDetector,18,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.11
+optdigits,1,BoundaryVDetector,19,ok,0.741273,0.790600,0.691827,0.05
+optdigits,1,IVRNSA,0,ok,0.851123,0.845107,0.857627,0.04
+optdigits,1,IVRNSA,1,ok,0.794303,0.830133,0.757933,0.06
+optdigits,1,IVRNSA,2,ok,0.875697,0.876613,0.875400,0.06
+optdigits,1,IVRNSA,3,ok,0.857240,0.895480,0.820747,0.07
+optdigits,1,IVRNSA,4,ok,0.737713,0.746507,0.729160,0.05
+optdigits,1,IVRNSA,5,ok,0.904477,0.916827,0.891747,0.09
+optdigits,1,IVRNSA,6,ok,0.892663,0.895267,0.890467,0.08
+optdigits,1,IVRNSA,7,ok,0.915460,0.927120,0.903987,0.19
+optdigits,1,IVRNSA,8,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.26
+optdigits,1,IVRNSA,9,ok,0.880323,0.888280,0.872747,0.06
+optdigits,1,IVRNSA,10,ok,0.793917,0.836960,0.751053,0.04
+optdigits,1,IVRNSA,11,ok,0.876480,0.883400,0.869440,0.05
+optdigits,1,IVRNSA,12,ok,0.969160,0.978413,0.959000,0.18
+optdigits,1,IVRNSA,13,ok,0.879230,0.890707,0.867573,0.10
+optdigits,1,IVRNSA,14,ok,0.880323,0.888280,0.872747,0.06
+optdigits,1,IVRNSA,15,ok,0.966037,0.976240,0.955533,0.15
+optdigits,1,IVRNSA,16,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.21
+optdigits,1,IVRNSA,17,ok,0.966357,0.975560,0.956120,0.25
+optdigits,1,IVRNSA,18,ok,0.898950,0.908027,0.890080,0.03
+optdigits,1,IVRNSA,19,ok,0.876480,0.883400,0.869440,0.08
+optdigits,1,BIORVNSA,0,ok,0.817817,0.819160,0.817760,0.14
+optdigits,1,BIORVNSA,1,ok,0.965290,0.975133,0.954773,0.97
+optdigits,1,BIORVNSA,2,ok,0.829813,0.839547,0.821173,0.12
+optdigits,1,BIORVNSA,3,ok,0.787827,0.817813,0.757320,0.08
+optdigits,1,BIORVNSA,4,ok,0.868087,0.887720,0.849720,0.10
+optdigits,1,BIORVNSA,5,ok,0.899340,0.903160,0.896333,0.34
+optdigits,1,BIORVNSA,6,ok,0.884470,0.904960,0.864227,0.11
+optdigits,1,BIORVNSA,7,ok,0.905447,0.916147,0.894733,0.36
+optdigits,1,BIORVNSA,8,ok,0.808447,0.845907,0.770520,0.14
+optdigits,1,BIORVNSA,9,ok,0.798533,0.836813,0.760187,0.14
+optdigits,1,BIORVNSA,10,ok,0.805477,0.841773,0.768760,0.15
+optdigits,1,BIORVNSA,11,ok,0.837920,0.854280,0.822400,0.18
+optdigits,1,BIORVNSA,12,ok,0.970733,0.977547,0.963493,1.04
+optdigits,1,BIORVNSA,13,ok,0.818907,0.855000,0.781733,0.07
+optdigits,1,BIORVNSA,14,ok,0.826913,0.865920,0.787867,0.08
+optdigits,1,BIORVNSA,15,ok,0.965717,0.974840,0.956107,0.82
+optdigits,1,BIORVNSA,16,ok,0.897253,0.917933,0.876893,0.37
+optdigits,1,BIORVNSA,17,ok,0.820140,0.844853,0.795947,0.18
+optdigits,1,BIORVNSA,18,ok,0.865600,0.894773,0.835920,0.24
+optdigits,1,BIORVNSA,19,ok,0.965550,0.974840,0.955867,0.97
+optdigits,1,RENNSA,0,ok,0.965990,0.981080,0.949933,0.09
+optdigits,1,RENNSA,1,ok,0.974643,0.987400,0.961693,0.08
+optdigits,1,RENNSA,2,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.05
+optdigits,1,RENNSA,3,ok,0.957967,0.977347,0.938840,0.16
+optdigits,1,RENNSA,4,ok,0.953587,0.973147,0.933733,0.78
+optdigits,1,RENNSA,5,ok,0.953587,0.973147,0.933733,0.96
+optdigits,1,RENNSA,6,ok,0.876570,0.905840,0.847347,0.07
+optdigits,1,RENNSA,7,ok,0.955023,0.974240,0.936253,0.10
+optdigits,1,RENNSA,8,ok,0.902383,0.905787,0.897653,0.17
+optdigits,1,RENNSA,9,ok,0.954753,0.974560,0.934627,0.68
+optdigits,1,RENNSA,10,ok,0.862737,0.882067,0.843827,0.04
+optdigits,1,RENNSA,11,ok,0.843687,0.871013,0.816120,0.09
+optdigits,1,RENNSA,12,ok,0.962413,0.979027,0.945200,0.24
+optdigits,1,RENNSA,13,ok,0.970020,0.980827,0.958227,0.31
+optdigits,1,RENNSA,14,ok,0.869433,0.897880,0.841400,0.09
+optdigits,1,RENNSA,15,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.05
+optdigits,1,RENNSA,16,ok,0.615190,0.660867,0.567453,0.04
+optdigits,1,RENNSA,17,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.10
+optdigits,1,RENNSA,18,ok,0.812997,0.842587,0.783773,0.10
+optdigits,1,RENNSA,19,ok,0.856580,0.867827,0.845133,0.12
+optdigits,1,GridNSA,0,ok,0.715838,0.736627,0.694480,0.08
+optdigits,1,GridNSA,1,ok,0.587245,0.623533,0.550860,0.10
+optdigits,1,GridNSA,2,ok,0.485733,0.480520,0.490967,0.08
+optdigits,1,GridNSA,3,ok,0.627060,0.621887,0.632260,0.08
+optdigits,1,GridNSA,4,ok,0.407533,0.406000,0.409233,0.04
+optdigits,1,GridNSA,5,ok,0.602612,0.610440,0.594793,0.07
+optdigits,1,GridNSA,6,ok,0.499250,0.499000,0.499500,0.09
+optdigits,1,GridNSA,7,ok,0.587437,0.623467,0.551333,0.13
+optdigits,1,GridNSA,8,ok,0.361475,0.339793,0.382920,0.08
+optdigits,1,GridNSA,9,ok,0.403610,0.398680,0.408560,0.08
+optdigits,1,GridNSA,10,ok,0.640248,0.656307,0.624407,0.04
+optdigits,1,GridNSA,11,ok,0.659730,0.681267,0.638180,0.06
+optdigits,1,GridNSA,12,ok,0.660700,0.714793,0.605740,0.04
+optdigits,1,GridNSA,13,ok,0.756432,0.771820,0.741280,0.11
+optdigits,1,GridNSA,14,ok,0.588612,0.572553,0.604620,0.21
+optdigits,1,GridNSA,15,ok,0.753845,0.769007,0.739047,0.07
+optdigits,1,GridNSA,16,ok,0.451307,0.443273,0.459300,0.17
+optdigits,1,GridNSA,17,ok,0.649020,0.655167,0.642867,0.08
+optdigits,1,GridNSA,18,ok,0.587437,0.623467,0.551333,0.09
+optdigits,1,GridNSA,19,ok,0.404530,0.398980,0.410120,0.07
+optdigits,1,GFRNSA,0,ok,0.968037,0.973507,0.962707,0.12
+optdigits,1,GFRNSA,1,ok,0.935527,0.935160,0.935893,0.29
+optdigits,1,GFRNSA,2,ok,0.945690,0.956080,0.935093,0.58
+optdigits,1,GFRNSA,3,ok,0.975693,0.989907,0.961707,0.07
+optdigits,1,GFRNSA,4,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.10
+optdigits,1,GFRNSA,5,ok,0.917063,0.933160,0.899360,0.08
+optdigits,1,GFRNSA,6,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.16
+optdigits,1,GFRNSA,7,ok,0.886720,0.907493,0.866000,0.05
+optdigits,1,GFRNSA,8,ok,0.881277,0.893453,0.868880,0.09
+optdigits,1,GFRNSA,9,ok,0.967060,0.976173,0.957093,0.66
+optdigits,1,GFRNSA,10,ok,0.881277,0.893453,0.868880,0.09
+optdigits,1,GFRNSA,11,ok,0.967060,0.976173,0.957093,0.80
+optdigits,1,GFRNSA,12,ok,0.961823,0.960120,0.963453,0.11
+optdigits,1,GFRNSA,13,ok,0.902070,0.920053,0.883360,0.10
+optdigits,1,GFRNSA,14,ok,0.881277,0.893453,0.868880,0.13
+optdigits,1,GFRNSA,15,ok,0.851123,0.845107,0.857627,0.11
+optdigits,1,GFRNSA,16,ok,0.903587,0.919280,0.887467,0.26
+optdigits,1,GFRNSA,17,ok,0.904477,0.916827,0.891747,0.27
+optdigits,1,GFRNSA,18,ok,0.900693,0.919880,0.881800,0.27
+optdigits,1,GFRNSA,19,ok,0.894107,0.908507,0.879067,0.09
+optdigits,1,GBRNSA,0,ok,0.851123,0.845107,0.857627,0.07
+optdigits,1,GBRNSA,1,ok,0.896173,0.897507,0.895253,0.07
+optdigits,1,GBRNSA,2,ok,0.967060,0.976173,0.957093,0.22
+optdigits,1,GBRNSA,3,ok,0.698687,0.725013,0.672480,0.07
+optdigits,1,GBRNSA,4,ok,0.972153,0.982907,0.960880,0.21
+optdigits,1,GBRNSA,5,ok,0.966037,0.976240,0.955533,0.16
+optdigits,1,GBRNSA,6,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.13
+optdigits,1,GBRNSA,7,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.17
+optdigits,1,GBRNSA,8,ok,0.926703,0.950427,0.902920,0.43
+optdigits,1,GBRNSA,9,ok,0.803700,0.825387,0.782187,0.09
+optdigits,1,GBRNSA,10,ok,0.876480,0.883400,0.869440,0.07
+optdigits,1,GBRNSA,11,ok,0.922847,0.938387,0.907293,0.61
+optdigits,1,GBRNSA,12,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.14
+optdigits,1,GBRNSA,13,ok,0.861810,0.880427,0.843573,0.13
+optdigits,1,GBRNSA,14,ok,0.772157,0.800787,0.743893,0.10
+optdigits,1,GBRNSA,15,ok,0.876480,0.883400,0.869440,0.05
+optdigits,1,GBRNSA,16,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.03
+optdigits,1,GBRNSA,17,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.03
+optdigits,1,GBRNSA,18,ok,0.880323,0.888280,0.872747,0.08
+optdigits,1,GBRNSA,19,ok,0.787893,0.799227,0.776040,0.14
+optdigits,1,MatrixNSA,0,ok,0.727192,0.746287,0.707960,0.15
+optdigits,1,MatrixNSA,1,ok,0.483260,0.470307,0.495727,0.15
+optdigits,1,MatrixNSA,2,ok,0.745015,0.765767,0.724813,0.12
+optdigits,1,MatrixNSA,3,ok,0.799673,0.809693,0.788780,0.09
+optdigits,1,MatrixNSA,4,ok,0.737383,0.785113,0.689833,0.31
+optdigits,1,MatrixNSA,5,ok,0.630877,0.634047,0.627013,0.15
+optdigits,1,MatrixNSA,6,ok,0.510168,0.530540,0.488733,0.17
+optdigits,1,MatrixNSA,7,ok,0.650560,0.636167,0.664960,0.28
+optdigits,1,MatrixNSA,8,ok,0.617595,0.677373,0.557913,0.28
+optdigits,1,MatrixNSA,9,ok,0.607100,0.626587,0.586873,0.13
+optdigits,1,MatrixNSA,10,ok,0.718610,0.742987,0.693040,0.22
+optdigits,1,MatrixNSA,11,ok,0.556135,0.539047,0.573133,0.20
+optdigits,1,MatrixNSA,12,ok,0.595783,0.592100,0.599060,0.58
+optdigits,1,MatrixNSA,13,ok,0.679612,0.681253,0.678513,0.18
+optdigits,1,MatrixNSA,14,ok,0.705338,0.729187,0.678773,0.14
+optdigits,1,MatrixNSA,15,ok,0.698722,0.687867,0.710520,0.42
+optdigits,1,MatrixNSA,16,ok,0.623650,0.623353,0.622700,0.75
+optdigits,1,MatrixNSA,17,ok,0.628547,0.620260,0.637273,0.15
+optdigits,1,MatrixNSA,18,ok,0.574643,0.578673,0.570880,0.14
+optdigits,1,MatrixNSA,19,ok,0.698787,0.738760,0.658320,0.23
+optdigits,1,FBNSA,0,ok,0.499250,0.499000,0.499500,0.06
+optdigits,1,FBNSA,1,ok,0.499250,0.499000,0.499500,0.08
+optdigits,1,FBNSA,2,ok,0.989327,0.987800,0.990640,14.62
+optdigits,1,FBNSA,3,ok,0.499250,0.499000,0.499500,0.08
+optdigits,1,FBNSA,4,ok,0.992312,0.990333,0.993620,12.95
+optdigits,1,FBNSA,5,ok,0.499250,0.499000,0.499500,0.06
+optdigits,1,FBNSA,6,ok,0.986563,0.982340,0.990453,15.37
+optdigits,1,FBNSA,7,ok,0.499250,0.499000,0.499500,0.07
+optdigits,1,FBNSA,8,ok,0.499250,0.499000,0.499500,0.07
+optdigits,1,FBNSA,9,ok,0.499250,0.499000,0.499500,0.10
+optdigits,1,FBNSA,10,ok,0.499250,0.499000,0.499500,0.07
+optdigits,1,FBNSA,11,ok,0.991945,0.989773,0.993620,13.70
+optdigits,1,FBNSA,12,ok,0.499250,0.499000,0.499500,0.08
+optdigits,1,FBNSA,13,ok,0.499250,0.499000,0.499500,0.06
+optdigits,1,FBNSA,14,ok,0.499250,0.499000,0.499500,0.06
+optdigits,1,FBNSA,15,ok,0.499250,0.499000,0.499500,0.07
+optdigits,1,FBNSA,16,ok,0.499250,0.499000,0.499500,0.07
+optdigits,1,FBNSA,17,ok,0.499250,0.499000,0.499500,0.07
+optdigits,1,FBNSA,18,ok,0.499250,0.499000,0.499500,0.09
+optdigits,1,FBNSA,19,ok,0.987575,0.985047,0.989653,17.92
+optdigits,1,VORNSA,0,ok,0.916377,0.934680,0.897440,15.72
+optdigits,1,VORNSA,1,ok,0.881080,0.889800,0.873187,8.00
+optdigits,1,VORNSA,2,ok,0.956283,0.951053,0.961787,65.65
+optdigits,1,VORNSA,3,ok,0.806763,0.821760,0.790733,66.15
+optdigits,1,VORNSA,4,ok,0.979060,0.979987,0.978880,21.47
+optdigits,1,VORNSA,5,ok,0.834570,0.862893,0.805707,8.34
+optdigits,1,VORNSA,6,ok,0.883023,0.901307,0.864533,16.57
+optdigits,1,VORNSA,7,ok,0.940360,0.952987,0.927547,33.18
+optdigits,1,VORNSA,8,ok,0.895893,0.908400,0.883707,68.16
+optdigits,1,VORNSA,9,ok,0.631637,0.639987,0.622493,16.98
+optdigits,1,VORNSA,10,ok,0.943417,0.947000,0.939240,35.20
+optdigits,1,VORNSA,11,ok,0.907953,0.927000,0.889267,16.78
+optdigits,1,VORNSA,12,ok,0.602877,0.632840,0.573933,4.46
+optdigits,1,VORNSA,13,ok,0.924060,0.939440,0.908027,36.82
+optdigits,1,VORNSA,14,ok,0.631637,0.639987,0.622493,18.82
+optdigits,1,VORNSA,15,ok,0.922263,0.932987,0.912000,71.43
+optdigits,1,VORNSA,16,ok,0.925293,0.932253,0.918107,73.06
+optdigits,1,VORNSA,17,ok,0.934330,0.933947,0.934453,71.60
+optdigits,1,VORNSA,18,ok,0.854413,0.851013,0.857800,36.49
+optdigits,1,VORNSA,19,ok,0.969037,0.972147,0.966387,71.08
+optdigits,1,ANSA,0,ok,0.701737,0.719253,0.685747,0.62
+optdigits,1,ANSA,1,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.04
+optdigits,1,ANSA,2,ok,0.959450,0.967800,0.951507,4.99
+optdigits,1,ANSA,3,ok,0.804260,0.815053,0.794400,2.49
+optdigits,1,ANSA,4,ok,0.875550,0.897360,0.852867,3.23
+optdigits,1,ANSA,5,ok,0.875657,0.883480,0.868200,0.62
+optdigits,1,ANSA,6,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.04
+optdigits,1,ANSA,7,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.05
+optdigits,1,ANSA,8,ok,0.811497,0.787933,0.835213,0.10
+optdigits,1,ANSA,9,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.03
+optdigits,1,ANSA,10,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.04
+optdigits,1,ANSA,11,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.07
+optdigits,1,ANSA,12,ok,0.868453,0.909387,0.825827,1.91
+optdigits,1,ANSA,13,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.04
+optdigits,1,ANSA,14,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.03
+optdigits,1,ANSA,15,ok,0.867990,0.882307,0.853053,4.11
+optdigits,1,ANSA,16,ok,0.910567,0.916773,0.904293,9.52
+optdigits,1,ANSA,17,ok,0.826153,0.853320,0.799933,1.78
+optdigits,1,ANSA,18,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.05
+optdigits,1,ANSA,19,ok,0.897470,0.922373,0.871640,1.79
+optdigits,1,AINSA,0,ok,0.822253,0.821893,0.822667,0.39
+optdigits,1,AINSA,1,ok,0.952303,0.958880,0.946213,0.56
+optdigits,1,AINSA,2,ok,0.907513,0.920320,0.895133,1.05
+optdigits,1,AINSA,3,ok,0.859950,0.870347,0.851227,1.79
+optdigits,1,AINSA,4,ok,0.893833,0.911267,0.877253,1.83
+optdigits,1,AINSA,5,ok,0.897060,0.904107,0.890120,0.51
+optdigits,1,AINSA,6,ok,0.787687,0.798853,0.775693,0.41
+optdigits,1,AINSA,7,ok,0.871180,0.891720,0.851947,0.17
+optdigits,1,AINSA,8,ok,0.726340,0.770467,0.681693,0.13
+optdigits,1,AINSA,9,ok,0.714733,0.761453,0.667867,0.18
+optdigits,1,AINSA,10,ok,0.804820,0.844627,0.764213,0.10
+optdigits,1,AINSA,11,ok,0.977067,0.978507,0.975613,2.65
+optdigits,1,AINSA,12,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.21
+optdigits,1,AINSA,13,ok,0.856280,0.867373,0.844840,0.21
+optdigits,1,AINSA,14,ok,0.952600,0.959453,0.945787,1.65
+optdigits,1,AINSA,15,ok,0.792283,0.826613,0.756973,0.09
+optdigits,1,AINSA,16,ok,0.867760,0.875347,0.860560,1.71
+optdigits,1,AINSA,17,ok,0.953010,0.959573,0.946200,3.49
+optdigits,1,AINSA,18,ok,0.950700,0.950480,0.950880,3.51
+optdigits,1,AINSA,19,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,1.00
+optdigits,1,ORNSA,0,ok,0.851123,0.845107,0.857627,0.14
+optdigits,1,ORNSA,1,ok,0.911230,0.926840,0.895293,0.17
+optdigits,1,ORNSA,2,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.07
+optdigits,1,ORNSA,3,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.05
+optdigits,1,ORNSA,4,ok,0.895133,0.903360,0.886853,0.14
+optdigits,1,ORNSA,5,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.07
+optdigits,1,ORNSA,6,ok,0.967060,0.976173,0.957093,0.92
+optdigits,1,ORNSA,7,ok,0.967060,0.976173,0.957093,0.80
+optdigits,1,ORNSA,8,ok,0.880787,0.885973,0.875027,0.11
+optdigits,1,ORNSA,9,ok,0.779360,0.812160,0.746360,0.17
+optdigits,1,ORNSA,10,ok,0.875297,0.876453,0.874827,0.14
+optdigits,1,ORNSA,11,ok,0.916593,0.926760,0.905773,0.83
+optdigits,1,ORNSA,12,ok,0.879230,0.890707,0.867573,0.14
+optdigits,1,ORNSA,13,ok,0.877257,0.872907,0.881760,0.25
+optdigits,1,ORNSA,14,ok,0.779360,0.812160,0.746360,0.08
+optdigits,1,ORNSA,15,ok,0.883373,0.903987,0.862613,0.08
+optdigits,1,ORNSA,16,ok,0.880860,0.888227,0.873653,0.15
+optdigits,1,ORNSA,17,ok,0.880787,0.885973,0.875027,0.14
+optdigits,1,ORNSA,18,ok,0.966037,0.976240,0.955533,0.82
+optdigits,1,ORNSA,19,ok,0.752377,0.765987,0.738067,0.11
+optdigits,1,FtNSA,0,ok,0.987297,0.985027,0.989387,0.22
+optdigits,1,FtNSA,1,ok,0.989563,0.988240,0.991000,0.49
+optdigits,1,FtNSA,2,ok,0.997577,0.996467,0.998827,1.70
+optdigits,1,FtNSA,3,ok,0.988610,0.986867,0.990320,0.16
+optdigits,1,FtNSA,4,ok,0.549260,0.523933,0.573000,0.08
+optdigits,1,FtNSA,5,ok,0.997860,0.996960,0.998773,1.05
+optdigits,1,FtNSA,6,ok,0.988930,0.989067,0.988987,0.12
+optdigits,1,FtNSA,7,ok,0.997513,0.995973,0.999040,1.03
+optdigits,1,FtNSA,8,ok,0.623827,0.609080,0.638253,0.59
+optdigits,1,FtNSA,9,ok,0.502730,0.483973,0.520253,0.09
+optdigits,1,FtNSA,10,ok,0.548530,0.520640,0.574307,0.10
+optdigits,1,FtNSA,11,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.04
+optdigits,1,FtNSA,12,ok,0.989563,0.988240,0.991000,0.40
+optdigits,1,FtNSA,13,ok,0.998090,0.997307,0.998827,1.49
+optdigits,1,FtNSA,14,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.04
+optdigits,1,FtNSA,15,ok,0.997200,0.995653,0.998893,1.18
+optdigits,1,FtNSA,16,ok,0.998070,0.996827,0.999200,1.28
+optdigits,1,FtNSA,17,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.04
+optdigits,1,FtNSA,18,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.05
+optdigits,1,FtNSA,19,ok,0.987193,0.987640,0.986600,0.19
+optdigits,1,CBNSA,0,ok,0.804587,0.822987,0.784667,0.19
+optdigits,1,CBNSA,1,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.21
+optdigits,1,CBNSA,2,ok,0.918527,0.940547,0.895467,0.72
+optdigits,1,CBNSA,3,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.11
+optdigits,1,CBNSA,4,ok,0.747373,0.772747,0.723067,0.14
+optdigits,1,CBNSA,5,ok,0.818393,0.848013,0.787160,0.14
+optdigits,1,CBNSA,6,ok,0.904507,0.908973,0.899493,0.28
+optdigits,1,CBNSA,7,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.12
+optdigits,1,CBNSA,8,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.14
+optdigits,1,CBNSA,9,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.14
+optdigits,1,CBNSA,10,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.15
+optdigits,1,CBNSA,11,ok,0.763653,0.781813,0.744880,0.18
+optdigits,1,CBNSA,12,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.11
+optdigits,1,CBNSA,13,ok,0.766973,0.788573,0.743933,0.13
+optdigits,1,CBNSA,14,ok,0.956670,0.959120,0.954253,0.12
+optdigits,1,CBNSA,15,ok,0.925803,0.941440,0.910907,0.68
+optdigits,1,CBNSA,16,ok,0.911277,0.935613,0.886773,0.14
+optdigits,1,CBNSA,17,ok,0.766973,0.788573,0.743933,0.14
+optdigits,1,CBNSA,18,ok,0.844317,0.851200,0.836960,0.28
+optdigits,1,CBNSA,19,ok,0.777097,0.791707,0.762480,0.15
+optdigits,1,HCRNSA,0,ok,0.803510,0.821600,0.785120,0.38
+optdigits,1,HCRNSA,1,ok,0.787547,0.820480,0.754347,0.21
+optdigits,1,HCRNSA,2,ok,0.290117,0.311853,0.269507,0.38
+optdigits,1,HCRNSA,3,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.04
+optdigits,1,HCRNSA,4,ok,0.107503,0.110653,0.105213,0.36
+optdigits,1,HCRNSA,5,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.06
+optdigits,1,HCRNSA,6,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.02
+optdigits,1,HCRNSA,7,ok,0.842847,0.856267,0.828000,0.30
+optdigits,1,HCRNSA,8,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.06
+optdigits,1,HCRNSA,9,ok,0.874710,0.909453,0.837853,0.11
+optdigits,1,HCRNSA,10,ok,0.840820,0.875107,0.805880,0.13
+optdigits,1,HCRNSA,11,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.05
+optdigits,1,HCRNSA,12,ok,0.529063,0.577933,0.479680,0.93
+optdigits,1,HCRNSA,13,ok,0.687313,0.684013,0.688093,0.34
+optdigits,1,HCRNSA,14,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.06
+optdigits,1,HCRNSA,15,ok,0.803510,0.821600,0.785120,0.34
+optdigits,1,HCRNSA,16,ok,0.852077,0.861747,0.841933,0.81
+optdigits,1,HCRNSA,17,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.05
+optdigits,1,HCRNSA,18,ok,0.780357,0.774387,0.787880,0.81
+optdigits,1,HCRNSA,19,ok,0.840607,0.881133,0.798280,0.15
+optdigits,1,PRR2NSA,0,ok,0.550730,0.556293,0.544853,0.12
+optdigits,1,PRR2NSA,1,ok,0.915847,0.919907,0.910480,0.41
+optdigits,1,PRR2NSA,2,ok,0.771283,0.748293,0.794413,0.76
+optdigits,1,PRR2NSA,3,ok,0.930480,0.927053,0.933480,0.12
+optdigits,1,PRR2NSA,4,ok,0.667167,0.662347,0.671907,0.15
+optdigits,1,PRR2NSA,5,ok,0.298923,0.290253,0.308840,0.34
+optdigits,1,PRR2NSA,6,ok,0.193247,0.157773,0.229107,0.66
+optdigits,1,PRR2NSA,7,ok,0.793307,0.778227,0.809613,0.14
+optdigits,1,PRR2NSA,8,ok,0.963133,0.957467,0.968693,0.21
+optdigits,1,PRR2NSA,9,ok,0.660913,0.646773,0.674800,0.67
+optdigits,1,PRR2NSA,10,ok,0.720913,0.693067,0.748107,0.33
+optdigits,1,PRR2NSA,11,ok,0.623140,0.640307,0.606227,0.08
+optdigits,1,PRR2NSA,12,ok,0.885397,0.887173,0.882373,0.79
+optdigits,1,PRR2NSA,13,ok,0.587533,0.595960,0.579573,0.25
+optdigits,1,PRR2NSA,14,ok,0.802147,0.797627,0.808707,0.11
+optdigits,1,PRR2NSA,15,ok,0.392667,0.374080,0.410827,0.11
+optdigits,1,PRR2NSA,16,ok,0.487057,0.432067,0.542267,0.13
+optdigits,1,PRR2NSA,17,ok,0.883410,0.889787,0.876880,0.84
+optdigits,1,PRR2NSA,18,ok,0.961643,0.963747,0.959907,0.09
+optdigits,1,PRR2NSA,19,ok,0.896640,0.901547,0.891440,0.76
+optdigits,1,CNSA,0,ok,0.643503,0.625173,0.660640,0.93
+optdigits,1,CNSA,1,ok,0.926837,0.931893,0.924027,16.30
+optdigits,1,CNSA,2,ok,0.634660,0.673307,0.595867,0.21
+optdigits,1,CNSA,3,ok,0.918030,0.931347,0.904013,13.09
+optdigits,1,CNSA,4,ok,0.849963,0.877640,0.820787,2.16
+optdigits,1,CNSA,5,ok,0.516283,0.541267,0.491960,0.72
+optdigits,1,CNSA,6,ok,0.487133,0.541867,0.432813,0.36
+optdigits,1,CNSA,7,ok,0.570280,0.599027,0.542413,0.28
+optdigits,1,CNSA,8,ok,0.865993,0.894360,0.835307,3.10
+optdigits,1,CNSA,9,ok,0.798250,0.820893,0.775933,2.27
+optdigits,1,CNSA,10,ok,0.843273,0.855013,0.831973,0.32
+optdigits,1,CNSA,11,ok,0.670383,0.705613,0.634467,0.44
+optdigits,1,CNSA,12,ok,0.934623,0.942973,0.926480,0.72
+optdigits,1,CNSA,13,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.26
+optdigits,1,CNSA,14,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.39
+optdigits,1,CNSA,15,ok,0.891883,0.911013,0.872480,9.02
+optdigits,1,CNSA,16,ok,0.754940,0.784133,0.724893,8.82
+optdigits,1,CNSA,17,ok,0.624377,0.659427,0.592427,0.63
+optdigits,1,CNSA,18,ok,0.898300,0.919653,0.875960,1.32
+optdigits,1,CNSA,19,ok,0.887377,0.903813,0.870453,0.30
+optdigits,1,DENSA,0,ok,0.787657,0.791907,0.782120,0.58
+optdigits,1,DENSA,1,ok,0.690350,0.705280,0.675053,0.23
+optdigits,1,DENSA,2,ok,0.856283,0.869427,0.842213,0.14
+optdigits,1,DENSA,3,ok,0.747283,0.783160,0.711800,0.50
+optdigits,1,DENSA,4,ok,0.690350,0.705280,0.675053,0.23
+optdigits,1,DENSA,5,ok,0.835840,0.846827,0.825467,0.66
+optdigits,1,DENSA,6,ok,0.750807,0.742240,0.759640,0.39
+optdigits,1,DENSA,7,ok,0.789003,0.822947,0.754880,0.62
+optdigits,1,DENSA,8,ok,0.854783,0.873893,0.836853,0.61
+optdigits,1,DENSA,9,ok,0.844327,0.868027,0.820787,0.56
+optdigits,1,DENSA,10,ok,0.803030,0.836467,0.768400,1.54
+optdigits,1,DENSA,11,ok,0.867180,0.903213,0.830707,0.24
+optdigits,1,DENSA,12,ok,0.877053,0.887640,0.864493,0.07
+optdigits,1,DENSA,13,ok,0.755033,0.799680,0.709747,0.08
+optdigits,1,DENSA,14,ok,0.731710,0.751653,0.712013,0.29
+optdigits,1,DENSA,15,ok,0.783443,0.814960,0.751960,1.53
+optdigits,1,DENSA,16,ok,0.810523,0.817667,0.802347,0.06
+optdigits,1,DENSA,17,ok,0.804513,0.827573,0.780773,0.40
+optdigits,1,DENSA,18,ok,0.850760,0.873440,0.826480,0.08
+optdigits,1,DENSA,19,ok,0.813213,0.835133,0.789440,0.37
+optdigits,1,AntigenNSA,0,ok,0.687733,0.697520,0.678253,0.21
+optdigits,1,AntigenNSA,1,ok,0.823177,0.844107,0.802213,0.10
+optdigits,1,AntigenNSA,2,ok,0.890213,0.904333,0.875667,0.15
+optdigits,1,AntigenNSA,3,ok,0.942760,0.954920,0.930693,0.16
+optdigits,1,AntigenNSA,4,ok,0.942087,0.948853,0.935867,0.99
+optdigits,1,AntigenNSA,5,ok,0.855137,0.894773,0.815027,0.12
+optdigits,1,AntigenNSA,6,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.05
+optdigits,1,AntigenNSA,7,ok,0.864897,0.899307,0.830987,0.11
+optdigits,1,AntigenNSA,8,ok,0.949790,0.955187,0.944453,0.98
+optdigits,1,AntigenNSA,9,ok,0.732200,0.757747,0.706187,0.15
+optdigits,1,AntigenNSA,10,ok,0.941227,0.954693,0.927387,0.31
+optdigits,1,AntigenNSA,11,ok,0.861323,0.886507,0.836600,0.11
+optdigits,1,AntigenNSA,12,ok,0.732317,0.761133,0.703400,0.16
+optdigits,1,AntigenNSA,13,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.05
+optdigits,1,AntigenNSA,14,ok,0.687733,0.697520,0.678253,0.16
+optdigits,1,AntigenNSA,15,ok,0.924810,0.926347,0.923613,1.00
+optdigits,1,AntigenNSA,16,ok,0.944767,0.951920,0.938040,0.92
+optdigits,1,AntigenNSA,17,ok,0.929237,0.946747,0.911640,0.91
+optdigits,1,AntigenNSA,18,ok,0.824630,0.839427,0.809400,0.36
+optdigits,1,AntigenNSA,19,ok,0.947043,0.954440,0.940267,0.98
+optdigits,1,OptimizedNSA,0,ok,0.897960,0.903253,0.892853,0.35
+optdigits,1,OptimizedNSA,1,ok,0.740687,0.768533,0.712827,0.41
+optdigits,1,OptimizedNSA,2,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.07
+optdigits,1,OptimizedNSA,3,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.07
+optdigits,1,OptimizedNSA,4,ok,0.904870,0.918813,0.890907,0.83
+optdigits,1,OptimizedNSA,5,ok,0.717870,0.720787,0.714720,0.25
+optdigits,1,OptimizedNSA,6,ok,0.722353,0.733213,0.712347,1.59
+optdigits,1,OptimizedNSA,7,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.12
+optdigits,1,OptimizedNSA,8,ok,0.845320,0.858960,0.831653,0.09
+optdigits,1,OptimizedNSA,9,ok,0.954580,0.950773,0.958440,7.86
+optdigits,1,OptimizedNSA,10,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.14
+optdigits,1,OptimizedNSA,11,ok,0.914400,0.923493,0.905493,0.09
+optdigits,1,OptimizedNSA,12,ok,0.958843,0.959613,0.958093,1.42
+optdigits,1,OptimizedNSA,13,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.05
+optdigits,1,OptimizedNSA,14,ok,0.858033,0.872200,0.843760,0.65
+optdigits,1,OptimizedNSA,15,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.05
+optdigits,1,OptimizedNSA,16,ok,0.958560,0.973067,0.944133,0.07
+optdigits,1,OptimizedNSA,17,ok,0.929013,0.952093,0.905387,0.71
+optdigits,1,OptimizedNSA,18,ok,0.875687,0.901547,0.850200,0.09
+optdigits,1,OptimizedNSA,19,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.07
+optdigits,1,EvoSeedRNSA,0,ok,0.788023,0.797600,0.779120,4.14
+optdigits,1,EvoSeedRNSA,1,ok,0.605530,0.632267,0.579160,14.28
+optdigits,1,EvoSeedRNSA,2,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,10.37
+optdigits,1,EvoSeedRNSA,3,ok,0.726283,0.737760,0.713573,10.75
+optdigits,1,EvoSeedRNSA,4,ok,0.880120,0.905373,0.855987,9.48
+optdigits,1,EvoSeedRNSA,5,ok,0.896717,0.898000,0.894360,6.96
+optdigits,1,EvoSeedRNSA,6,ok,0.790100,0.814827,0.764867,1.14
+optdigits,1,EvoSeedRNSA,7,ok,0.640430,0.660960,0.619520,2.88
+optdigits,1,EvoSeedRNSA,8,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.86
+optdigits,1,EvoSeedRNSA,9,ok,0.836480,0.842320,0.831187,11.81
+optdigits,1,EvoSeedRNSA,10,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,1.09
+optdigits,1,EvoSeedRNSA,11,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,14.34
+optdigits,1,EvoSeedRNSA,12,ok,0.608493,0.636800,0.579920,1.82
+optdigits,1,EvoSeedRNSA,13,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,1.33
+optdigits,1,EvoSeedRNSA,14,ok,0.859610,0.868093,0.849613,6.16
+optdigits,1,EvoSeedRNSA,15,ok,0.852997,0.842573,0.863280,8.60
+optdigits,1,EvoSeedRNSA,16,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,2.93
+optdigits,1,EvoSeedRNSA,17,ok,0.854013,0.876427,0.830760,11.41
+optdigits,1,EvoSeedRNSA,18,ok,0.688667,0.754320,0.626120,1.02
+optdigits,1,EvoSeedRNSA,19,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,1.35
+optdigits,1,NSADE,0,ok,0.886317,0.890800,0.882320,0.38
+optdigits,1,NSADE,1,ok,0.789983,0.823667,0.755440,0.52
+optdigits,1,NSADE,2,ok,0.781170,0.802920,0.758280,0.21
+optdigits,1,NSADE,3,ok,0.863690,0.876493,0.848827,0.13
+optdigits,1,NSADE,4,ok,0.886433,0.898093,0.872947,1.20
+optdigits,1,NSADE,5,ok,0.850587,0.872240,0.829307,0.35
+optdigits,1,NSADE,6,ok,0.789960,0.808400,0.771600,1.17
+optdigits,1,NSADE,7,ok,0.904617,0.896387,0.915187,0.58
+optdigits,1,NSADE,8,ok,0.924980,0.931867,0.918227,0.61
+optdigits,1,NSADE,9,ok,0.890833,0.897987,0.883907,0.52
+optdigits,1,NSADE,10,ok,0.699823,0.744587,0.653840,0.24
+optdigits,1,NSADE,11,ok,0.838080,0.882093,0.792760,0.65
+optdigits,1,NSADE,12,ok,0.910560,0.916840,0.902893,1.13
+optdigits,1,NSADE,13,ok,0.882497,0.896747,0.867547,0.66
+optdigits,1,NSADE,14,ok,0.791030,0.797160,0.785547,0.61
+optdigits,1,NSADE,15,ok,0.940330,0.949253,0.931227,0.13
+optdigits,1,NSADE,16,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.25
+optdigits,1,NSADE,17,ok,0.788453,0.829480,0.748680,0.83
+optdigits,1,NSADE,18,ok,0.871303,0.881760,0.861373,0.66
+optdigits,1,NSADE,19,ok,0.790113,0.810080,0.771347,0.36
+optdigits,1,NSAPSO,0,ok,0.917330,0.918227,0.917120,0.27
+optdigits,1,NSAPSO,1,ok,0.911990,0.930867,0.893413,0.35
+optdigits,1,NSAPSO,2,ok,0.920560,0.945280,0.896000,0.91
+optdigits,1,NSAPSO,3,ok,0.862417,0.886213,0.839240,0.40
+optdigits,1,NSAPSO,4,ok,0.825360,0.858133,0.793400,0.42
+optdigits,1,NSAPSO,5,ok,0.833230,0.860227,0.805853,0.80
+optdigits,1,NSAPSO,6,ok,0.933747,0.940467,0.926720,0.31
+optdigits,1,NSAPSO,7,ok,0.881747,0.901347,0.864040,0.39
+optdigits,1,NSAPSO,8,ok,0.871363,0.901040,0.842200,0.63
+optdigits,1,NSAPSO,9,ok,0.940427,0.947147,0.933067,1.39
+optdigits,1,NSAPSO,10,ok,0.914640,0.930307,0.897160,0.44
+optdigits,1,NSAPSO,11,ok,0.967387,0.977720,0.957013,0.21
+optdigits,1,NSAPSO,12,ok,0.838857,0.870360,0.805840,0.76
+optdigits,1,NSAPSO,13,ok,0.954680,0.965360,0.944907,0.37
+optdigits,1,NSAPSO,14,ok,0.928823,0.950747,0.906973,0.84
+optdigits,1,NSAPSO,15,ok,0.821503,0.846427,0.794800,0.37
+optdigits,1,NSAPSO,16,ok,0.946963,0.963947,0.928987,0.12
+optdigits,1,NSAPSO,17,ok,0.894393,0.929933,0.858693,0.11
+optdigits,1,NSAPSO,18,ok,0.797287,0.806253,0.789427,0.19
+optdigits,1,NSAPSO,19,ok,0.904917,0.925267,0.884160,0.42
+optdigits,1,GANSA,0,ok,0.876267,0.906453,0.845693,0.28
+optdigits,1,GANSA,1,ok,0.896683,0.905080,0.888520,2.37
+optdigits,1,GANSA,2,ok,0.904767,0.915147,0.894067,0.37
+optdigits,1,GANSA,3,ok,0.869853,0.900973,0.839840,0.30
+optdigits,1,GANSA,4,ok,0.876287,0.880040,0.872667,0.30
+optdigits,1,GANSA,5,ok,0.860453,0.889720,0.829640,0.14
+optdigits,1,GANSA,6,ok,0.904537,0.922040,0.889013,0.16
+optdigits,1,GANSA,7,ok,0.493490,0.554000,0.431267,0.81
+optdigits,1,GANSA,8,ok,0.915347,0.921960,0.908987,0.19
+optdigits,1,GANSA,9,ok,0.877637,0.912627,0.841040,0.11
+optdigits,1,GANSA,10,ok,0.813467,0.851413,0.777227,0.32
+optdigits,1,GANSA,11,ok,0.871757,0.880653,0.863200,1.36
+optdigits,1,GANSA,12,ok,0.923487,0.934840,0.911813,0.18
+optdigits,1,GANSA,13,ok,0.888930,0.904480,0.874053,0.53
+optdigits,1,GANSA,14,ok,0.739310,0.777373,0.700827,0.12
+optdigits,1,GANSA,15,ok,0.818703,0.851453,0.782613,0.09
+optdigits,1,GANSA,16,ok,0.903817,0.912800,0.894400,1.06
+optdigits,1,GANSA,17,ok,0.910583,0.923747,0.897173,0.32
+optdigits,1,GANSA,18,ok,0.904907,0.930187,0.879067,0.30
+optdigits,1,GANSA,19,ok,0.850800,0.860973,0.840387,0.17
+optdigits,1,ClonalNSA,0,ok,0.835713,0.853920,0.816627,1.14
+optdigits,1,ClonalNSA,1,ok,0.911637,0.907520,0.915733,7.40
+optdigits,1,ClonalNSA,2,ok,0.821967,0.860467,0.781240,0.71
+optdigits,1,ClonalNSA,3,ok,0.958280,0.960893,0.955573,0.56
+optdigits,1,ClonalNSA,4,ok,0.822920,0.864960,0.780640,0.36
+optdigits,1,ClonalNSA,5,ok,0.819583,0.841893,0.796733,0.34
+optdigits,1,ClonalNSA,6,ok,0.913233,0.923080,0.902813,0.12
+optdigits,1,ClonalNSA,7,ok,0.788170,0.794827,0.781280,0.51
+optdigits,1,ClonalNSA,8,ok,0.952257,0.973000,0.931773,2.49
+optdigits,1,ClonalNSA,9,ok,0.793853,0.848387,0.737680,1.59
+optdigits,1,ClonalNSA,10,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.49
+optdigits,1,ClonalNSA,11,ok,0.856823,0.888707,0.824533,0.60
+optdigits,1,ClonalNSA,12,ok,0.868870,0.894267,0.845053,0.41
+optdigits,1,ClonalNSA,13,ok,0.930327,0.946653,0.914053,3.66
+optdigits,1,ClonalNSA,14,ok,0.905153,0.929200,0.880773,3.05
+optdigits,1,ClonalNSA,15,ok,0.913830,0.938213,0.890333,6.13
+optdigits,1,ClonalNSA,16,ok,0.906727,0.920587,0.893627,2.81
+optdigits,1,ClonalNSA,17,ok,0.971493,0.981267,0.961040,0.23
+optdigits,1,ClonalNSA,18,ok,0.931123,0.942000,0.919093,0.38
+optdigits,1,ClonalNSA,19,ok,0.937670,0.959320,0.916093,2.94
+optdigits,1,IORNSA,0,ok,0.521950,0.526867,0.518347,0.09
+optdigits,1,IORNSA,1,ok,0.353277,0.379573,0.329547,0.07
+optdigits,1,IORNSA,2,ok,0.815713,0.835093,0.796733,0.06
+optdigits,1,IORNSA,3,ok,0.655960,0.671133,0.641480,0.06
+optdigits,1,IORNSA,4,ok,0.335200,0.376147,0.293720,0.09
+optdigits,1,IORNSA,5,ok,0.728607,0.755840,0.701427,0.32
+optdigits,1,IORNSA,6,ok,0.723800,0.737520,0.711160,0.08
+optdigits,1,IORNSA,7,ok,0.601867,0.609000,0.593160,0.09
+optdigits,1,IORNSA,8,ok,0.752753,0.784347,0.721493,0.06
+optdigits,1,IORNSA,9,ok,0.707047,0.713333,0.700920,0.06
+optdigits,1,IORNSA,10,ok,0.818520,0.855413,0.781133,0.20
+optdigits,1,IORNSA,11,ok,0.749773,0.742800,0.757467,0.07
+optdigits,1,IORNSA,12,ok,0.533690,0.569347,0.496920,0.08
+optdigits,1,IORNSA,13,ok,0.712497,0.762867,0.660187,0.06
+optdigits,1,IORNSA,14,ok,0.373623,0.384573,0.361587,0.09
+optdigits,1,IORNSA,15,ok,0.896427,0.893080,0.899693,0.17
+optdigits,1,IORNSA,16,ok,0.572883,0.593747,0.550787,0.06
+optdigits,1,IORNSA,17,ok,0.916167,0.943067,0.889467,0.39
+optdigits,1,IORNSA,18,ok,0.414067,0.410613,0.415773,0.36
+optdigits,1,IORNSA,19,ok,0.840697,0.859760,0.821493,0.06
+optdigits,1,ODNSA,0,ok,0.851123,0.845107,0.857627,0.12
+optdigits,1,ODNSA,1,ok,0.851123,0.845107,0.857627,0.12
+optdigits,1,ODNSA,2,ok,0.784597,0.821453,0.746293,0.26
+optdigits,1,ODNSA,3,ok,0.794303,0.830133,0.757933,0.08
+optdigits,1,ODNSA,4,ok,0.793917,0.836960,0.751053,0.07
+optdigits,1,ODNSA,5,ok,0.903587,0.919280,0.887467,0.26
+optdigits,1,ODNSA,6,ok,0.970067,0.986480,0.953187,0.24
+optdigits,1,ODNSA,7,ok,0.964280,0.973800,0.954533,0.79
+optdigits,1,ODNSA,8,ok,0.893233,0.919760,0.867240,0.15
+optdigits,1,ODNSA,9,ok,0.842180,0.878680,0.804867,0.41
+optdigits,1,ODNSA,10,ok,0.796757,0.840747,0.752720,0.07
+optdigits,1,ODNSA,11,ok,0.903317,0.928213,0.879253,0.16
+optdigits,1,ODNSA,12,ok,0.851123,0.845107,0.857627,0.12
+optdigits,1,ODNSA,13,ok,0.794513,0.818333,0.770707,0.11
+optdigits,1,ODNSA,14,ok,0.880680,0.898507,0.862907,0.21
+optdigits,1,ODNSA,15,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.41
+optdigits,1,ODNSA,16,ok,0.946060,0.954547,0.938000,0.10
+optdigits,1,ODNSA,17,ok,0.889137,0.921827,0.855440,0.44
+optdigits,1,ODNSA,18,ok,0.686970,0.748267,0.624387,0.10
+optdigits,1,ODNSA,19,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.26
+optdigits,1,ChaoticNSA,0,ok,0.515110,0.524373,0.505547,0.11
+optdigits,1,ChaoticNSA,1,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.05
+optdigits,1,ChaoticNSA,2,ok,0.729820,0.748440,0.710907,0.08
+optdigits,1,ChaoticNSA,3,ok,0.663660,0.689973,0.636253,0.12
+optdigits,1,ChaoticNSA,4,ok,0.710760,0.746973,0.673307,0.13
+optdigits,1,ChaoticNSA,5,ok,0.225423,0.240400,0.210813,0.07
+optdigits,1,ChaoticNSA,6,ok,0.804610,0.796533,0.812453,0.11
+optdigits,1,ChaoticNSA,7,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.13
+optdigits,1,ChaoticNSA,8,ok,0.590333,0.615733,0.564960,0.08
+optdigits,1,ChaoticNSA,9,ok,0.637163,0.672253,0.602013,0.27
+optdigits,1,ChaoticNSA,10,ok,0.652607,0.676880,0.627680,0.11
+optdigits,1,ChaoticNSA,11,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.06
+optdigits,1,ChaoticNSA,12,ok,0.609050,0.636947,0.581453,0.10
+optdigits,1,ChaoticNSA,13,ok,0.499990,0.521960,0.477387,0.16
+optdigits,1,ChaoticNSA,14,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.07
+optdigits,1,ChaoticNSA,15,ok,0.313823,0.336067,0.292000,0.07
+optdigits,1,ChaoticNSA,16,ok,0.809857,0.805253,0.814920,0.12
+optdigits,1,ChaoticNSA,17,ok,0.384730,0.404667,0.365427,0.08
+optdigits,1,ChaoticNSA,18,ok,0.114697,0.132800,0.096507,0.92
+optdigits,1,ChaoticNSA,19,ok,0.460323,0.501933,0.419627,0.44
+optdigits,1,HNSAIDSA,0,ok,0.987297,0.985027,0.989387,0.17
+optdigits,1,HNSAIDSA,1,ok,0.997483,0.996333,0.998787,1.13
+optdigits,1,HNSAIDSA,2,ok,0.992627,0.993093,0.992267,0.81
+optdigits,1,HNSAIDSA,3,ok,0.997350,0.995827,0.998827,1.70
+optdigits,1,HNSAIDSA,4,ok,0.996683,0.995187,0.998240,1.06
+optdigits,1,HNSAIDSA,5,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.04
+optdigits,1,HNSAIDSA,6,ok,0.988397,0.988373,0.988507,0.14
+optdigits,1,HNSAIDSA,7,ok,0.550987,0.523947,0.576333,0.22
+optdigits,1,HNSAIDSA,8,ok,0.997987,0.997413,0.998613,1.69
+optdigits,1,HNSAIDSA,9,ok,0.997460,0.996320,0.998733,1.33
+optdigits,1,HNSAIDSA,10,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.03
+optdigits,1,HNSAIDSA,11,ok,0.548543,0.525560,0.569480,0.08
+optdigits,1,HNSAIDSA,12,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.03
+optdigits,1,HNSAIDSA,13,ok,0.997717,0.996507,0.998827,1.33
+optdigits,1,HNSAIDSA,14,ok,0.990883,0.989800,0.992040,0.28
+optdigits,1,HNSAIDSA,15,ok,0.998430,0.997653,0.999293,1.28
+optdigits,1,HNSAIDSA,16,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.06
+optdigits,1,HNSAIDSA,17,ok,0.997440,0.996067,0.998893,1.47
+optdigits,1,HNSAIDSA,18,ok,0.997860,0.996960,0.998773,1.33
+optdigits,1,HNSAIDSA,19,ok,0.548487,0.524333,0.571093,0.08
+optdigits,1,NSAII,0,ok,0.992773,0.991307,0.994627,0.14
+optdigits,1,NSAII,1,ok,0.997300,0.996133,0.998547,1.39
+optdigits,1,NSAII,2,ok,0.997213,0.996027,0.998373,1.49
+optdigits,1,NSAII,3,ok,0.994657,0.994147,0.995387,0.19
+optdigits,1,NSAII,4,ok,0.997527,0.996213,0.998907,1.30
+optdigits,1,NSAII,5,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.06
+optdigits,1,NSAII,6,ok,0.997243,0.996013,0.998547,1.22
+optdigits,1,NSAII,7,ok,0.567037,0.559293,0.574480,0.08
+optdigits,1,NSAII,8,ok,0.993653,0.992827,0.994573,0.13
+optdigits,1,NSAII,9,ok,0.997430,0.995733,0.999253,1.12
+optdigits,1,NSAII,10,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.09
+optdigits,1,NSAII,11,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.08
+optdigits,1,NSAII,12,ok,0.311620,0.311187,0.311013,0.05
+optdigits,1,NSAII,13,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.04
+optdigits,1,NSAII,14,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.03
+optdigits,1,NSAII,15,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.11
+optdigits,1,NSAII,16,ok,0.290037,0.285027,0.294653,0.07
+optdigits,1,NSAII,17,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.03
+optdigits,1,NSAII,18,ok,0.998473,0.997507,0.999587,1.69
+optdigits,1,NSAII,19,ok,0.992537,0.993067,0.992267,0.19
+optdigits,1,NSNAD,0,ok,0.740823,0.759027,0.720627,0.05
+optdigits,1,NSNAD,1,ok,0.624587,0.621960,0.627387,0.08
+optdigits,1,NSNAD,2,ok,0.894107,0.908507,0.879067,0.04
+optdigits,1,NSNAD,3,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.05
+optdigits,1,NSNAD,4,ok,0.815400,0.819107,0.810800,0.11
+optdigits,1,NSNAD,5,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.04
+optdigits,1,NSNAD,6,ok,0.642010,0.662920,0.621880,0.03
+optdigits,1,NSNAD,7,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.03
+optdigits,1,NSNAD,8,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.14
+optdigits,1,NSNAD,9,ok,0.850233,0.836160,0.864120,0.15
+optdigits,1,NSNAD,10,ok,0.930373,0.930987,0.929733,0.07
+optdigits,1,NSNAD,11,ok,0.876480,0.883400,0.869440,0.09
+optdigits,1,NSNAD,12,ok,0.603283,0.611920,0.594067,0.06
+optdigits,1,NSNAD,13,ok,0.794303,0.830133,0.757933,0.05
+optdigits,1,NSNAD,14,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.04
+optdigits,1,NSNAD,15,ok,0.916850,0.923627,0.910213,0.17
+optdigits,1,NSNAD,16,ok,0.753917,0.767333,0.741507,0.04
+optdigits,1,NSNAD,17,ok,0.658900,0.658440,0.659160,0.03
+optdigits,1,NSNAD,18,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.03
+optdigits,1,NSNAD,19,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.03
+optdigits,1,OALFBNSA,0,ok,0.499250,0.499000,0.499500,0.26
+optdigits,1,OALFBNSA,1,ok,0.499250,0.499000,0.499500,0.23
+optdigits,1,OALFBNSA,2,ok,0.989880,0.988867,0.990693,26.19
+optdigits,1,OALFBNSA,3,ok,0.988225,0.986153,0.989893,51.39
+optdigits,1,OALFBNSA,4,ok,0.499250,0.499000,0.499500,0.17
+optdigits,1,OALFBNSA,5,ok,0.499250,0.499000,0.499500,0.18
+optdigits,1,OALFBNSA,6,ok,0.992197,0.990193,0.993647,27.39
+optdigits,1,OALFBNSA,7,ok,0.499250,0.499000,0.499500,0.14
+optdigits,1,OALFBNSA,8,ok,0.499250,0.499000,0.499500,0.17
+optdigits,1,OALFBNSA,9,ok,0.499250,0.499000,0.499500,0.16
+optdigits,1,OALFBNSA,10,ok,0.992257,0.990327,0.993673,34.27
+optdigits,1,OALFBNSA,11,ok,0.499250,0.499000,0.499500,0.13
+optdigits,1,OALFBNSA,12,ok,0.991842,0.993260,0.990233,53.24
+optdigits,1,OALFBNSA,13,ok,0.499250,0.499000,0.499500,0.21
+optdigits,1,OALFBNSA,14,ok,0.499250,0.499000,0.499500,0.18
+optdigits,1,OALFBNSA,15,ok,0.499250,0.499000,0.499500,0.21
+optdigits,1,OALFBNSA,16,ok,0.992610,0.990860,0.993673,33.82
+optdigits,1,OALFBNSA,17,ok,0.499250,0.499000,0.499500,0.20
+optdigits,1,OALFBNSA,18,ok,0.499250,0.499000,0.499500,0.17
+optdigits,1,OALFBNSA,19,ok,0.499250,0.499000,0.499500,0.18
+optdigits,1,OALIDetector,0,ok,0.997690,0.996453,0.998853,1.08
+optdigits,1,OALIDetector,1,ok,0.997690,0.996453,0.998853,1.07
+optdigits,1,OALIDetector,2,ok,0.980847,0.976560,0.984907,0.03
+optdigits,1,OALIDetector,3,ok,0.997690,0.996453,0.998853,1.10
+optdigits,1,OALIDetector,4,ok,0.996813,0.995467,0.998080,1.15
+optdigits,1,OALIDetector,5,ok,0.981347,0.976560,0.985907,0.03
+optdigits,1,OALIDetector,6,ok,0.996813,0.995467,0.998080,1.36
+optdigits,1,OALIDetector,7,ok,0.997200,0.995467,0.998853,1.12
+optdigits,1,OALIDetector,8,ok,0.997690,0.996453,0.998853,0.94
+optdigits,1,OALIDetector,9,ok,0.997690,0.996453,0.998853,1.22
+optdigits,1,OALIDetector,10,ok,0.996813,0.995467,0.998080,1.16
+optdigits,1,OALIDetector,11,ok,0.980893,0.976560,0.985027,0.07
+optdigits,1,OALIDetector,12,ok,0.998043,0.996840,0.999173,0.41
+optdigits,1,OALIDetector,13,ok,0.997590,0.996040,0.999173,0.43
+optdigits,1,OALIDetector,14,ok,0.981347,0.976560,0.985907,0.07
+optdigits,1,OALIDetector,15,ok,0.407307,0.387627,0.426387,0.03
+optdigits,1,OALIDetector,16,ok,0.996813,0.995467,0.998080,1.55
+optdigits,1,OALIDetector,17,ok,0.997690,0.996453,0.998853,1.56
+optdigits,1,OALIDetector,18,ok,0.997690,0.996453,0.998853,1.65
+optdigits,1,OALIDetector,19,ok,0.407307,0.387627,0.426387,0.03
+optdigits,1,NSSAC,0,ok,0.851123,0.845107,0.857627,0.04
+optdigits,1,NSSAC,1,ok,0.969160,0.978413,0.959000,0.13
+optdigits,1,NSSAC,2,ok,0.795250,0.840253,0.749133,0.05
+optdigits,1,NSSAC,3,ok,0.840980,0.861547,0.821773,0.08
+optdigits,1,NSSAC,4,ok,0.968923,0.980640,0.956733,0.17
+optdigits,1,NSSAC,5,ok,0.966340,0.975547,0.956093,0.16
+optdigits,1,NSSAC,6,ok,0.966037,0.976240,0.955533,0.17
+optdigits,1,NSSAC,7,ok,0.880787,0.885973,0.875027,0.07
+optdigits,1,NSSAC,8,ok,0.966037,0.976240,0.955533,0.14
+optdigits,1,NSSAC,9,ok,0.753917,0.767333,0.741507,0.05
+optdigits,1,NSSAC,10,ok,0.894107,0.908507,0.879067,0.03
+optdigits,1,NSSAC,11,ok,0.794303,0.830133,0.757933,0.03
+optdigits,1,NSSAC,12,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.03
+optdigits,1,NSSAC,13,ok,0.793917,0.836960,0.751053,0.08
+optdigits,1,NSSAC,14,ok,0.916593,0.926760,0.905773,0.11
+optdigits,1,NSSAC,15,ok,0.880860,0.888227,0.873653,0.06
+optdigits,1,NSSAC,16,ok,0.779360,0.812160,0.746360,0.04
+optdigits,1,NSSAC,17,ok,0.794303,0.830133,0.757933,0.04
+optdigits,1,NSSAC,18,ok,0.878540,0.909253,0.849493,0.04
+optdigits,1,NSSAC,19,ok,0.794303,0.830133,0.757933,0.05
+optdigits,1,MNSA,0,ok,0.854387,0.870187,0.837947,0.34
+optdigits,1,MNSA,1,ok,0.848343,0.875387,0.821680,0.24
+optdigits,1,MNSA,2,ok,0.905997,0.928173,0.883813,0.27
+optdigits,1,MNSA,3,ok,0.937773,0.941773,0.932813,2.01
+optdigits,1,MNSA,4,ok,0.859673,0.891547,0.826213,0.15
+optdigits,1,MNSA,5,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.04
+optdigits,1,MNSA,6,ok,0.908813,0.932213,0.885800,0.72
+optdigits,1,MNSA,7,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.05
+optdigits,1,MNSA,8,ok,0.946853,0.950027,0.943733,2.03
+optdigits,1,MNSA,9,ok,0.902157,0.918867,0.885267,0.59
+optdigits,1,MNSA,10,ok,0.874367,0.883600,0.864773,0.12
+optdigits,1,MNSA,11,ok,0.855970,0.874720,0.837227,0.19
+optdigits,1,MNSA,12,ok,0.940127,0.948240,0.933680,0.40
+optdigits,1,MNSA,13,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.07
+optdigits,1,MNSA,14,ok,0.817883,0.866053,0.770187,0.12
+optdigits,1,MNSA,15,ok,0.867700,0.884987,0.850293,0.34
+optdigits,1,MNSA,16,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.12
+optdigits,1,MNSA,17,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.06
+optdigits,1,MNSA,18,ok,0.944907,0.950627,0.938627,1.97
+optdigits,1,MNSA,19,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.20
+optdigits,1,MultiShapeNSA,0,ok,0.516630,0.504440,0.528827,25.91
+optdigits,1,MultiShapeNSA,1,ok,0.499250,0.499000,0.499500,25.40
+optdigits,1,MultiShapeNSA,2,error: ValueError: No detector survived negative selection. Reduce self_radius or increase max_cand,,,,0.03
+optdigits,1,MultiShapeNSA,3,ok,0.499500,0.499000,0.500000,24.22
+optdigits,1,MultiShapeNSA,4,ok,0.478750,0.478000,0.479500,54.65
+optdigits,1,MultiShapeNSA,5,ok,0.910670,0.919480,0.901213,28.26
+optdigits,1,MultiShapeNSA,6,error: ValueError: No detector survived negative selection. Reduce self_radius or increase max_cand,,,,0.02
+optdigits,1,MultiShapeNSA,7,error: ValueError: No detector survived negative selection. Reduce self_radius or increase max_cand,,,,0.02
+optdigits,1,MultiShapeNSA,8,ok,0.974713,0.987933,0.961520,0.20
+optdigits,1,MultiShapeNSA,9,ok,0.981697,0.991600,0.972120,0.18
+optdigits,1,MultiShapeNSA,10,ok,0.534127,0.535867,0.532307,45.65
+optdigits,1,MultiShapeNSA,11,ok,0.851843,0.860840,0.843333,0.34
+optdigits,1,MultiShapeNSA,12,ok,0.974233,0.986120,0.961827,1.93
+optdigits,1,MultiShapeNSA,13,ok,0.375250,0.377000,0.373500,22.08
+optdigits,1,MultiShapeNSA,14,ok,0.349850,0.352967,0.346727,18.85
+optdigits,1,MultiShapeNSA,15,ok,0.966927,0.982853,0.950667,0.21
+optdigits,1,MultiShapeNSA,16,ok,0.759440,0.794040,0.723693,0.46
+optdigits,1,MultiShapeNSA,17,ok,0.962310,0.975067,0.949013,0.40
+optdigits,1,MultiShapeNSA,18,ok,0.895030,0.908840,0.880853,0.14
+optdigits,1,MultiShapeNSA,19,ok,0.966927,0.982853,0.950667,0.20
+optdigits,1,FuzzyNSA,0,ok,0.492880,0.489500,0.496253,0.30
+optdigits,1,FuzzyNSA,1,ok,0.495500,0.494500,0.496500,0.14
+optdigits,1,FuzzyNSA,2,ok,0.492000,0.490500,0.493500,0.10
+optdigits,1,FuzzyNSA,3,ok,0.499500,0.499500,0.499500,0.06
+optdigits,1,FuzzyNSA,4,ok,0.490250,0.490000,0.490500,0.47
+optdigits,1,FuzzyNSA,5,ok,0.498250,0.498500,0.498000,0.12
+optdigits,1,FuzzyNSA,6,ok,0.499500,0.499500,0.499500,0.03
+optdigits,1,FuzzyNSA,7,ok,0.208800,0.211473,0.206153,0.07
+optdigits,1,FuzzyNSA,8,ok,0.496922,0.500440,0.493420,0.17
+optdigits,1,FuzzyNSA,9,ok,0.499330,0.502167,0.496500,0.12
+optdigits,1,FuzzyNSA,10,ok,0.481000,0.483500,0.478500,0.26
+optdigits,1,FuzzyNSA,11,ok,0.478868,0.479953,0.477907,0.60
+optdigits,1,FuzzyNSA,12,ok,0.499417,0.499200,0.499640,0.17
+optdigits,1,FuzzyNSA,13,ok,0.392122,0.368200,0.417760,0.04
+optdigits,1,FuzzyNSA,14,ok,0.506500,0.501667,0.511333,0.38
+optdigits,1,FuzzyNSA,15,ok,0.499875,0.498227,0.501547,0.10
+optdigits,1,FuzzyNSA,16,ok,0.534143,0.532560,0.536013,0.22
+optdigits,1,FuzzyNSA,17,ok,0.499433,0.506100,0.492760,0.39
+optdigits,1,FuzzyNSA,18,ok,0.494750,0.495000,0.494500,0.08
+optdigits,1,FuzzyNSA,19,ok,0.498500,0.498500,0.498500,0.06

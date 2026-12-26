@@ -1,0 +1,30 @@
+\begin{table}[t]
+\caption{Cold start: mean AUC on the 49 data sets by number of normal training rows (default parameters). Best and median: of the 43 detectors; the best one differs by column.}
+\label{tab:cold}
+\footnotesize\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+Training rows & 10 & 25 & 50 & 100 & all \\
+\midrule
+\multicolumn{6}{@{}l}{\emph{Original features}} \\
+1-NN & \textbf{0.784} & \textbf{0.810} & \textbf{0.825} & \textbf{0.836} & \textbf{0.865} \\
+Local outlier factor & 0.744 & 0.760 & 0.783 & 0.799 & 0.827 \\
+Isolation forest & 0.727 & 0.752 & 0.771 & 0.786 & 0.800 \\
+One-class SVM & 0.774 & 0.792 & 0.794 & 0.795 & 0.789 \\
+Kernel density & 0.778 & 0.795 & 0.799 & 0.801 & 0.798 \\
+\code{PRR2NSA} & 0.782 & 0.798 & 0.804 & 0.795 & 0.684 \\
+Best detector & 0.782 & 0.807 & 0.824 & 0.835 & 0.864 \\
+Median detector & 0.759 & 0.769 & 0.769 & 0.767 & 0.736 \\
+\midrule
+\multicolumn{6}{@{}l}{\emph{Two principal components}} \\
+1-NN & 0.710 & 0.718 & 0.726 & 0.735 & \textbf{0.730} \\
+Local outlier factor & 0.646 & 0.676 & 0.697 & 0.725 & 0.712 \\
+Isolation forest & 0.681 & 0.695 & 0.712 & 0.721 & 0.715 \\
+One-class SVM & 0.706 & 0.696 & 0.696 & 0.693 & 0.673 \\
+Kernel density & 0.678 & 0.668 & 0.671 & 0.667 & 0.658 \\
+\code{PRR2NSA} & 0.710 & \textbf{0.721} & 0.732 & 0.735 & 0.696 \\
+Best detector & \textbf{0.715} & \textbf{0.721} & \textbf{0.733} & \textbf{0.742} & 0.722 \\
+Median detector & 0.710 & 0.714 & 0.725 & 0.730 & 0.696 \\
+\bottomrule
+\end{tabular}
+\end{table}

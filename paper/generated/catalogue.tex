@@ -1,0 +1,54 @@
+\begin{table*}[t]
+\caption{The detectors of \tool{}. F: C = core mechanism of the source implemented, I = interpretation of a short description. \textsuperscript{y}: can use labelled anomalies; \textsuperscript{o}: learns online. $\dagger$: source known to us only through the review. Syn.\ and Real: mean AUC on the synthetic and the real benchmark of Section~\ref{sec:benchmark}; $\ast$: mean over the data sets on which the detector finished. For comparison, the nearest-neighbour baseline reaches 0.992 and 0.865, the isolation forest 0.974 and 0.800.}
+\label{tab:catalogue}
+\footnotesize\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{0.93}
+\begin{tabular}{@{}lllcccc@{}}
+\toprule
+Family & Class & Mechanism & Source & F & Syn. & Real \\
+\midrule
+Binary & \code{BinaryNSA} & Random strings censored by Hamming, r-contiguous or r-chunk matching & \cite{forrest1994self} & C & 0.898 & 0.565 \\
+ & \code{RChunkNSA} & Complete r-chunk detector set with feature permutations & \cite{balthrop2002coverage} & C & 0.973 & 0.780 \\
+Real-valued & \code{RNSA} & Equal-radius detectors that migrate and age & \cite{gonzalez2003anomaly} & C & 0.942 & 0.644 \\
+ & \code{RRNSA} & Monte Carlo detector count, then simulated annealing & \cite{gonzalez2003randomized} & C & 0.960 & 0.642 \\
+Variable radius & \code{VDetector} & Variable radii with a statistical coverage test & \cite{ji2009vdetector} & C & 0.993 & 0.736 \\
+ & \code{BoundaryVDetector} & V-detector that treats edge self samples collectively & \cite{gupta2022negative}\rlap{\textsuperscript{$\dagger$}} & I & 0.993 & 0.748 \\
+ & \code{IVRNSA} & Skips tolerance checks for covered candidates & \cite{gupta2022negative}\rlap{\textsuperscript{$\dagger$}} & I & 0.993 & 0.736 \\
+ & \code{BIORVNSA} & Self-edge inhibition and detector self-inhibition & \cite{cui2015biorv} & I & 0.991 & 0.745 \\
+ & \code{RENNSA} & Limits pairwise detector overlap & \cite{ren2021novel} & I & 0.993 & 0.756 \\
+Grid & \code{GridNSA} & Empty grid cells as detectors & \cite{gupta2022negative} & C & 0.872 & 0.563 \\
+ & \code{GFRNSA} & Grid file: candidates shared out over adaptive cells & \cite{chen2014gfrnsa} & I & 0.957 & 0.605 \\
+ & \code{GBRNSA} & Ordered candidate filtering and removal of contained detectors & \cite{zhang2013gbrnsa} & C & 0.993 & 0.736 \\
+ & \code{MatrixNSA} & Feature-by-level matrices matched by inner product & \cite{yi2008matrix} & I & 0.866 & 0.726 \\
+Boundary & \code{FBNSA} & Closed layer of cells around self, constant or variable size & \cite{li2015fbnsa} & C & 0.992 & 0.774 \\
+ & \code{VORNSA} & Detectors at Voronoi vertices of the self set & \cite{zhu2017vornsa} & C & 0.973 & 0.787\rlap{\textsuperscript{$\ast$}} \\
+Adaptive & \code{ANSA} & Adaptive self profile and growing detectors & \cite{zeng2009ansa} & I & 0.990 & 0.701 \\
+ & \code{AINSA} & Immunoregulated positions and adaptive self radii & \cite{deng2020ainsa} & I & 0.976 & 0.762 \\
+Robust & \code{ORNSA} & Splits off self outliers and adds suppressor detectors & \cite{li2010ornsa} & C & 0.993 & 0.758 \\
+ & \code{FtNSA} & Further training adds self detectors & \cite{gong2012ftnsa} & C & 0.994 & 0.826 \\
+Clustering & \code{CBNSA} & Tolerance against hierarchical self clusters & \cite{chen2013cbnsa} & C & 0.977 & 0.717 \\
+ & \code{HCRNSA} & Coarse-to-fine sampling around self clusters & \cite{chen2011hcrnsa} & C & 0.976 & 0.668 \\
+ & \code{PRR2NSA} & Dual selection: APC envelopes plus T-cell detectors & \cite{zheng2013prr2} & C & 0.993 & 0.684 \\
+ & \code{CNSA} & Self clusters with fruit fly optimisation & \cite{chikh2019cnsa} & I & 0.994 & 0.739 \\
+Density & \code{DENSA} & Gaussian-mixture self region, dynamic detector count & \cite{fouladvand2017densa} & I & 0.984 & 0.682 \\
+ & \code{AntigenNSA} & Candidates concentrated by antigen density & \cite{yang2017antigen} & I & 0.988 & 0.732 \\
+Optimisation & \code{OptimizedNSA} & Re-heating simulated annealing & \cite{xu2011optimization} & I & 0.985 & 0.749 \\
+ & \code{EvoSeedRNSA} & Evolves the random seeds of the detector set & \cite{zhang2014evoseed} & C & 0.973 & 0.699 \\
+ & \code{NSADE} & Differential evolution with a LOF objective & \cite{idris2014de} & I & 0.994 & 0.759 \\
+ & \code{NSAPSO} & Particle swarm with ring neighbourhoods & \cite{idris2014pso} & I & 0.994 & 0.745 \\
+ & \code{GANSA} & Genetic algorithm over detector positions & \cite{gao2006genetic} & I & 0.993 & 0.746 \\
+ & \code{ClonalNSA} & Clonal selection with receptor editing & \cite{gao2006clonal} & I & 0.994 & 0.764 \\
+ & \code{IORNSA} & Immune optimisation in layers from far to near & \cite{xiao2015iornsa} & I & 0.991 & 0.663 \\
+ & \code{ODNSA} & Optimised detector radii & \cite{selahshoor2019odnsa} & I & 0.993 & 0.739 \\
+ & \code{ChaoticNSA} & Chaotic candidate generation and local search & \cite{aydin2010chaotic} & I & 0.991 & 0.696 \\
+Hybrid & \code{HNSAIDSA}\textsuperscript{y} & Detectors from self and from known attacks & \cite{chikh2014hnsaidsa} & I & 0.994 & 0.826 \\
+ & \code{NSAII}\textsuperscript{y} & Equal-radius self and non-self detectors that vote & \cite{gupta2022negative} & I & 0.980 & 0.815 \\
+ & \code{NSNAD}\textsuperscript{y} & V-detector on a relevant feature subset & \cite{belhadj2020nsnad} & I & 0.990 & 0.725 \\
+Online & \code{OALFBNSA}\textsuperscript{y}\textsuperscript{o} & Boundary-fixed NSA with online learning & \cite{li2016oalfb} & I & 0.990 & 0.767 \\
+ & \code{OALIDetector}\textsuperscript{y}\textsuperscript{o} & Online interface between self and non-self & \cite{li2015oali} & I & 0.991 & 0.864 \\
+ & \code{NSSAC}\textsuperscript{y}\textsuperscript{o} & Detectors that resize and move with feedback & \cite{fakhari2011nssac} & I & 0.993 & 0.736 \\
+Ensemble & \code{MNSA} & Several populations with co-stimulation & \cite{pamukov2017mnsa} & I & 0.995 & 0.764 \\
+Shape & \code{MultiShapeNSA} & Spheres, boxes and ellipsoids & \cite{balachandran2007multishape} & I & 0.994 & 0.695\rlap{\textsuperscript{$\ast$}} \\
+ & \code{FuzzyNSA} & Readable fuzzy rules & \cite{gomez2003fuzzy} & I & 0.881 & 0.706 \\
+\bottomrule
+\end{tabular}
+\end{table*}
