@@ -18,9 +18,11 @@ benchmark_collections.py and a Gaussian kernel density estimate with Scott's
 bandwidth.
 
 Usage: python benchmark_cold_start.py PYOD_DIR ADBENCH_DIR [dataset ...]
-           [--seeds 0,1,2,3,4] [--limit 120] [--jobs 1]   (needs nsa-od 1.1.0)
+           [--seeds 0,1,2,3,4] [--limit 120] [--jobs 1] [--models A,B]
+           (needs nsa-od 2.0.1)
 Writes results/cold_start/<dataset>__seed<seed>.csv. A file that exists is not
-computed again.
+computed again, unless --models names the methods to run again in it; the rows
+of the other methods are then kept.
 """
 
 import os
@@ -29,7 +31,6 @@ for _name in ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "VECLIB_MAXIMUM_THREADS
     os.environ.setdefault(_name, "1")
 
 import argparse
-import csv
 import signal
 import sys
 import time
@@ -44,7 +45,15 @@ from sklearn.preprocessing import MinMaxScaler
 
 sys.path.insert(0, str(Path(__file__).parent))  # for python -I
 
-from benchmark_collections import BASELINES, TooLong, baseline, catalogue, load, split
+from benchmark_collections import (
+    BASELINES,
+    TooLong,
+    baseline,
+    catalogue,
+    load,
+    split,
+    write_rows,
+)
 
 import nsa_test_lab  # noqa: E402
 from nsa_test_lab import build_model, model_names
@@ -70,7 +79,7 @@ def _alarm(signum, frame):
 
 
 def run(task):
-    path, dataset, seed, limit, out = task
+    path, dataset, seed, limit, out, only = task
     signal.signal(signal.SIGALRM, _alarm)
     warnings.simplefilter("ignore")
     X, y = load(Path(path))
@@ -80,39 +89,36 @@ def run(task):
     cases = [("native", size, everything) for size in SIZES]
     cases.append(("native", "all", ["KDE"]))
     cases += [("pca2", size, everything) for size in (*SIZES, "all")]
-    partial = out.with_suffix(".part")
-    with partial.open("w", newline="") as handle:
-        writer = csv.writer(handle)
-        writer.writerow(["dataset", "seed", "features", "size", "n_train", "model", "status",
-                         "roc_auc", "average_precision", "seconds"])
-        for features, size, models in cases:
-            rows = X_train if size == "all" else X_train[:size]
-            A, B = (rows, X_test) if features == "native" else project(rows, X_test, seed)
-            for name in models:
-                start = time.perf_counter()
-                status, auc, precision = "ok", "", ""
-                signal.alarm(limit)
-                try:
-                    if name == "KDE":
-                        scores = kde(A, B)
-                    elif name in BASELINES:
-                        scores = baseline(name, A, B, seed)
-                    else:
-                        model = build_model(name, random_state=seed, calibration_folds=None)
-                        scores = model.fit(A).decision_function(B)
-                    signal.alarm(0)
-                    auc = f"{roc_auc_score(y_test, scores):.6f}"
-                    precision = f"{average_precision_score(y_test, scores):.6f}"
-                except TooLong:
-                    status = "too long"
-                except Exception as error:  # noqa: BLE001
-                    signal.alarm(0)
-                    status = f"error: {type(error).__name__}: {str(error)[:80]}"
-                seconds = time.perf_counter() - start
-                writer.writerow([dataset, seed, features, size, len(rows), name, status, auc,
-                                 precision, f"{seconds:.2f}"])
-                handle.flush()
-    partial.rename(out)
+    header = ["dataset", "seed", "features", "size", "n_train", "model", "status", "roc_auc",
+              "average_precision", "seconds"]
+    results = []
+    for features, size, models in cases:
+        rows = X_train if size == "all" else X_train[:size]
+        A, B = (rows, X_test) if features == "native" else project(rows, X_test, seed)
+        for name in (m for m in models if not only or m in only):
+            start = time.perf_counter()
+            status, auc, precision = "ok", "", ""
+            signal.alarm(limit)
+            try:
+                if name == "KDE":
+                    scores = kde(A, B)
+                elif name in BASELINES:
+                    scores = baseline(name, A, B, seed)
+                else:
+                    model = build_model(name, random_state=seed, calibration_folds=None)
+                    scores = model.fit(A).decision_function(B)
+                signal.alarm(0)
+                auc = f"{roc_auc_score(y_test, scores):.6f}"
+                precision = f"{average_precision_score(y_test, scores):.6f}"
+            except TooLong:
+                status = "too long"
+            except Exception as error:  # noqa: BLE001
+                signal.alarm(0)
+                status = f"error: {type(error).__name__}: {str(error)[:80]}"
+            seconds = time.perf_counter() - start
+            results.append([dataset, seed, features, size, len(rows), name, status, auc,
+                            precision, f"{seconds:.2f}"])
+    write_rows(out, header, results, 5, only)
     return out.name
 
 
@@ -125,7 +131,9 @@ def main():
     parser.add_argument("--limit", type=int, default=120)
     parser.add_argument("--jobs", type=int, default=1)
     parser.add_argument("--out", default="cold_start")
+    parser.add_argument("--models", default="")
     args = parser.parse_args()
+    only = args.models.split(",") if args.models else None
     found = catalogue(args.pyod_dir, args.adbench_dir)
     out_dir = Path(__file__).parent / "results" / args.out
     out_dir.mkdir(parents=True, exist_ok=True)
@@ -133,8 +141,8 @@ def main():
     for dataset in args.datasets or found:
         for seed in (int(seed) for seed in args.seeds.split(",")):
             out = out_dir / f"{dataset}__seed{seed}.csv"
-            if not out.exists():
-                tasks.append((str(found[dataset][1]), dataset, seed, args.limit, out))
+            if only or not out.exists():
+                tasks.append((str(found[dataset][1]), dataset, seed, args.limit, out, only))
     tasks.sort(key=lambda task: -Path(task[0]).stat().st_size)
     print("nsa-od", nsa_test_lab.__version__, "-", len(tasks), "tasks", flush=True)
     with Pool(args.jobs, maxtasksperchild=1) as pool:

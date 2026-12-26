@@ -305,26 +305,6 @@ arrhythmia,0,GBRNSA,16,"error: ValueError: No detector survived negative selecti
 arrhythmia,0,GBRNSA,17,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.01
 arrhythmia,0,GBRNSA,18,ok,0.773803,0.838190,0.709170,0.01
 arrhythmia,0,GBRNSA,19,ok,0.787879,0.836247,0.733569,0.05
-arrhythmia,0,MatrixNSA,0,ok,0.769159,0.797980,0.744589,0.04
-arrhythmia,0,MatrixNSA,1,ok,0.752688,0.750777,0.757182,0.04
-arrhythmia,0,MatrixNSA,2,ok,0.770430,0.818765,0.720779,0.06
-arrhythmia,0,MatrixNSA,3,ok,0.775220,0.805361,0.743408,0.03
-arrhythmia,0,MatrixNSA,4,ok,0.760264,0.809246,0.710350,0.15
-arrhythmia,0,MatrixNSA,5,ok,0.777957,0.821290,0.732389,0.04
-arrhythmia,0,MatrixNSA,6,ok,0.779277,0.829060,0.730815,0.06
-arrhythmia,0,MatrixNSA,7,ok,0.780645,0.820901,0.742424,0.07
-arrhythmia,0,MatrixNSA,8,ok,0.757820,0.770202,0.743408,0.06
-arrhythmia,0,MatrixNSA,9,ok,0.769648,0.844988,0.688115,0.04
-arrhythmia,0,MatrixNSA,10,ok,0.759482,0.774476,0.739669,0.09
-arrhythmia,0,MatrixNSA,11,ok,0.786461,0.800311,0.770366,0.03
-arrhythmia,0,MatrixNSA,12,ok,0.786657,0.815268,0.759347,0.21
-arrhythmia,0,MatrixNSA,13,ok,0.766813,0.828671,0.701102,0.04
-arrhythmia,0,MatrixNSA,14,ok,0.781867,0.847125,0.715860,0.03
-arrhythmia,0,MatrixNSA,15,ok,0.790567,0.792347,0.789256,0.15
-arrhythmia,0,MatrixNSA,16,ok,0.797312,0.815462,0.774892,0.24
-arrhythmia,0,MatrixNSA,17,ok,0.772727,0.817016,0.723337,0.04
-arrhythmia,0,MatrixNSA,18,ok,0.785533,0.792347,0.778434,0.03
-arrhythmia,0,MatrixNSA,19,ok,0.786070,0.831002,0.732586,0.11
 arrhythmia,0,FBNSA,0,ok,0.754106,0.760295,0.748721,0.02
 arrhythmia,0,FBNSA,1,ok,0.750049,0.749806,0.752066,0.02
 arrhythmia,0,FBNSA,2,ok,0.750342,0.749806,0.752066,0.02
@@ -365,46 +345,6 @@ arrhythmia,0,VORNSA,16,ok,0.816129,0.851010,0.784730,88.95
 arrhythmia,0,VORNSA,17,ok,0.800000,0.830808,0.768201,88.90
 arrhythmia,0,VORNSA,18,ok,0.774389,0.828866,0.712712,44.77
 arrhythmia,0,VORNSA,19,ok,0.794721,0.847125,0.741047,89.04
-arrhythmia,0,ANSA,0,ok,0.734360,0.761655,0.705824,0.12
-arrhythmia,0,ANSA,1,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.01
-arrhythmia,0,ANSA,2,ok,0.788856,0.815657,0.761511,1.18
-arrhythmia,0,ANSA,3,ok,0.778495,0.832362,0.722550,0.42
-arrhythmia,0,ANSA,4,ok,0.760459,0.783023,0.734947,0.84
-arrhythmia,0,ANSA,5,ok,0.741202,0.758936,0.726682,1.14
-arrhythmia,0,ANSA,6,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.03
-arrhythmia,0,ANSA,7,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.01
-arrhythmia,0,ANSA,8,ok,0.717155,0.766706,0.670012,0.08
-arrhythmia,0,ANSA,9,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.01
-arrhythmia,0,ANSA,10,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.01
-arrhythmia,0,ANSA,11,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.01
-arrhythmia,0,ANSA,12,ok,0.780156,0.841298,0.706808,0.25
-arrhythmia,0,ANSA,13,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.01
-arrhythmia,0,ANSA,14,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.01
-arrhythmia,0,ANSA,15,ok,0.777615,0.807498,0.747737,0.76
-arrhythmia,0,ANSA,16,ok,0.761730,0.777584,0.745179,3.07
-arrhythmia,0,ANSA,17,ok,0.739443,0.827312,0.642464,0.25
-arrhythmia,0,ANSA,18,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.01
-arrhythmia,0,ANSA,19,ok,0.784262,0.835859,0.727273,0.45
-arrhythmia,0,AINSA,0,ok,0.780792,0.774087,0.782959,0.39
-arrhythmia,0,AINSA,1,ok,0.795161,0.810995,0.780598,0.75
-arrhythmia,0,AINSA,2,ok,0.789541,0.827700,0.751279,1.42
-arrhythmia,0,AINSA,3,ok,0.789101,0.809441,0.767218,2.52
-arrhythmia,0,AINSA,4,ok,0.802151,0.844017,0.756002,2.48
-arrhythmia,0,AINSA,5,ok,0.790274,0.846737,0.726289,0.68
-arrhythmia,0,AINSA,6,ok,0.783871,0.833528,0.728453,0.38
-arrhythmia,0,AINSA,7,ok,0.793842,0.844017,0.739079,0.10
-arrhythmia,0,AINSA,8,ok,0.790274,0.840909,0.732586,0.05
-arrhythmia,0,AINSA,9,ok,0.794966,0.838578,0.743998,0.08
-arrhythmia,0,AINSA,10,ok,0.776051,0.830808,0.717828,0.04
-arrhythmia,0,AINSA,11,ok,0.794282,0.806333,0.777843,4.42
-arrhythmia,0,AINSA,12,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.20
-arrhythmia,0,AINSA,13,ok,0.794037,0.841298,0.743408,0.19
-arrhythmia,0,AINSA,14,ok,0.797801,0.811772,0.782172,2.46
-arrhythmia,0,AINSA,15,ok,0.739541,0.829254,0.639709,0.04
-arrhythmia,0,AINSA,16,ok,0.791447,0.816822,0.766037,2.49
-arrhythmia,0,AINSA,17,ok,0.806647,0.848679,0.761511,5.50
-arrhythmia,0,AINSA,18,ok,0.805376,0.848679,0.754034,5.64
-arrhythmia,0,AINSA,19,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,1.59
 arrhythmia,0,ORNSA,0,ok,0.725953,0.776418,0.669225,0.09
 arrhythmia,0,ORNSA,1,ok,0.774878,0.825758,0.719795,0.09
 arrhythmia,0,ORNSA,2,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.01
@@ -545,26 +485,6 @@ arrhythmia,0,DENSA,16,ok,0.725171,0.830031,0.613341,0.05
 arrhythmia,0,DENSA,17,ok,0.757283,0.839355,0.667847,0.12
 arrhythmia,0,DENSA,18,ok,0.776637,0.849456,0.697757,0.06
 arrhythmia,0,DENSA,19,ok,0.763148,0.842852,0.674538,0.13
-arrhythmia,0,AntigenNSA,0,ok,0.761828,0.792347,0.726289,0.23
-arrhythmia,0,AntigenNSA,1,ok,0.758749,0.810606,0.701692,0.06
-arrhythmia,0,AntigenNSA,2,ok,0.767009,0.849845,0.668831,0.22
-arrhythmia,0,AntigenNSA,3,ok,0.789932,0.835859,0.737111,0.27
-arrhythmia,0,AntigenNSA,4,ok,0.740714,0.839355,0.624754,3.33
-arrhythmia,0,AntigenNSA,5,ok,0.780596,0.856061,0.703857,0.12
-arrhythmia,0,AntigenNSA,6,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.02
-arrhythmia,0,AntigenNSA,7,ok,0.767840,0.839355,0.693821,0.17
-arrhythmia,0,AntigenNSA,8,ok,0.777713,0.837801,0.707202,3.43
-arrhythmia,0,AntigenNSA,9,ok,0.766911,0.849845,0.668438,0.22
-arrhythmia,0,AntigenNSA,10,ok,0.757283,0.823038,0.680834,0.75
-arrhythmia,0,AntigenNSA,11,ok,0.757918,0.854118,0.658205,0.08
-arrhythmia,0,AntigenNSA,12,ok,0.766911,0.849845,0.668438,0.23
-arrhythmia,0,AntigenNSA,13,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.02
-arrhythmia,0,AntigenNSA,14,ok,0.761828,0.792347,0.726289,0.23
-arrhythmia,0,AntigenNSA,15,ok,0.739834,0.779526,0.695199,3.11
-arrhythmia,0,AntigenNSA,16,ok,0.771359,0.846737,0.682015,3.55
-arrhythmia,0,AntigenNSA,17,ok,0.744379,0.828089,0.643447,3.06
-arrhythmia,0,AntigenNSA,18,ok,0.787048,0.870435,0.693231,0.52
-arrhythmia,0,AntigenNSA,19,ok,0.744379,0.828089,0.643447,2.52
 arrhythmia,0,OptimizedNSA,0,ok,0.787928,0.807887,0.765250,0.49
 arrhythmia,0,OptimizedNSA,1,ok,0.764321,0.833528,0.690279,0.57
 arrhythmia,0,OptimizedNSA,2,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.02
@@ -705,26 +625,6 @@ arrhythmia,0,IORNSA,16,ok,0.715249,0.746115,0.685557,0.03
 arrhythmia,0,IORNSA,17,ok,0.734995,0.812160,0.653680,0.54
 arrhythmia,0,IORNSA,18,ok,0.724682,0.822650,0.626328,0.49
 arrhythmia,0,IORNSA,19,ok,0.730890,0.777195,0.682409,0.03
-arrhythmia,0,ODNSA,0,ok,0.725953,0.776418,0.669225,0.12
-arrhythmia,0,ODNSA,1,ok,0.725953,0.776418,0.669225,0.12
-arrhythmia,0,ODNSA,2,ok,0.780645,0.827700,0.730815,0.34
-arrhythmia,0,ODNSA,3,ok,0.731427,0.826146,0.627902,0.04
-arrhythmia,0,ODNSA,4,ok,0.742717,0.814880,0.665092,0.04
-arrhythmia,0,ODNSA,5,ok,0.777224,0.851010,0.695789,0.42
-arrhythmia,0,ODNSA,6,ok,0.780303,0.829254,0.728257,0.14
-arrhythmia,0,ODNSA,7,ok,0.786022,0.841686,0.723731,1.37
-arrhythmia,0,ODNSA,8,ok,0.745161,0.812937,0.671783,0.14
-arrhythmia,0,ODNSA,9,ok,0.765249,0.821873,0.705824,0.44
-arrhythmia,0,ODNSA,10,ok,0.765494,0.834693,0.688705,0.05
-arrhythmia,0,ODNSA,11,ok,0.772825,0.825758,0.718615,0.14
-arrhythmia,0,ODNSA,12,ok,0.725953,0.776418,0.669225,0.13
-arrhythmia,0,ODNSA,13,ok,0.772043,0.830031,0.709957,0.08
-arrhythmia,0,ODNSA,14,ok,0.725953,0.776418,0.669225,0.14
-arrhythmia,0,ODNSA,15,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.14
-arrhythmia,0,ODNSA,16,ok,0.780450,0.824592,0.735144,0.11
-arrhythmia,0,ODNSA,17,ok,0.781036,0.842075,0.713105,0.47
-arrhythmia,0,ODNSA,18,ok,0.785533,0.843629,0.723337,0.06
-arrhythmia,0,ODNSA,19,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.17
 arrhythmia,0,ChaoticNSA,0,ok,0.628983,0.637335,0.623573,0.11
 arrhythmia,0,ChaoticNSA,1,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.02
 arrhythmia,0,ChaoticNSA,2,ok,0.698094,0.804390,0.597206,0.04
@@ -825,66 +725,6 @@ arrhythmia,0,OALFBNSA,16,ok,0.754106,0.760295,0.748721,0.24
 arrhythmia,0,OALFBNSA,17,ok,0.754594,0.761072,0.749115,0.23
 arrhythmia,0,OALFBNSA,18,ok,0.750049,0.749806,0.752066,0.23
 arrhythmia,0,OALFBNSA,19,ok,0.754106,0.760295,0.748721,0.23
-arrhythmia,0,OALIDetector,0,ok,0.829668,0.848873,0.806572,0.02
-arrhythmia,0,OALIDetector,1,ok,0.826246,0.850816,0.796734,0.03
-arrhythmia,0,OALIDetector,2,ok,0.777908,0.751166,0.793782,0.01
-arrhythmia,0,OALIDetector,3,ok,0.832356,0.849262,0.809524,0.03
-arrhythmia,0,OALIDetector,4,ok,0.816129,0.837801,0.789847,0.03
-arrhythmia,0,OALIDetector,5,ok,0.784555,0.761849,0.794372,0.01
-arrhythmia,0,OALIDetector,6,ok,0.812414,0.839744,0.779614,0.03
-arrhythmia,0,OALIDetector,7,ok,0.812121,0.832945,0.787879,0.03
-arrhythmia,0,OALIDetector,8,ok,0.832258,0.849262,0.809524,0.03
-arrhythmia,0,OALIDetector,9,ok,0.830499,0.849262,0.806375,0.03
-arrhythmia,0,OALIDetector,10,ok,0.811828,0.833528,0.787485,0.03
-arrhythmia,0,OALIDetector,11,ok,0.781134,0.760101,0.793782,0.01
-arrhythmia,0,OALIDetector,12,ok,0.841349,0.867133,0.820150,0.01
-arrhythmia,0,OALIDetector,13,ok,0.838074,0.865773,0.812082,0.01
-arrhythmia,0,OALIDetector,14,ok,0.784409,0.761655,0.794372,0.01
-arrhythmia,0,OALIDetector,15,ok,0.774829,0.736014,0.803817,0.01
-arrhythmia,0,OALIDetector,16,ok,0.819453,0.841298,0.793388,0.03
-arrhythmia,0,OALIDetector,17,ok,0.829326,0.849650,0.804801,0.03
-arrhythmia,0,OALIDetector,18,ok,0.826246,0.850816,0.796734,0.03
-arrhythmia,0,OALIDetector,19,ok,0.784409,0.761655,0.794372,0.01
-arrhythmia,0,NSSAC,0,ok,0.725953,0.776418,0.669225,0.03
-arrhythmia,0,NSSAC,1,ok,0.772776,0.859557,0.673554,0.06
-arrhythmia,0,NSSAC,2,ok,0.765787,0.826146,0.700118,0.01
-arrhythmia,0,NSSAC,3,ok,0.788270,0.853730,0.718615,0.06
-arrhythmia,0,NSSAC,4,ok,0.774145,0.808275,0.731405,0.06
-arrhythmia,0,NSSAC,5,ok,0.781329,0.851399,0.704054,0.06
-arrhythmia,0,NSSAC,6,ok,0.774145,0.808275,0.731405,0.06
-arrhythmia,0,NSSAC,7,ok,0.745161,0.812937,0.671783,0.02
-arrhythmia,0,NSSAC,8,ok,0.774145,0.808275,0.731405,0.06
-arrhythmia,0,NSSAC,9,ok,0.779472,0.833916,0.723337,0.01
-arrhythmia,0,NSSAC,10,ok,0.747312,0.810995,0.679654,0.02
-arrhythmia,0,NSSAC,11,ok,0.731427,0.826146,0.627902,0.01
-arrhythmia,0,NSSAC,12,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.01
-arrhythmia,0,NSSAC,13,ok,0.742717,0.814880,0.665092,0.01
-arrhythmia,0,NSSAC,14,ok,0.772776,0.859557,0.673554,0.07
-arrhythmia,0,NSSAC,15,ok,0.728983,0.788462,0.666076,0.02
-arrhythmia,0,NSSAC,16,ok,0.723803,0.791958,0.642464,0.01
-arrhythmia,0,NSSAC,17,ok,0.731427,0.826146,0.627902,0.01
-arrhythmia,0,NSSAC,18,ok,0.782405,0.851787,0.701692,0.02
-arrhythmia,0,NSSAC,19,ok,0.731427,0.826146,0.627902,0.01
-arrhythmia,0,MNSA,0,ok,0.758602,0.788850,0.721173,0.52
-arrhythmia,0,MNSA,1,ok,0.772825,0.843629,0.696970,0.26
-arrhythmia,0,MNSA,2,ok,0.782014,0.856449,0.694215,0.19
-arrhythmia,0,MNSA,3,ok,0.757820,0.811772,0.692444,3.24
-arrhythmia,0,MNSA,4,ok,0.760802,0.835859,0.675325,0.07
-arrhythmia,0,MNSA,5,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.02
-arrhythmia,0,MNSA,6,ok,0.785728,0.851399,0.713105,1.12
-arrhythmia,0,MNSA,7,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.02
-arrhythmia,0,MNSA,8,ok,0.766667,0.839744,0.680834,3.80
-arrhythmia,0,MNSA,9,ok,0.780156,0.852564,0.696970,0.96
-arrhythmia,0,MNSA,10,ok,0.758407,0.813714,0.695592,0.11
-arrhythmia,0,MNSA,11,ok,0.765054,0.816434,0.707399,0.24
-arrhythmia,0,MNSA,12,ok,0.770479,0.849456,0.685950,1.14
-arrhythmia,0,MNSA,13,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.02
-arrhythmia,0,MNSA,14,ok,0.773314,0.847514,0.691854,0.16
-arrhythmia,0,MNSA,15,ok,0.766129,0.856838,0.663715,0.53
-arrhythmia,0,MNSA,16,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.06
-arrhythmia,0,MNSA,17,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.04
-arrhythmia,0,MNSA,18,ok,0.781378,0.819930,0.738489,4.68
-arrhythmia,0,MNSA,19,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.14
 arrhythmia,0,MultiShapeNSA,0,ok,0.671603,0.678127,0.665289,18.86
 arrhythmia,0,MultiShapeNSA,1,ok,0.753666,0.759713,0.747737,18.91
 arrhythmia,0,MultiShapeNSA,2,error: ValueError: No detector survived negative selection. Reduce self_radius or increase max_cand,,,,0.00
@@ -925,3 +765,163 @@ arrhythmia,0,FuzzyNSA,16,ok,0.740274,0.796620,0.682015,0.04
 arrhythmia,0,FuzzyNSA,17,ok,0.734457,0.737179,0.730421,0.10
 arrhythmia,0,FuzzyNSA,18,ok,0.774633,0.770396,0.779614,0.09
 arrhythmia,0,FuzzyNSA,19,ok,0.754154,0.757382,0.754624,0.05
+arrhythmia,0,OALIDetector,0,ok,0.826100,0.850427,0.796734,0.03
+arrhythmia,0,OALIDetector,1,ok,0.826100,0.850427,0.796734,0.01
+arrhythmia,0,OALIDetector,2,ok,0.812317,0.838967,0.780008,0.02
+arrhythmia,0,OALIDetector,3,ok,0.778886,0.812549,0.757773,0.01
+arrhythmia,0,OALIDetector,4,ok,0.820381,0.851399,0.782172,0.01
+arrhythmia,0,OALIDetector,5,ok,0.778886,0.812549,0.757773,0.01
+arrhythmia,0,OALIDetector,6,ok,0.817742,0.839744,0.794963,0.01
+arrhythmia,0,OALIDetector,7,ok,0.778201,0.812549,0.756985,0.01
+arrhythmia,0,OALIDetector,8,ok,0.811730,0.832751,0.787879,0.01
+arrhythmia,0,OALIDetector,9,ok,0.779765,0.812549,0.758166,0.01
+arrhythmia,0,OALIDetector,10,ok,0.815885,0.839744,0.792995,0.01
+arrhythmia,0,OALIDetector,11,ok,0.821457,0.850816,0.787485,0.01
+arrhythmia,0,OALIDetector,12,ok,0.825318,0.850816,0.795159,0.01
+arrhythmia,0,OALIDetector,13,ok,0.820381,0.851399,0.782172,0.02
+arrhythmia,0,OALIDetector,14,ok,0.813050,0.839355,0.787092,0.02
+arrhythmia,0,OALIDetector,15,ok,0.817742,0.839744,0.794963,0.02
+arrhythmia,0,OALIDetector,16,ok,0.819453,0.841298,0.793388,0.01
+arrhythmia,0,OALIDetector,17,ok,0.825318,0.850816,0.795159,0.01
+arrhythmia,0,OALIDetector,18,ok,0.821457,0.850816,0.787485,0.01
+arrhythmia,0,OALIDetector,19,ok,0.825318,0.850816,0.795159,0.01
+arrhythmia,0,MatrixNSA,0,ok,0.760850,0.782246,0.740850,0.06
+arrhythmia,0,MatrixNSA,1,error: ValueError: No detector survived negative selection. Reduce self_radius or increase max_cand,,,,0.04
+arrhythmia,0,MatrixNSA,2,ok,0.793451,0.836247,0.748131,0.11
+arrhythmia,0,MatrixNSA,3,ok,0.780645,0.815268,0.745376,0.04
+arrhythmia,0,MatrixNSA,4,ok,0.795601,0.832362,0.752066,0.24
+arrhythmia,0,MatrixNSA,5,ok,0.776882,0.802448,0.751082,0.05
+arrhythmia,0,MatrixNSA,6,ok,0.773460,0.815268,0.731799,0.05
+arrhythmia,0,MatrixNSA,7,ok,0.784457,0.813326,0.754427,0.07
+arrhythmia,0,MatrixNSA,8,error: ValueError: No detector survived negative selection. Reduce self_radius or increase max_cand,,,,0.05
+arrhythmia,0,MatrixNSA,9,error: ValueError: No detector survived negative selection. Reduce self_radius or increase max_cand,,,,0.04
+arrhythmia,0,MatrixNSA,10,error: ValueError: No detector survived negative selection. Reduce self_radius or increase max_cand,,,,0.20
+arrhythmia,0,MatrixNSA,11,ok,0.786608,0.809052,0.763479,0.05
+arrhythmia,0,MatrixNSA,12,ok,0.770039,0.804002,0.735340,0.12
+arrhythmia,0,MatrixNSA,13,ok,0.776100,0.795455,0.752656,0.24
+arrhythmia,0,MatrixNSA,14,ok,0.768084,0.778749,0.757379,0.05
+arrhythmia,0,MatrixNSA,15,ok,0.796481,0.820319,0.771350,0.05
+arrhythmia,0,MatrixNSA,16,ok,0.802053,0.837024,0.758756,0.25
+arrhythmia,0,MatrixNSA,17,ok,0.784946,0.825369,0.744195,0.04
+arrhythmia,0,MatrixNSA,18,ok,0.786608,0.809052,0.763479,0.05
+arrhythmia,0,MatrixNSA,19,ok,0.796676,0.827700,0.763479,0.06
+arrhythmia,0,MNSA,0,ok,0.689736,0.672688,0.706808,1.42
+arrhythmia,0,MNSA,1,ok,0.757576,0.749611,0.766037,1.54
+arrhythmia,0,MNSA,2,ok,0.694624,0.704351,0.685557,0.95
+arrhythmia,0,MNSA,3,ok,0.713734,0.694639,0.731602,2.53
+arrhythmia,0,MNSA,4,ok,0.724242,0.782246,0.671980,0.66
+arrhythmia,0,MNSA,5,ok,0.748583,0.774281,0.724124,2.67
+arrhythmia,0,MNSA,6,ok,0.709873,0.717754,0.707792,0.69
+arrhythmia,0,MNSA,7,ok,0.791153,0.818570,0.771547,4.65
+arrhythmia,0,MNSA,8,ok,0.713832,0.759713,0.668634,0.88
+arrhythmia,0,MNSA,9,ok,0.772727,0.758159,0.789059,4.67
+arrhythmia,0,MNSA,10,ok,0.726491,0.719114,0.734750,1.34
+arrhythmia,0,MNSA,11,ok,0.739589,0.763015,0.717434,0.95
+arrhythmia,0,MNSA,12,ok,0.730254,0.734071,0.724321,1.03
+arrhythmia,0,MNSA,13,ok,0.789296,0.797203,0.784337,2.58
+arrhythmia,0,MNSA,14,ok,0.773705,0.795843,0.749508,5.41
+arrhythmia,0,MNSA,15,ok,0.694819,0.671911,0.718615,0.84
+arrhythmia,0,MNSA,16,ok,0.773949,0.797009,0.749115,5.07
+arrhythmia,0,MNSA,17,ok,0.709873,0.717754,0.707792,0.62
+arrhythmia,0,MNSA,18,ok,0.661290,0.627234,0.695002,0.57
+arrhythmia,0,MNSA,19,ok,0.693402,0.704351,0.681621,0.95
+arrhythmia,0,ODNSA,0,ok,0.784409,0.816045,0.750295,0.05
+arrhythmia,0,ODNSA,1,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.03
+arrhythmia,0,ODNSA,2,ok,0.774780,0.834305,0.708776,0.04
+arrhythmia,0,ODNSA,3,ok,0.769306,0.831974,0.688312,0.03
+arrhythmia,0,ODNSA,4,ok,0.770870,0.838578,0.680441,0.03
+arrhythmia,0,ODNSA,5,ok,0.782014,0.845183,0.707202,0.04
+arrhythmia,0,ODNSA,6,ok,0.782063,0.861888,0.681818,0.03
+arrhythmia,0,ODNSA,7,ok,0.776784,0.821484,0.727076,0.10
+arrhythmia,0,ODNSA,8,ok,0.770919,0.849068,0.664896,0.03
+arrhythmia,0,ODNSA,9,ok,0.780938,0.846737,0.703660,0.04
+arrhythmia,0,ODNSA,10,ok,0.783773,0.846348,0.712712,0.28
+arrhythmia,0,ODNSA,11,ok,0.774780,0.834305,0.708776,0.06
+arrhythmia,0,ODNSA,12,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.03
+arrhythmia,0,ODNSA,13,ok,0.794526,0.850622,0.730815,0.05
+arrhythmia,0,ODNSA,14,ok,0.772630,0.841298,0.689886,0.04
+arrhythmia,0,ODNSA,15,ok,0.788612,0.832362,0.740457,0.05
+arrhythmia,0,ODNSA,16,ok,0.764467,0.798563,0.706218,0.03
+arrhythmia,0,ODNSA,17,ok,0.786999,0.847902,0.709170,0.03
+arrhythmia,0,ODNSA,18,ok,0.791251,0.863831,0.708186,0.06
+arrhythmia,0,ODNSA,19,ok,0.774780,0.834305,0.708776,0.03
+arrhythmia,0,AntigenNSA,0,ok,0.666813,0.744949,0.601928,0.05
+arrhythmia,0,AntigenNSA,1,ok,0.749462,0.838967,0.660370,0.04
+arrhythmia,0,AntigenNSA,2,ok,0.685777,0.816434,0.565329,0.05
+arrhythmia,0,AntigenNSA,3,ok,0.779374,0.841298,0.707989,0.04
+arrhythmia,0,AntigenNSA,4,ok,0.698387,0.835859,0.563754,0.16
+arrhythmia,0,AntigenNSA,5,ok,0.693500,0.836247,0.552342,0.07
+arrhythmia,0,AntigenNSA,6,ok,0.719941,0.812937,0.632035,0.04
+arrhythmia,0,AntigenNSA,7,ok,0.754741,0.822650,0.684770,0.07
+arrhythmia,0,AntigenNSA,8,ok,0.685777,0.816434,0.565329,0.04
+arrhythmia,0,AntigenNSA,9,ok,0.754448,0.815657,0.689886,0.04
+arrhythmia,0,AntigenNSA,10,ok,0.750342,0.814491,0.682409,0.07
+arrhythmia,0,AntigenNSA,11,ok,0.739394,0.829643,0.643841,0.10
+arrhythmia,0,AntigenNSA,12,ok,0.665249,0.764763,0.570838,0.04
+arrhythmia,0,AntigenNSA,13,ok,0.688319,0.787685,0.593270,0.16
+arrhythmia,0,AntigenNSA,14,ok,0.734213,0.828477,0.645022,0.16
+arrhythmia,0,AntigenNSA,15,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.05
+arrhythmia,0,AntigenNSA,16,ok,0.693500,0.836247,0.552342,0.09
+arrhythmia,0,AntigenNSA,17,ok,0.719355,0.810995,0.635183,0.17
+arrhythmia,0,AntigenNSA,18,ok,0.703372,0.861500,0.554703,0.05
+arrhythmia,0,AntigenNSA,19,ok,0.734702,0.830420,0.641086,0.17
+arrhythmia,0,AINSA,0,ok,0.795161,0.832362,0.750295,1.92
+arrhythmia,0,AINSA,1,ok,0.805718,0.866550,0.737702,1.41
+arrhythmia,0,AINSA,2,ok,0.781525,0.839355,0.711531,0.11
+arrhythmia,0,AINSA,3,ok,0.777419,0.827312,0.721763,1.27
+arrhythmia,0,AINSA,4,ok,0.783871,0.836636,0.732389,0.79
+arrhythmia,0,AINSA,5,ok,0.783675,0.830420,0.732389,0.45
+arrhythmia,0,AINSA,6,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.07
+arrhythmia,0,AINSA,7,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.09
+arrhythmia,0,AINSA,8,ok,0.798827,0.844794,0.741834,20.18
+arrhythmia,0,AINSA,9,ok,0.795552,0.844794,0.743211,1.79
+arrhythmia,0,AINSA,10,ok,0.806549,0.863831,0.747344,0.14
+arrhythmia,0,AINSA,11,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.13
+arrhythmia,0,AINSA,12,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.11
+arrhythmia,0,AINSA,13,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.14
+arrhythmia,0,AINSA,14,ok,0.777566,0.795455,0.759347,2.09
+arrhythmia,0,AINSA,15,ok,0.751075,0.820319,0.676309,0.40
+arrhythmia,0,AINSA,16,ok,0.793597,0.863831,0.716057,12.77
+arrhythmia,0,AINSA,17,ok,0.794477,0.852953,0.732586,4.79
+arrhythmia,0,AINSA,18,ok,0.786119,0.835470,0.730815,0.09
+arrhythmia,0,AINSA,19,ok,0.794477,0.851399,0.735734,66.74
+arrhythmia,0,NSSAC,0,ok,0.810948,0.821290,0.805588,0.14
+arrhythmia,0,NSSAC,1,ok,0.832649,0.849262,0.810704,0.58
+arrhythmia,0,NSSAC,2,ok,0.808407,0.822067,0.799685,0.12
+arrhythmia,0,NSSAC,3,ok,0.809482,0.821290,0.803621,0.18
+arrhythmia,0,NSSAC,4,ok,0.828348,0.848096,0.808737,0.27
+arrhythmia,0,NSSAC,5,ok,0.832649,0.849262,0.810704,0.72
+arrhythmia,0,NSSAC,6,ok,0.832845,0.851981,0.807950,0.33
+arrhythmia,0,NSSAC,7,ok,0.832747,0.851981,0.807950,0.33
+arrhythmia,0,NSSAC,8,ok,0.832649,0.849262,0.810704,0.73
+arrhythmia,0,NSSAC,9,ok,0.832845,0.851981,0.807950,0.33
+arrhythmia,0,NSSAC,10,ok,0.832551,0.851981,0.807950,0.61
+arrhythmia,0,NSSAC,11,ok,0.832649,0.849262,0.810311,0.88
+arrhythmia,0,NSSAC,12,ok,0.832551,0.851981,0.807950,0.41
+arrhythmia,0,NSSAC,13,ok,0.832649,0.849262,0.810704,0.90
+arrhythmia,0,NSSAC,14,ok,0.832845,0.851981,0.807950,0.39
+arrhythmia,0,NSSAC,15,ok,0.832551,0.851981,0.807950,0.59
+arrhythmia,0,NSSAC,16,ok,0.832845,0.851981,0.807950,0.32
+arrhythmia,0,NSSAC,17,ok,0.832649,0.849262,0.810311,0.87
+arrhythmia,0,NSSAC,18,ok,0.832551,0.851981,0.807950,0.48
+arrhythmia,0,NSSAC,19,ok,0.828348,0.848096,0.808737,0.38
+arrhythmia,0,ANSA,0,ok,0.725953,0.776418,0.669225,0.27
+arrhythmia,0,ANSA,1,ok,0.745161,0.812937,0.671783,0.17
+arrhythmia,0,ANSA,2,ok,0.777224,0.851010,0.695789,0.48
+arrhythmia,0,ANSA,3,ok,0.772825,0.825758,0.718615,0.17
+arrhythmia,0,ANSA,4,ok,0.771554,0.816045,0.725305,0.09
+arrhythmia,0,ANSA,5,ok,0.723803,0.791958,0.642464,0.06
+arrhythmia,0,ANSA,6,ok,0.786022,0.841686,0.723731,1.94
+arrhythmia,0,ANSA,7,ok,0.774145,0.808275,0.731405,1.88
+arrhythmia,0,ANSA,8,ok,0.728983,0.788462,0.666076,0.08
+arrhythmia,0,ANSA,9,ok,0.784653,0.857615,0.704447,0.24
+arrhythmia,0,ANSA,10,ok,0.789394,0.826535,0.755018,1.52
+arrhythmia,0,ANSA,11,ok,0.725953,0.776418,0.669225,0.16
+arrhythmia,0,ANSA,12,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.04
+arrhythmia,0,ANSA,13,ok,0.788856,0.845571,0.722157,1.54
+arrhythmia,0,ANSA,14,ok,0.731427,0.826146,0.627902,0.07
+arrhythmia,0,ANSA,15,"error: ValueError: No detector survived negative selection. Reduce self_radius (or radius), or incr",,,,0.10
+arrhythmia,0,ANSA,16,ok,0.765494,0.834693,0.688705,0.06
+arrhythmia,0,ANSA,17,ok,0.728983,0.788462,0.666076,0.08
+arrhythmia,0,ANSA,18,ok,0.742717,0.814880,0.665092,0.06
+arrhythmia,0,ANSA,19,ok,0.773803,0.838190,0.709170,0.12

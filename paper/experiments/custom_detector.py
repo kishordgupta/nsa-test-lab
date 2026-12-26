@@ -1,6 +1,6 @@
 """The user-defined detector of the paper (figure "A user-defined detector").
 
-Usage: python custom_detector.py           (needs nsa-od 1.1.0)
+Usage: python custom_detector.py           (needs nsa-od 2.0.1)
 Writes results/custom_detector.json.
 """
 
